@@ -14,6 +14,16 @@
 
 ---
 
+
+<!-- SYNC:START -->
+## 自动同步案例库（多上游 GitHub 仓库）
+
+> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+
+**当前合计 1491 条案例**（2026-12-20 13:13 (UTC+8) 更新）
+
+同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
+<!-- SYNC:END -->
 ## 在线试用这些提示词
 
 不想配 API Key？下面每条带提示词的案例都有 **「▶ 一键试用」**，点开即在 [gptimage2.asia](https://gptimage2.asia/zh?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image25&utm_content=try-section) 生成器里自动填好提示词：

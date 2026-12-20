@@ -1,0 +1,1594 @@
+# GPT Image 2.5 同步案例索引
+
+> 共 **1491** 条案例，最后同步：**2026-12-20 13:13 (UTC+8)**。
+
+## 案例目录
+
+### Curated（14）
+
+- [Reduce Hair Artifacts by Requiring Opaque Strands](https://x.com/magu_ai_h/status/2098574625609601076) · 来源 `magiccreator`
+- [Create Consistent UGC Starting Frames for an App](https://x.com/eptwts/status/2097477534057128376) · 来源 `magiccreator`
+- [Build a 360° Video Workshop Around a Generated Panorama](https://x.com/KanaWorks_AI/status/2097518459596972066) · 来源 `magiccreator`
+- [Stage a Dragon and Samurai in a Gritty Xerox Print](https://x.com/higgsfield/status/2097520952242524190) · 来源 `magiccreator`
+- [Write Structured Prompts for Documentary-Style Frames](https://x.com/techhalla/status/2098119664781894091) · 来源 `magiccreator`
+- [Design a Cast and Storyboard Before Generating a Film Scene](https://x.com/EHuanglu/status/2097519538632024103) · 来源 `magiccreator`
+- [Turn a Character Reference Into a Pixel-Art Idle Animation](https://x.com/Mayz1169/status/2097533706022056339) · 来源 `magiccreator`
+- [Compare a Pixel Heroine's Motion Across GPT Image Versions](https://x.com/higgsfield_ai/status/2097486391613792518) · 来源 `magiccreator`
+- [Synchronize Two Detailed Figures in a Split-Screen Turntable](https://x.com/higgsfield/status/2097486959296057609) · 来源 `magiccreator`
+- [Turn a Pet Photo Into an Animated Pixel Sprite Sheet](https://x.com/Mayz1169/status/2097571772904386607) · 来源 `magiccreator`
+- [Transfer One Image's Style Onto Another Subject](https://x.com/thefinnmckenty/status/2097681378657911195) · 来源 `magiccreator`
+- [Turn a Character Reference Into a Grid of Imperfect Snapshots](https://x.com/8co28/status/2099164852560539975) · 来源 `magiccreator`
+- [Create a Continuous 16-Frame Magical Transformation](https://x.com/agi_aibusi/status/2098975357789446388) · 来源 `magiccreator`
+- [Turn a Portrait Into a TikTok Live Screen](https://x.com/sakisuta_/status/2097558697174294896) · 来源 `magiccreator`
+
+### General（121）
+
+- [迷你 3D 建筑](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/050-imported-3d.md) — LaplaceYoung · 来源 `renoise`
+- [幼儿快餐喜剧剧照](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/106-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [烹饪速写插画叙事](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/110-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [Q版求婚场景](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/085-imported-q.md) — LaplaceYoung · 来源 `renoise`
+- [Launch wordmark, mixed materials](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `renoise`
+- [可爱珐琅别针](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/093-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [X Open Source AI Index UI](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/140-x-open-source-ai-index.md) — LaplaceYoung · 来源 `renoise`
+- [特色城市天气预报](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [Q版角色表情包](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/089-imported-q.md) — LaplaceYoung · 来源 `renoise`
+- [Feishu Collaboration UI](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/141-feishu-collaboration-ui.md) — LaplaceYoung · 来源 `renoise`
+- [柔和风格3D广告](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/066-imported-3d.md) — LaplaceYoung · 来源 `renoise`
+- [折叠式纸雕立体绘本](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/070-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [镀铬emoji徽章](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/024-imported-emoji.md) — LaplaceYoung · 来源 `renoise`
+- [双重曝光](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/027-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [未来主义 Logo 交易卡](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/039-imported-logo.md) — LaplaceYoung · 来源 `renoise`
+- [字母与单词含义融合](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/026-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [Low-angle Fashion Study](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/145-low-angle-fashion-study.md) — LaplaceYoung · 来源 `renoise`
+- [动漫贴纸集合](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/071-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [皮克斯3D风格原创角色](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/088-imported-3d.md) — LaplaceYoung · 来源 `renoise`
+- [发光线条解剖图](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/030-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [Q版可爱俄罗斯套娃](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/092-imported-q.md) — LaplaceYoung · 来源 `renoise`
+- [Stress-Test Sunburst With Six Dense Creative Briefs](https://x.com/ImagineArt_X/status/2097520459969601977) — ImagineArt · 来源 `renoise`
+- [复古宣传海报](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/084-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [彩色矢量艺术海报](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/047-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [现代艺术活动海报](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/111-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [极简主义 3D 插画（Markdown 格式）](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/067-imported-3d-markdown.md) — LaplaceYoung · 来源 `renoise`
+- [RPG 风格角色卡片制作](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/062-imported-rpg.md) — LaplaceYoung · 来源 `renoise`
+- [创意绿植花盆](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/051-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [便利店里的动漫女学生](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/107-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [Desert Observatory Keyframe](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/18-desert-observatory-keyframe.md) — LaplaceYoung · 来源 `renoise`
+- [迷你赛博朋克移轴景观](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/037-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [快乐胶囊制作](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/060-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [双色调摄影棚时尚肖像](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/099-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [海盗放克播放列表封面](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/120-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [键盘ESC键帽微型立体模型](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/059-imported-esc.md) — LaplaceYoung · 来源 `renoise`
+- [手办与真人同框](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/076-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [磨砂玻璃后的虚实对比剪影](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/021-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [物理破坏效果卡片](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/056-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [巨型月亮下的夜色剪影](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/100-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [超写实3D游戏角色怀旧场景](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/040-imported-3d.md) — LaplaceYoung · 来源 `renoise`
+- [Imagine a Detailed Avengers: Doomsday Ending](https://x.com/notjazii/status/2097398924420288784) — J A Z I I · 来源 `renoise`
+- [爱因斯坦手写论文风格](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/116-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [个性化房间设计](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/083-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [35mm 胶片风格飞岛](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/072-imported-35mm.md) — LaplaceYoung · 来源 `renoise`
+- [名画人物 OOTD](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/073-imported-ootd.md) — LaplaceYoung · 来源 `renoise`
+- [半透明玻璃质感变换](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/094-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [极简未来主义海报](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/082-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [创意丝绸宇宙](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/041-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [电影感沙漠“火之环”专辑封面](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/117-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [3D Q版大学拟人化形象](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/061-imported-3d-q.md) — LaplaceYoung · 来源 `renoise`
+- [时尚杂志封面风格](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/057-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [都市奢华男士肖像](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/101-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [黑白肖像艺术](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/020-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [定制动漫手办](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/098-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [玩具盒中的国家立体模型](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/077-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [3D Q版风格场景](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/087-imported-3d-q.md) — LaplaceYoung · 来源 `renoise`
+- [品牌化键盘键帽](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/023-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [Emoji 充气感靠垫](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/053-imported-emoji.md) — LaplaceYoung · 来源 `renoise`
+- [复古CRT电脑启动屏幕](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/078-imported-crt.md) — LaplaceYoung · 来源 `renoise`
+- [Revisit the Will Smith Spaghetti Test](https://x.com/gabrielchua/status/2097546354373603554) — Gabriel Chua · 来源 `renoise`
+- [怀旧动漫风格电影海报](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/035-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [赛博朋克犬耳女剑客](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/118-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [实物与手绘涂鸦创意广告](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/019-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [体素风格 3D 图标](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/058-imported-3d.md) — LaplaceYoung · 来源 `renoise`
+- [Logo 形状创意书架](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/036-imported-logo.md) — LaplaceYoung · 来源 `renoise`
+- [Funko Pop 公仔包装](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/090-imported-funko-pop.md) — LaplaceYoung · 来源 `renoise`
+- [自拍生成摇头娃娃](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/097-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [讽刺漫画生成](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/081-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [四格香蕉奶昔食谱拼图](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/114-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [奇幻水下场景冰棒](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/042-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [PS2 游戏封面](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/080-imported-ps2.md) — LaplaceYoung · 来源 `renoise`
+- [佩戴分子发夹的动漫女学生](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/102-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [黄金时刻电影感男性肖像](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/103-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [护照入境印章](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/055-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [极简主义 3D 插画（JSON 格式）](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/074-imported-3d-json.md) — LaplaceYoung · 来源 `renoise`
+- [复古植物学勿忘我海报](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/115-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [蒸汽朋克机械鱼](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/043-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [Portrait of Indonesian Woman](https://x.com/woleswoosh/status/2096569099824378243) — Feyber · 来源 `renoise`
+- [剪影艺术](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/038-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [讽刺海报生成](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/079-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [古代藏宝图](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/096-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [Low-angle fashion study](https://github.com/LaplaceYoung/awesome-gpt-image-2.5) — LaplaceYoung · 来源 `renoise`
+- [Laundry Room Anime Character](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/143-laundry-room-anime.md) — LaplaceYoung · 来源 `renoise`
+- [Indoor Onsen Anime Illustration](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/144-indoor-onsen-anime.md) — LaplaceYoung · 来源 `renoise`
+- [冬日暮色中的灯笼摄影](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/119-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [水晶球故事场景](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/034-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [玻璃材质重塑（JSON）](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/095-imported-json.md) — LaplaceYoung · 来源 `renoise`
+- [微型立体场景（西游主题）](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/063-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [Emoji 簇绒地毯](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/046-imported-emoji.md) — LaplaceYoung · 来源 `renoise`
+- [小红书封面](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/075-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [晨曦光圈动漫都市](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/123-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [纸艺风格 Emoji 图标](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/054-imported-emoji.md) — LaplaceYoung · 来源 `renoise`
+- [三只动物与地标自拍](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/022-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [动物硅胶腕托](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/029-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [名画人物麦片广告](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/091-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [毛茸茸南瓜灯](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/068-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [英文社论报纸排版](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/112-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [AdRevival Private Management Storyboard](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/139-adrevival-storyboard.md) — LaplaceYoung · 来源 `renoise`
+- [佩戴骷髅戒指的忧郁肖像](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/104-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [儿童涂色页插画](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/025-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [Rotate a Wooden Chess Knight Through a Seamless Turntable](https://x.com/higgsfield/status/2097519422407872858) — Higgsfield AI · 来源 `renoise`
+- [雨天清晨的仓鼠玻璃艺术](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/124-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [奇幻卡通插画](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/064-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [乐高城市景观](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [云彩艺术](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/048-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [电影感雨中欧洲街道人像](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/108-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [富士山水彩风格转换](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/109-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [Summer Beach Anime Duo](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/142-summer-beach-anime-duo.md) — LaplaceYoung · 来源 `renoise`
+- [8位像素图标](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/049-imported-8.md) — LaplaceYoung · 来源 `renoise`
+- [代码风格名片](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/032-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [Intimate Gaze Portrait with Wispy Bangs](https://x.com/woleswoosh/status/2096357706802323564) — Feyber · 来源 `renoise`
+- [Emoji 奶油雪糕](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/044-imported-emoji.md) — LaplaceYoung · 来源 `renoise`
+- [冲锋的双头地狱犬](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/125-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [“极其平凡”的iPhone自拍](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/052-imported-iphone.md) — LaplaceYoung · 来源 `renoise`
+- [电影感黑白影棚肖像](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/105-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [定制地标旅行海报模板](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/113-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [虚构推文截图](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/045-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [Golden Hour Rooftop Smartphone Selfie](https://x.com/MrDasOnX/status/2097316888384880795) — Mr Das · 来源 `renoise`
+- [手绘信息图卡片（熬夜护肝）](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/069-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [吉卜力风格](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/086-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [超现实交互场景](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/028-imported-.md) — LaplaceYoung · 来源 `renoise`
+
+### Layout & Typography（66）
+
+- [Retro Minimalist Motivational Poster Grid](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Vintage US National Parks Postage Stamps Set](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Elegant Lake Como Wedding Invitation](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [ChatGPT Cat Sticker Poster](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Google Slides Solar Flare Presentation Screenshot](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Hyper-Realistic Enamel Pin Collection](https://x.com/miratechtool/status/2097710852413497646) — Mira · 来源 `atlascloud`
+- [Dark SaaS Analytics Dashboard UI](https://x.com/PoyoAPI/status/2097666167238259048) — PoYo AI · 来源 `atlascloud`
+- [Ancient Chinese Fashion Photography Grid](https://x.com/DeepBlueX0/status/2097630845435572490) — DeepBlue深藍 · 来源 `atlascloud`
+- [Analog Clock, Burger, and Drink](https://x.com/FedericoLKG/status/2097413362841784521) — Federico Lix Klett · 来源 `atlascloud`
+- [Square Blue-White Phone and Cards Layout](https://x.com/ai_yusuke206/status/2097626070027546879) — ゆーすけ｜ITエンジニア · 来源 `atlascloud`
+- [Physics Textbook Chapter on Electromagnetism](https://x.com/rafa_gijon/status/2097432412586119343) — Rafa Gijon · 来源 `atlascloud`
+- [One-Page Manga on Space Development](https://x.com/Aero_actor/status/2097481442087567380) — 戸梶　歩 「宇宙開発エバンジェリスト」 · 来源 `atlascloud`
+- [Isometric Glass Cube with Colored Spheres](https://x.com/Hyperouters/status/2097654503692443744) — Hyperouters · 来源 `atlascloud`
+- [Vertical Luxury Watch Advertisement](https://x.com/abs_uiux/status/2097293382577954907) — Abkr Sadiq · 来源 `atlascloud`
+- [Character Design Reference Sheet](https://x.com/abxxai/status/2096272374169747800) — Abdul Shakoor · 来源 `atlascloud`
+- [Split-Screen Character Bible Sheet](https://x.com/MahnoorAi12/status/2096908839203557779) — Mahnoor Fatima · 来源 `atlascloud`
+- [Corporate Portrait Collage Composition](https://x.com/abs_uiux/status/2096639967032189332) — Abkr Sadiq · 来源 `atlascloud`
+- [Photo and Illustration Split Composition](https://x.com/MahnoorAi12/status/2096479426452365692) — Mahnoor Fatima · 来源 `atlascloud`
+- [Split Screen Character Bible Sheet](https://x.com/MahnoorAi12/status/2095838032876495070) — Mahnoor Fatima · 来源 `atlascloud`
+- [Adventurers Planning in a Tavern Comic](https://x.com/NEKAkwfw/status/2096841782864871543) — NEKA · 来源 `atlascloud`
+- [Espresso Machine Technical Drawing](https://x.com/3three_AI/status/2097575614341628370) — 三个三 · 来源 `atlascloud`
+- [Modern SaaS Dashboard UI for AI Platform](https://x.com/yourPlugAI/status/2095849763883143542) — Gilbert Odera | Your AI Plug · 来源 `atlascloud`
+- [Dark Fantasy RPG Inventory User Interface](https://x.com/yourPlugAI/status/2095788353920647284) — Gilbert Odera | Your AI Plug · 来源 `atlascloud`
+- [Sushi Poster with Recessed Wordmark](https://x.com/ou_zhen599/status/2097701086702268762) — Loriel.AI · 来源 `atlascloud`
+- [Product Packaging in Three Zones](https://x.com/ou_zhen599/status/2097657820955189645) — Loriel.AI · 来源 `atlascloud`
+- [Product Shot with Perimeter Ingredients](https://x.com/ou_zhen599/status/2097657520555008058) — Loriel.AI · 来源 `atlascloud`
+- [Grid of Identical Coffee Menu Posters](https://x.com/ou_zhen599/status/2097349953010212919) — Loriel.AI · 来源 `atlascloud`
+- [3D Billboard with Product Breaking Plane](https://x.com/ou_zhen599/status/2097307879049208255) — Loriel.AI · 来源 `atlascloud`
+- [Three-Cone Lineup with Central Hero](https://x.com/ou_zhen599/status/2097270392956342614) — Loriel.AI · 来源 `atlascloud`
+- [Stacked Panels with Consistent Layout](https://x.com/ou_zhen599/status/2096946847793263088) — Loriel.AI · 来源 `atlascloud`
+- [Horizontal Tasting Acts with Dish Names](https://x.com/ou_zhen599/status/2096821371003441619) — Loriel.AI · 来源 `atlascloud`
+- [Social Post Interface Cutting Through Sauce](https://x.com/ou_zhen599/status/2096174895025525170) — Loriel.AI · 来源 `atlascloud`
+- [Vertical Split Composition Poster](https://x.com/ou_zhen599/status/2095877316299874649) — Loriel.AI · 来源 `atlascloud`
+- [Chocolate Liquid Arcs Framing Product](https://x.com/ou_zhen599/status/2095876579780133066) — Loriel.AI · 来源 `atlascloud`
+- [Two Hero Bars Crossing Diagonally](https://x.com/ou_zhen599/status/2095771492835532813) — Loriel.AI · 来源 `atlascloud`
+- [Three Bowls Arranged Diagonally](https://x.com/ou_zhen599/status/2095769586339856426) — Loriel.AI · 来源 `atlascloud`
+- [Vertical Social Poster for Collectible Figure](https://x.com/IDATSUKA/status/2097809226051789288) — IDATSUKA · 来源 `atlascloud`
+- [Hierarchical Book Cover Design](https://x.com/DeepBlueX0/status/2097724965437210694) — DeepBlue深藍 · 来源 `atlascloud`
+- [Neuroscience Conference Poster](https://x.com/_daichikonno/status/2097880100587135480) — Daichi Konno / 紺野 大地 · 来源 `atlascloud`
+- [Floating Diorama Grid Of Iconic Cities](https://x.com/Gdgtify/status/2097738806564635028) — Gadgetify · 来源 `atlascloud`
+- [Satirical System Poster Grid On Frustrating Topics](https://x.com/Gdgtify/status/2097797443244974517) — Gadgetify · 来源 `atlascloud`
+- [Paper Diorama Travel Poster Template](https://x.com/ItsPatelSaab/status/2095781970441863255) — Mr. Patel · 来源 `atlascloud`
+- [Cinematic Character Sheet For Calvin & Bob](https://x.com/TechieBySA/status/2097646748847992890) — TechieSA · 来源 `atlascloud`
+- [Cinematic Character Bible Sheet For Sofia](https://x.com/TechieBySA/status/2096967425132556778) — TechieSA · 来源 `atlascloud`
+- [Technical Infographic of a Coffee Machine](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Streetwear Campaign Ad with Exact Tagline](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Minimal Bakery Logo on Transparent Background](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Four-Panel Comic of a Pet Home Alone](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Farmers Market App UI in an iPhone Frame](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Cellular Respiration Classroom Diagram](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Series A Market Opportunity Slide](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Billboard Mockup with Exact Headline](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Dramatic Literary Propaganda Wall Covers](https://x.com/Gdgtify/status/2097878980913496093) — Gadgetify · 来源 `atlascloud`
+- [Conceptual Cutaway Dioramas for Four Brands](https://x.com/Gdgtify/status/2097767747744628814) — Gadgetify · 来源 `atlascloud`
+- [Kids Footwear Ad Poster with Girl and Giant Sneaker](https://x.com/Strength04_X/status/2098027327850787203) — 𝐌 · 来源 `atlascloud`
+- [Luxury Perfume Commercial Storyboard](https://x.com/WanderingC76/status/2097964022293549127) — Wandering Corner · 来源 `atlascloud`
+- [Luxury Perfume Commercial Storyboard](https://x.com/SinhaRahul27183/status/2097949748766671352) — Rahul Raj Sinha · 来源 `atlascloud`
+- [Technical Exploded View Grid](https://x.com/Gdgtify/status/2097953723968344551) — Gadgetify · 来源 `atlascloud`
+- [Full-Page Color Comic Illustration](https://x.com/yang02010/status/2097947497922712005) — 牙仔⇌ · 来源 `atlascloud`
+- [Manga Panel Girl Bites Speech Bubble](https://x.com/kabumira862571/status/2098248262713286905) — カーブミラー · 来源 `atlascloud`
+- [Fashion Decades Editorial Grid](https://x.com/Gdgtify/status/2098228786156196084) — Gadgetify · 来源 `atlascloud`
+- [Systems Of Government Grid](https://x.com/Gdgtify/status/2098193553470226903) — Gadgetify · 来源 `atlascloud`
+- [Heroic Legacy Poster For Chess Player](https://x.com/Gdgtify/status/2098095155576246642) — Gadgetify · 来源 `atlascloud`
+- [Red Scarf Animation Storyboard Design](https://x.com/Andy4aicreate/status/2131140401469743168) — Andy · 来源 `atlascloud`
+- [Swiss Style Jazz Festival Poster](https://x.com/superpromptspro/status/2131328416083284196) — Super Prompts · 来源 `atlascloud`
+- [Lost Kite Animation Storyboard Design](https://x.com/Andy4aicreate/status/2131862638309114339) — Andy · 来源 `atlascloud`
+
+### Precision Editing（17）
+
+- [Bed Tidying](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Transform Photos Into Individual Premium Posters](https://x.com/SaasJunctionHQ/status/2097404939089989818) — SaaS Junction ✦ Daily AI News & Prompts · 来源 `atlascloud`
+- [Night Office with Flowchart Screen](https://x.com/ai_kairos_jp/status/2097679848475099159) — KAIROS｜Claude Code / CODEXで業務を全自動化 · 来源 `atlascloud`
+- [Two-Page Story Manga Redraw](https://x.com/npaka123/status/2097563825499460056) — 布留川英一 / Hidekazu Furukawa · 来源 `atlascloud`
+- [Edit Environment to Painterly Style](https://x.com/abxxai/status/2096272390947012935) — Abdul Shakoor · 来源 `atlascloud`
+- [Restore Damaged Vintage Portrait](https://x.com/abs_uiux/status/2097316540257309161) — Abkr Sadiq · 来源 `atlascloud`
+- [Recolor Car to Neon Black](https://x.com/abs_uiux/status/2096178379296747937) — Abkr Sadiq · 来源 `atlascloud`
+- [Vertical Two-Panel Original and Edited Image](https://x.com/MahnoorAi12/status/2095699083512164544) — Mahnoor Fatima · 来源 `atlascloud`
+- [Reframe Photograph to Specified Aspect Ratio](https://x.com/abs_uiux/status/2095190385353994393) — Abkr Sadiq · 来源 `atlascloud`
+- [Hard Light Portrait with Sharp Shadows](https://x.com/nicebabycat/status/2095301496690680307) — 韦小宝 · 来源 `atlascloud`
+- [Infographic Translated into Spanish](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Product Cutout on Transparent Background](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Object Removal from a Portrait](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Billboard Rekindled as a Winter Evening](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Kitchen Chairs Swapped to Wood](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Pixel Art Sprite Sheet for Character](https://x.com/tetumemo/status/2097750589937733916) — テツメモ｜AI図解×検証｜Newsletter · 来源 `atlascloud`
+- [Enhance Sun and Clouds into Lotus Flower](https://x.com/DylanHayes63767/status/2097898551212921022) — Dylan Hayes · 来源 `atlascloud`
+
+### Reference Fidelity（72）
+
+- [Retro Eighties Mall Portrait](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Clothing Style Edit](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Two Women in Stone Archway](https://x.com/abxxai/status/2097698730564796683) — Abdul Shakoor · 来源 `atlascloud`
+- [Multi-Panel Character Sheet Portrait](https://x.com/abxxai/status/2097698712978087966) — Abdul Shakoor · 来源 `atlascloud`
+- [Nine Emoji Stickers with Text](https://x.com/DeepBlueX0/status/2097611216139235779) — DeepBlue深藍 · 来源 `atlascloud`
+- [Sprite Sheet of Four Dot-Art Character Motions](https://x.com/npaka123/status/2097574111518375970) — 布留川英一 / Hidekazu Furukawa · 来源 `atlascloud`
+- [Artwork Inspired by Sketch](https://x.com/DeepBlueX0/status/2097507374634520577) — DeepBlue深藍 · 来源 `atlascloud`
+- [Morning Lifestyle Photo of Woman](https://x.com/Ankit_patel211/status/2097479641053463004) — ANKIT PATEL 🇮🇳 | AI · 来源 `atlascloud`
+- [Woman Reclining in Home Office](https://x.com/Ankit_patel211/status/2097470635949892006) — ANKIT PATEL 🇮🇳 | AI · 来源 `atlascloud`
+- [iPhone Portrait of Young Woman](https://x.com/AI__TSUBAKI/status/2097448516322988041) — TSUBAKI · 来源 `atlascloud`
+- [Pixel Art Sprite Sheet For Character](https://x.com/Re7_AI/status/2097595063153090824) — 睿奇Re7 · 来源 `atlascloud`
+- [Daytime Campsite from Sketch](https://x.com/ezolog2026/status/2097698951696908595) — EZOLOG · 来源 `atlascloud`
+- [Minimalist Single-Line Country Art](https://x.com/Naiknelofar788/status/2095405315768627299) — simeon-sanai · 来源 `atlascloud`
+- [1985 Historical Portrait Transformation](https://x.com/miratechtool/status/2097712223044907454) — Mira · 来源 `atlascloud`
+- [3D Oversized T-Shirt Branding Mockup](https://x.com/abs_uiux/status/2097669333061177688) — Abkr Sadiq · 来源 `atlascloud`
+- [Luxury Menswear Editorial Collage](https://x.com/abs_uiux/status/2097631732874830108) — Abkr Sadiq · 来源 `atlascloud`
+- [Facial Identity and Composition Reference](https://x.com/abs_uiux/status/2097491929990844513) — Abkr Sadiq · 来源 `atlascloud`
+- [Realistic Professional Studio Portrait](https://x.com/abs_uiux/status/2097443434093064522) — Abkr Sadiq · 来源 `atlascloud`
+- [Fashion Editorial Collage with Consistent Model](https://x.com/abs_uiux/status/2097252090573664301) — Abkr Sadiq · 来源 `atlascloud`
+- [Astronaut in Futuristic Cockpit Portrait](https://x.com/KrishnaBio1/status/2097251256808976493) — KrishnaG · 来源 `atlascloud`
+- [Ultra-Realistic Studio Fashion Portrait](https://x.com/abs_uiux/status/2097018100164014488) — Abkr Sadiq · 来源 `atlascloud`
+- [Cinematic Motorcycle Lifestyle Portrait](https://x.com/abs_uiux/status/2097006253889425566) — Abkr Sadiq · 来源 `atlascloud`
+- [Ultra-Realistic Editorial Portrait](https://x.com/abs_uiux/status/2096989646051824075) — Abkr Sadiq · 来源 `atlascloud`
+- [Premium Fashion Portrait from Reference](https://x.com/abs_uiux/status/2096911495716045196) — Abkr Sadiq · 来源 `atlascloud`
+- [Candid Lifestyle Portrait From Reference](https://x.com/mehvishs25/status/2096850534150164490) — Meem · 来源 `atlascloud`
+- [Winter Fashion Portrait From Photo](https://x.com/abs_uiux/status/2096825349862551585) — Abkr Sadiq · 来源 `atlascloud`
+- [Ultra-Realistic Luxury Studio Portrait](https://x.com/abs_uiux/status/2096590799592902671) — Abkr Sadiq · 来源 `atlascloud`
+- [Cinematic Rain Portrait Collage](https://x.com/abs_uiux/status/2096571268057207220) — Abkr Sadiq · 来源 `atlascloud`
+- [Smartphone Selfie Identity Preservation](https://x.com/mehvishs25/status/2096435250935091331) — Meem · 来源 `atlascloud`
+- [Cinematic Fashion Portrait Identity](https://x.com/mehvishs25/status/2096269928211087458) — Meem · 来源 `atlascloud`
+- [Close-Up Formal Studio Portrait](https://x.com/abs_uiux/status/2096241859114766609) — Abkr Sadiq · 来源 `atlascloud`
+- [Cinematic Lifestyle Photo with Identity Preservation](https://x.com/mehvishs25/status/2095735662570082344) — Meem · 来源 `atlascloud`
+- [Cinematic Fashion Editorial with Identity Reference](https://x.com/mehvishs25/status/2095516949229056060) — Meem · 来源 `atlascloud`
+- [Ultra-Realistic Editorial Portrait from Reference](https://x.com/abs_uiux/status/2095221723146924317) — Abkr Sadiq · 来源 `atlascloud`
+- [Dragon Battle with Betraying Axe-Wielder](https://x.com/NEKAkwfw/status/2096802877000106151) — NEKA · 来源 `atlascloud`
+- [Heroic Giant Robot Photorealistic Angle](https://x.com/getkomusen/status/2095863214278050066) — 四季橘/Shikikitsu@AIイラストとTRPG(希望) · 来源 `atlascloud`
+- [Anime Style From Uploaded Subject](https://x.com/MrDasOnX/status/2095429757060210753) — Mr Das · 来源 `atlascloud`
+- [Product Front-Flat Shot with Clear Label](https://x.com/3three_AI/status/2095757716820316186) — 三个三 · 来源 `atlascloud`
+- [Fantasy Scene with Eagle and Reference](https://x.com/AIqoro/status/2095523447946285558) — AI Qoro · 来源 `atlascloud`
+- [High-Fashion Ad with Model Identity](https://x.com/AIqoro/status/2095321032571932999) — AI Qoro · 来源 `atlascloud`
+- [Article to Four-Panel Manga in Afternoon Style](https://x.com/tetumemo/status/2097848254792859732) — テツメモ｜AI図解×検証｜Newsletter · 来源 `atlascloud`
+- [Premium Cinematic Character Bible Sheet](https://x.com/TechieBySA/status/2097738632941461886) — TechieSA · 来源 `atlascloud`
+- [Pixel Art Combat Sprite Sheet](https://x.com/biancab11f/status/2097715366965231685) — bianca · 来源 `atlascloud`
+- [Character Battle Sprite Sheet Pixel Art](https://x.com/Studio_Tora_lab/status/2097825288868499882) — Studio Tora · 来源 `atlascloud`
+- [Character Battle Sprite Sheet Pixel Art](https://x.com/steam_gamer_jp/status/2097807804975472700) — Steam Gamer LG · 来源 `atlascloud`
+- [Photorealistic Portrait with Identity Reference](https://x.com/ItsPatelSaab/status/2095585280623616019) — Mr. Patel · 来源 `atlascloud`
+- [Marty & Doc Character Bible Sheet](https://x.com/TechieBySA/status/2097359980244426876) — TechieSA · 来源 `atlascloud`
+- [Ted & John Character Bible Sheet](https://x.com/TechieBySA/status/2097283799025340802) — TechieSA · 来源 `atlascloud`
+- [Split-Screen Character Bible For Dom & Brian](https://x.com/TechieBySA/status/2097013827833327690) — TechieSA · 来源 `atlascloud`
+- [Cinematic Character Bible Sheet For Baby](https://x.com/TechieBySA/status/2096919376792256967) — TechieSA · 来源 `atlascloud`
+- [Cinematic Character Bible For Schmidt & Jenko](https://x.com/TechieBySA/status/2096650731373633680) — TechieSA · 来源 `atlascloud`
+- [Cinematic Character Bible For Gordon](https://x.com/TechieBySA/status/2096556627927220697) — TechieSA · 来源 `atlascloud`
+- [Character Bible Sheet for Johnny & Tucker](https://x.com/TechieBySA/status/2096288260591091914) — TechieSA · 来源 `atlascloud`
+- [Character Bible Sheet for Neo & Trinity](https://x.com/TechieBySA/status/2096196097953649082) — TechieSA · 来源 `atlascloud`
+- [Kevin Vs The Wet Bandits Character Bible](https://x.com/TechieBySA/status/2095913806060830881) — TechieSA · 来源 `atlascloud`
+- [Night Rooftop Stairs Editorial Fashion Shot](https://x.com/AIVideoHub_/status/2095884267255644605) — AIVideoHub 🕊️ · 来源 `atlascloud`
+- [Riggs & Murtaugh Character Bible Sheet](https://x.com/TechieBySA/status/2095836037167628529) — TechieSA · 来源 `atlascloud`
+- [Premium Cinematic Character Bible Sheet for Mike & Marcus](https://x.com/TechieBySA/status/2095565178381185474) — TechieSA · 来源 `atlascloud`
+- [Premium Cinematic Character Bible Sheet for Lee & Carter](https://x.com/TechieBySA/status/2095515259612065975) — TechieSA · 来源 `atlascloud`
+- [Style Transfer to a Motorcycle Rider](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Outfit Swap Preserving Identity](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Dog Composited into a Portrait Scene](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Sketch Turned into a Photoreal Valley](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Person Inserted into a Bear Attack Scene](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Consistent Childrens Book Character](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Facial Identity Reference Across Composition](https://x.com/abs_uiux/status/2097891312498507947) — Abkr Sadiq · 来源 `atlascloud`
+- [Fashion Portrait Using Facial Identity Reference](https://x.com/abs_uiux/status/2097852562611564905) — Abkr Sadiq · 来源 `atlascloud`
+- [Dreamy Cinematic Portrait from Reference](https://x.com/ItsPatelSaab/status/2096595619225964766) — Mr. Patel · 来源 `atlascloud`
+- [3D Claymation Portrait from Photo](https://x.com/ItsPatelSaab/status/2096593080099197300) — Mr. Patel · 来源 `atlascloud`
+- [Editorial Art Poster for a Location](https://x.com/Goodmanprotocol/status/2098025936721707252) — Saul Goodman · 来源 `atlascloud`
+- [Animated Scene from Two Reference Images](https://x.com/KrishnaBio1/status/2097980339490574356) — KrishnaG · 来源 `atlascloud`
+- [Photo-Based Minimal Watercolor Vignette Artwork](https://x.com/Naiknelofar788/status/2098053997588557855) — simeon-sanai · 来源 `atlascloud`
+
+### Sketch（49）
+
+- [时尚线稿→超写实：错配鞋四连（loafer/croc/…）](https://x.com/zayyadatullah/status/2100871323719209165) — zayyadatullah · 来源 `existing`
+- [Sketch 认真线稿→写实成片：控形对照](https://x.com/AIPixLab/status/2100796248068702688) — AIPixLab · 来源 `existing`
+- [漫画流程砍一刀：跳过下稿、从ネーム大改直出](https://x.com/FantasistaAI/status/2100500467688366331) — FantasistaAI · 来源 `existing`
+- [圆珠笔草图硬刚成片：Image2 vs Flare/Sunburst](https://x.com/FlyAIgh/status/2100205158911361300) — FlyAIgh · 来源 `existing`
+- [草图一笔→右侧成图：Sketch 控形对照](https://x.com/krienknight/status/2100164110914932747) — krienknight · 来源 `existing`
+- [手指框+箭头：Sketch 秒出 X 信息图](https://x.com/orino009/status/2099800404045271203) — orino009 · 来源 `existing`
+- [别卷画质：锁区编辑+Sketch 心法卡](https://x.com/AImusicPlan/status/2099800403231539214) — AImusicPlan · 来源 `existing`
+- [随手涂鸦→一段剧情：Sketch 成片长文](https://x.com/congcongtang/status/2099747691093729719) — congcongtang · 来源 `existing`
+- [Sketch 构图口诀：大数字 / 人物 / 短说明](https://x.com/amusement_works/status/2099676470872518926) — amusement_works · 来源 `existing`
+- [Fashion Sketch→童话高定：2.5 出图 + MiniMax 成片](https://x.com/listudio/status/2099413148684234773) — listudio · 来源 `existing`
+- [Sketch→扎哈风美术馆：一句话草图变建筑](https://x.com/XiaoKooeye/status/2099408374249169169) — XiaoKooeye · 来源 `existing`
+- [手绘 Sketch→实拍：降低提示词门槛的三步法](https://x.com/dailyprompt_/status/2099393116164030795) — dailyprompt_ · 来源 `existing`
+- [Sketch 养演讲插图：草图+brief 终于对得上](https://x.com/Mappletons/status/2098430366692388922) — Mappletons · 来源 `existing`
+- [Doodle / Markup：空白涂鸦或标注局部当参考图](https://x.com/atlas_cloud_ai/status/2098419940361642006) — atlas_cloud_ai · 来源 `existing`
+- [Sketch 上手实测：视频直接秀控形](https://x.com/Elizaveta_ai/status/2098401123623199128) — Elizaveta_ai · 来源 `existing`
+- [Sketch 真能当蓝图：涂鸦→厚涂奇幻生物](https://x.com/RockyXu3000/status/2098391683855708543) — RockyXu3000 · 来源 `existing`
+- [实写分镜→漫画风 13 页：只换画风保构图](https://x.com/sharil12121/status/2098381006059552881) — sharil12121 · 来源 `existing`
+- [手机 Sketch：打 @ 就能手绘下稿](https://x.com/ai_sns_kaz/status/2098345839236468861) — ai_sns_kaz · 来源 `existing`
+- [几条糙线稿 → 四个完整方向](https://x.com/MinLiBuilds/status/2098277993575854396) — MinLiBuilds · 来源 `existing`
+- [中文 Sketch 构图：方框箭头锁结构](https://x.com/derek_wall90176/status/2098233953949983197) — derek_wall90176 · 来源 `existing`
+- [tldraw 24h 升级 ChatGPT Sketch：demo + live kit](https://x.com/tldraw/status/2098132314987303251) — tldraw · 来源 `existing`
+- [Sketch→编辑风造型：线稿+布料色卡+鞋款](https://x.com/itsphotogptai/status/2098064713024409655) — itsphotogptai · 来源 `existing`
+- [简笔画→温馨家庭成片（闲鱼信息差）](https://x.com/Adam38363368936/status/2098036539704086619) — Adam38363368936 · 来源 `existing`
+- [Sketch 涂鸦→AI 角色 + note](https://x.com/teddypooh_bear/status/2098035177968824347) — teddypooh_bear · 来源 `existing`
+- [Sketch/Doodle 完整 walkthrough：草图只锁构图](https://x.com/atlas_remake/status/2097987154890944892) — atlas_remake · 来源 `existing`
+- [涂鸦一笔变插画](https://x.com/chrno001/status/2097972662828155319) — chrno001 · 来源 `existing`
+- [Sketch 关键词 + 线情绪怎么写](https://x.com/wenwen11703261/status/2097963306116084142) — wenwen11703261 · 来源 `existing`
+- [Sketch → 油画成片](https://x.com/Mayorkng98/status/2097930655375970768) — Mayorkng98 · 来源 `existing`
+- [Sketch 实测 walkthrough 视频](https://x.com/bartslodyczka/status/2097906238088765909) — bartslodyczka · 来源 `existing`
+- [涂鸦骑士 → Chibi → GIF](https://x.com/mtkapi/status/2097877501745795432) — mtkapi · 来源 `existing`
+- [画质不是杀招，Sketch 才是](https://x.com/tatsumoto2222/status/2097858154793222529) — tatsumoto2222 · 来源 `existing`
+- [Sketch：不会画画也能迭代出片](https://x.com/derrickcchoi/status/2097703973671334359) — derrickcchoi · 来源 `existing`
+- [零画功 Sketch：棒人+角色图→完整场景](https://x.com/sunouku/status/2097696764103201143) — sunouku · 来源 `existing`
+- [鼠标手绘 Sketch 也能懂](https://x.com/MathisYanis/status/2097650763174391836) — MathisYanis · 来源 `existing`
+- [Sketch 画框做封面布局](https://x.com/tokenai888/status/2097648993388093656) — tokenai888 · 来源 `existing`
+- [Sketch 演示视频](https://x.com/minchoi/status/2097641752169427250) — minchoi · 来源 `existing`
+- [Sketch 动漫海报](https://x.com/lycoris_zephyr/status/2097612107818664107) — lycoris_zephyr · 来源 `existing`
+- [火柴人哥斯拉](https://x.com/GeekCatX/status/2097608369947435116) — GeekCatX · 来源 `existing`
+- [Sketch 前后对比](https://x.com/ontm0422ai/status/2097585415264125325) — ontm0422ai · 来源 `existing`
+- [Sketch 打光指南](https://x.com/micchan8_/status/2097566459308417382) — micchan8_ · 来源 `existing`
+- [手绘点选编辑](https://x.com/yupi996/status/2097546394827632727) — yupi996 · 来源 `existing`
+- [Sketch 锁版 + Comments 只改一处 + Templates 出初稿](https://x.com/udhk_official/status/2101929747664003197) — udhk_official · 来源 `existing`
+- [照片→写实素描：四步流程可复用](https://x.com/Alina_with_Ai/status/2102358953489481762) — Alina_with_Ai · 来源 `existing`
+- [连环漫画完整 Chat 分享：过程比单条 prompt 更值钱](https://x.com/bajolacurva/status/2103138227351679091) — bajolacurva · 来源 `existing`
+- [Images 2.5 Sketch 中秋兔 × Canva 动画：捣麻糬社媒动效链](https://x.com/revolvtech/status/2103468404414054755) — revolvtech · 来源 `existing`
+- [てんねん画像変換パック：線画/鉛筆/马克笔/点绘（2.5加餐）](https://x.com/munou_ac/status/2104392771369087290) — munou_ac · 来源 `existing`
+- [便利贴 Rough Sketch→Image 2.5→Seedance](https://x.com/creo14/status/2104812309973807536) — creo14 · 来源 `existing`
+- [咖啡吧三态：草图+渲染+爆炸图→Seedance](https://x.com/AndyAI_/status/2104809890086891806) — AndyAI_ · 来源 `existing`
+- [Sketch→成图四步：@sketch 手绘→局部迭代→Markup](https://x.com/alicialyttle/status/2105308230079394193) — alicialyttle · 来源 `existing`
+
+### Style & Intelligence（270）
+
+- [Cyberpunk Metropolis At Night](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [San Francisco Palette Knife Painting](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Retro Futuristic Space Colony](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Inverted City Skyfall](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Cosmic Mosaic of Earth and Stars](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Premium Miniature Diorama of a Landmark](https://x.com/Naiknelofar788/status/2097580884098764800) — simeon-sanai · 来源 `atlascloud`
+- [Photoreal Model Kit of White and Gold Paladin](https://x.com/getkomusen/status/2097554072559870011) — 四季橘/Shikikitsu@AIイラストとTRPG(希望) · 来源 `atlascloud`
+- [Candid Travel Photo at Historic Wall](https://x.com/Aqsahere_/status/2097693634569396706) — Aqsa · 来源 `atlascloud`
+- [Vintage Travel Poster for Location](https://x.com/Goodmanprotocol/status/2097674044476887399) — Saul Goodman · 来源 `atlascloud`
+- [Macro Photo of Butterfly Eye, Cat Whisker](https://x.com/akagi401/status/2097671688901230789) — 赤城（あかぎ） · 来源 `atlascloud`
+- [Luxury Watch on Marble Mockup](https://x.com/PoyoAPI/status/2097665956986097930) — PoYo AI · 来源 `atlascloud`
+- [Premium Coffee Bag Product Mockup](https://x.com/PoyoAPI/status/2097665142901149737) — PoYo AI · 来源 `atlascloud`
+- [Fashion E-commerce Lookbook Poster](https://x.com/LiEvanna85716/status/2097663816339427547) — 诗泳研AI · 来源 `atlascloud`
+- [Miniature Travel Scene with Landmark](https://x.com/Naiknelofar788/status/2097646788258021837) — simeon-sanai · 来源 `atlascloud`
+- [Editorial Portrait Of Woman Overlooking City](https://x.com/listudio/status/2097635375145762886) — leolee · 来源 `atlascloud`
+- [Cinematic Portrait Of Woman In Sunlit Cafe](https://x.com/listudio/status/2097635211878281588) — leolee · 来源 `atlascloud`
+- [Asymmetrical Editorial Half-Face Portrait](https://x.com/VIBEQUIRKLABS/status/2097609710409261450) — Nailai7981 · 来源 `atlascloud`
+- [Premium Editorial Art Poster for a Location](https://x.com/Goodmanprotocol/status/2097608627196744151) — Saul Goodman · 来源 `atlascloud`
+- [Warm Night Scene of Woman Reading at Home](https://x.com/liyue_ai/status/2097569635277431117) — 李岳 · 来源 `atlascloud`
+- [Deluxe Parfait of Disliked Foods](https://x.com/TlanoAI/status/2097559120086020595) — とらの · 来源 `atlascloud`
+- [Showa-Era Japanese Vintage Travel Poster](https://x.com/Goodmanprotocol/status/2097542746273726753) — Saul Goodman · 来源 `atlascloud`
+- [Cinematic Portrait on a Subway Platform](https://x.com/weiinberg/status/2097539717973627013) — Weinberg · 来源 `atlascloud`
+- [High-Angle Portrait in Qipao](https://x.com/BubbleBrain/status/2097513469172129825) — BubbleBrain · 来源 `atlascloud`
+- [Flooded Plain with Mismatched Reflection](https://x.com/JohnnyWang8802/status/2097458513702515165) — Johnny Wang · 来源 `atlascloud`
+- [Vocaloid MV Style 3x3 Grid](https://x.com/tuzi_ai/status/2097441918187675744) — 兔妹_兔子 · 来源 `atlascloud`
+- [16-Bit Crow Sprite Sheet](https://x.com/CharlesUchi_Dev/status/2097418434929705291) — CharlesUChi · 来源 `atlascloud`
+- [Low-Angle Gladiator on Horseback](https://x.com/hckinz/status/2097416227908153591) — Jay Sensei👾 · 来源 `atlascloud`
+- [Close-Up of Reef with Octopus](https://x.com/ivanainai/status/2097410244032835933) — Ivana · 来源 `atlascloud`
+- [Cinematic Anamorphic Still of Women in Peony](https://x.com/johnAGI168/status/2097523873059147957) — John · 来源 `atlascloud`
+- [Woman Among Dense Pink Flowering Branches](https://x.com/dreamydigiarts/status/2097520379791135019) — dreamy digital arts · 来源 `atlascloud`
+- [Robot on Beach at Sunset](https://x.com/LOWREZZ_AI/status/2097473340739088681) — LOWREZZ · 来源 `atlascloud`
+- [Cyberpunk Fluffy Wolf Ears Outfit](https://x.com/towa_AIillust/status/2097467881432957313) — towa💎AIart · 来源 `atlascloud`
+- [Close-Up Selfie of Young Woman](https://x.com/kaanakz/status/2097420908151337170) — Kaan · 来源 `atlascloud`
+- [1980s President Welcoming Alien on White House Lawn](https://x.com/Tech2Wild/status/2097406613753598284) — Tech2Wild · 来源 `atlascloud`
+- [Tang Dynasty Royal Banquet Movie Still](https://x.com/ponyodong/status/2097507140827283590) — 波妞PONYO · 来源 `atlascloud`
+- [Realistic Fashion Photo of East Asian Woman](https://x.com/NguynTu135869/status/2097664651135942959) — T 1 to 9 · 来源 `atlascloud`
+- [Taiwanese Woman Portrait With Black Mist Filter](https://x.com/BubbleBrain/status/2097643392016777244) — BubbleBrain · 来源 `atlascloud`
+- [Red Spider Lily By River After Rain](https://x.com/nomanix_ai/status/2097595823311995120) — NOMANIX · 来源 `atlascloud`
+- [Rainy Street Scene After Closing](https://x.com/morphedai/status/2097671548249243707) — Morphed · 来源 `atlascloud`
+- [Fashion Editorial with Wind and Silk](https://x.com/morphedai/status/2097671310268576070) — Morphed · 来源 `atlascloud`
+- [Realistic iPhone Photo of Tesla Model Y](https://x.com/blueemi99/status/2097628444926357859) — bluedev · 来源 `atlascloud`
+- [Dusk Eco-Future City With Moon](https://x.com/AndromedaAlien3/status/2097624075661369431) — AndromedaAlien · 来源 `atlascloud`
+- [Large Army With Dragon In Rain](https://x.com/uzuyanurp/status/2097593368100696215) — ぬる（温） · 来源 `atlascloud`
+- [Gray Netherland Dwarf Rabbit Jumping](https://x.com/LapinBijouAI/status/2097582657928610015) — LapinBijou（ラパンビジュー）@AIイラスト＆AI漫画 · 来源 `atlascloud`
+- [Anime Couple In Park High Detail](https://x.com/cvrdnppls/status/2097557176239919132) — cvrdnppls · 来源 `atlascloud`
+- [Dream Of Red Mansions Long Scroll](https://x.com/cherie899222/status/2097672941958033595) — 拾安SHI AN · 来源 `atlascloud`
+- [Desert Brutalism Architecture Series](https://x.com/sebatheepan/status/2097452682021580912) — Pan · 来源 `atlascloud`
+- [Golden Hour Street Walk Photograph](https://x.com/nicolecreats/status/2097286623327383930) — Nicole · 来源 `atlascloud`
+- [Luxury Travel Poster Collection](https://x.com/KrishnaBio1/status/2095382091873558783) — KrishnaG · 来源 `atlascloud`
+- [Candid Portrait in Urban Park](https://x.com/Aqsahere_/status/2095351414524608662) — Aqsa · 来源 `atlascloud`
+- [Desert Assassin Character Reference Sheet](https://x.com/sebatheepan/status/2095939106622607411) — Pan · 来源 `atlascloud`
+- [East Asian Woman Fashion Photo in Lounge](https://x.com/johnAGI168/status/2095895235767181468) — John · 来源 `atlascloud`
+- [Vintage Travel Postage Stamp Artwork](https://x.com/Naiknelofar788/status/2095856946075283552) — simeon-sanai · 来源 `atlascloud`
+- [Vintage Travel Poster of Iconic Structure](https://x.com/Naiknelofar788/status/2095774387857392008) — simeon-sanai · 来源 `atlascloud`
+- [Candid Fashion Portrait in Parking Garage](https://x.com/johnAGI168/status/2095746258505802002) — John · 来源 `atlascloud`
+- [Handcrafted Miniature Food Scene](https://x.com/Naiknelofar788/status/2095703211374219472) — simeon-sanai · 来源 `atlascloud`
+- [Storefront Miniature Diorama](https://x.com/Naiknelofar788/status/2095477330059903223) — simeon-sanai · 来源 `atlascloud`
+- [Iconic Structure Miniature Diorama](https://x.com/Naiknelofar788/status/2095336325977444847) — simeon-sanai · 来源 `atlascloud`
+- [Asymmetric High-Fashion Studio Portrait](https://x.com/abs_uiux/status/2097584540382593530) — Abkr Sadiq · 来源 `atlascloud`
+- [Wind-Carved White Maze Landscape](https://x.com/uzuyanurp/status/2097419085592342833) — ぬる（温） · 来源 `atlascloud`
+- [White Dragon Knight and Small Stone](https://x.com/uzuyanurp/status/2097279496764469517) — ぬる（温） · 来源 `atlascloud`
+- [Confident Man Editorial Portrait](https://x.com/abs_uiux/status/2097223313592316111) — Abkr Sadiq · 来源 `atlascloud`
+- [Full-Body Studio Fashion Portrait](https://x.com/abs_uiux/status/2097155462961811901) — Abkr Sadiq · 来源 `atlascloud`
+- [Luxury Travel Campaign Masterpiece](https://x.com/KrishnaBio1/status/2097133470795661602) — KrishnaG · 来源 `atlascloud`
+- [Blue Mage Master's Morning Routine](https://x.com/uzuyanurp/status/2097102987479150635) — ぬる（温） · 来源 `atlascloud`
+- [Ship Arriving at White Chalk Coast](https://x.com/uzuyanurp/status/2097076331905445944) — ぬる（温） · 来源 `atlascloud`
+- [Sea Elf Fisherman Character Portrait](https://x.com/uzuyanurp/status/2096898637347573919) — ぬる（温） · 来源 `atlascloud`
+- [Professional Studio Headshot Portrait](https://x.com/abs_uiux/status/2096689114175123802) — Abkr Sadiq · 来源 `atlascloud`
+- [Confident Man In Luxurious Modern Interior](https://x.com/abs_uiux/status/2096670673426907209) — Abkr Sadiq · 来源 `atlascloud`
+- [Fantasy Spearman Sleeping at Desk](https://x.com/uzuyanurp/status/2096560860282208603) — ぬる（温） · 来源 `atlascloud`
+- [Dragon Knight Resting in the Shade](https://x.com/uzuyanurp/status/2096465369695428684) — ぬる（温） · 来源 `atlascloud`
+- [Stylish Man in Cozy Evening Library](https://x.com/abs_uiux/status/2096199612251914354) — Abkr Sadiq · 来源 `atlascloud`
+- [Dullahan Mail Carrier on Autumn Night](https://x.com/uzuyanurp/status/2096179920368238611) — ぬる（温） · 来源 `atlascloud`
+- [Full-Body Editorial Portrait in Burgundy](https://x.com/abs_uiux/status/2096125260907127091) — Abkr Sadiq · 来源 `atlascloud`
+- [Blue Mage Master's Afternoon](https://x.com/uzuyanurp/status/2096109378751668527) — ぬる（温） · 来源 `atlascloud`
+- [Sunset Over Cracked Earth With Flames](https://x.com/uzuyanurp/status/2096003874826191217) — ぬる（温） · 来源 `atlascloud`
+- [Vintage Sailing Ship At Golden Sunset](https://x.com/KrishnaBio1/status/2095905906462511571) — KrishnaG · 来源 `atlascloud`
+- [White Dragon Knight Checking Wing Injury](https://x.com/uzuyanurp/status/2095830574170878306) — ぬる（温） · 来源 `atlascloud`
+- [Traveler Mending Blue Cloth In Volcanic City](https://x.com/uzuyanurp/status/2095787201951051928) — ぬる（温） · 来源 `atlascloud`
+- [Morning in a Mirror World with a Spearman](https://x.com/uzuyanurp/status/2095663529978409044) — ぬる（温） · 来源 `atlascloud`
+- [Blue Mage Master Luna Before Dawn](https://x.com/uzuyanurp/status/2095640035727155321) — ぬる（温） · 来源 `atlascloud`
+- [Landscape Where Fire Leaks from the Earth](https://x.com/uzuyanurp/status/2095636063838666920) — ぬる（温） · 来源 `atlascloud`
+- [Night Black Dragon Knight Luna](https://x.com/uzuyanurp/status/2095472083782553700) — ぬる（温） · 来源 `atlascloud`
+- [Frieren and Fern in a Good Place](https://x.com/AItomato2101/status/2095362678827151668) — TOMATO🍅トマト · 来源 `atlascloud`
+- [Hills Carved by Wind and Rain](https://x.com/uzuyanurp/status/2095239133849661849) — ぬる（温） · 来源 `atlascloud`
+- [Ancient Lady with Fan Before Bamboo](https://x.com/liyue_ai/status/2097526256770154529) — 李岳 · 来源 `atlascloud`
+- [Police Rescue Robots Towing Lifeboat](https://x.com/kabumira862571/status/2097315751250235527) — カーブミラー · 来源 `atlascloud`
+- [Urban Observatory Daytime CCD Photo](https://x.com/liyue_ai/status/2097237060616872150) — 李岳 · 来源 `atlascloud`
+- [Vertical iPhone Lifestyle Portrait](https://x.com/liyue_ai/status/2097225500976443426) — 李岳 · 来源 `atlascloud`
+- [New Chinese Style Floral Window Poster](https://x.com/liyue_ai/status/2097204639863287913) — 李岳 · 来源 `atlascloud`
+- [Photorealistic Editorial Portrait of East Asian Woman](https://x.com/VIBEQUIRKLABS/status/2097099987809456636) — Nailai7981 · 来源 `atlascloud`
+- [Police Heavy Machinery Unit Robots Cleaning River](https://x.com/kabumira862571/status/2096948031438688526) — カーブミラー · 来源 `atlascloud`
+- [Photorealistic Editorial Portrait with Heart-Oval Face](https://x.com/VIBEQUIRKLABS/status/2096947059949777280) — Nailai7981 · 来源 `atlascloud`
+- [iPhone Portrait of a Young Woman](https://x.com/liyue_ai/status/2096893347084583383) — 李岳 · 来源 `atlascloud`
+- [Zen Woman by Water in Summer](https://x.com/liyue_ai/status/2096838519918596234) — 李岳 · 来源 `atlascloud`
+- [Cowboy Shot Portrait of East Asian Woman](https://x.com/VIBEQUIRKLABS/status/2096619772494401877) — Nailai7981 · 来源 `atlascloud`
+- [Urban Rooftop Book Cafe Fashion Shot](https://x.com/liyue_ai/status/2096584929681559777) — 李岳 · 来源 `atlascloud`
+- [Photorealistic Editorial Portrait Of East Asian Woman](https://x.com/VIBEQUIRKLABS/status/2096574058548936999) — Nailai7981 · 来源 `atlascloud`
+- [Oriental Zen Minimalist Cover Poster](https://x.com/liyue_ai/status/2096441444366180494) — 李岳 · 来源 `atlascloud`
+- [Police Heavy Machinery Unit Robot Team](https://x.com/kabumira862571/status/2096224656726585747) — カーブミラー · 来源 `atlascloud`
+- [Daytime Bright CCD Urban Sports Life Photo](https://x.com/liyue_ai/status/2096163528042528819) — 李岳 · 来源 `atlascloud`
+- [Zen Minimalist Vertical Cover Poster](https://x.com/liyue_ai/status/2096109254952497583) — 李岳 · 来源 `atlascloud`
+- [Woman Sitting by Round Window](https://x.com/liyue_ai/status/2095791219011924165) — 李岳 · 来源 `atlascloud`
+- [Police Robot Squad Stopping Runaway Truck](https://x.com/kabumira862571/status/2095521754118750427) — カーブミラー · 来源 `atlascloud`
+- [Full-Body Editorial Portrait of Young Woman](https://x.com/VIBEQUIRKLABS/status/2095437068520521823) — Nailai7981 · 来源 `atlascloud`
+- [Photorealistic Waist-Up Portrait with Glasses](https://x.com/VIBEQUIRKLABS/status/2095336304334827847) — Nailai7981 · 来源 `atlascloud`
+- [Zen Minimalist Cover Poster with Woman and Wind Chime](https://x.com/liyue_ai/status/2095323390584430852) — 李岳 · 来源 `atlascloud`
+- [Post-Apocalyptic City with Green Vegetation](https://x.com/tuzi_ai/status/2097428055287316898) — 兔妹_兔子 · 来源 `atlascloud`
+- [Japanese Woman with Tanuki-Like Face at Night](https://x.com/AI_money_club/status/2096921585076605167) — こやす69＠AIプロンプト屋 · 来源 `atlascloud`
+- [Dolphin's View of Women in Glass Aquarium](https://x.com/AI_money_club/status/2096434210726662386) — こやす69＠AIプロンプト屋 · 来源 `atlascloud`
+- [Polymer Clay Miniature Brand Store Scene](https://x.com/MrDasOnX/status/2095792845370376218) — Mr Das · 来源 `atlascloud`
+- [Fashion Ad with Tilted Ground Shot](https://x.com/3three_AI/status/2097575621870399517) — 三个三 · 来源 `atlascloud`
+- [Hand-Drawn Anime Duel with Cherry Blossoms](https://x.com/3three_AI/status/2097575618166788158) — 三个三 · 来源 `atlascloud`
+- [Black Haunted Bride Gothic Wedding Gown](https://x.com/towa_AIillust/status/2095500975419359440) — towa💎AIart · 来源 `atlascloud`
+- [Moody Cinematic Portrait of East Asian Woman](https://x.com/woleswoosh/status/2097573467650760747) — Feyber · 来源 `atlascloud`
+- [Cinematic Night Street Portrait on Wet Crosswalk](https://x.com/woleswoosh/status/2097542513347211584) — Feyber · 来源 `atlascloud`
+- [Close-Up Portrait with Glowing Gold Eyes](https://x.com/woleswoosh/status/2097481863761887504) — Feyber · 来源 `atlascloud`
+- [Photorealistic Portrait with Glasses and Wink](https://x.com/woleswoosh/status/2097451161402151290) — Feyber · 来源 `atlascloud`
+- [Analog-Film Style Portrait with Tousled Hair](https://x.com/woleswoosh/status/2097384473432293679) — Feyber · 来源 `atlascloud`
+- [Cinematic Portrait Floating in Dark Water](https://x.com/woleswoosh/status/2097354279916888095) — Feyber · 来源 `atlascloud`
+- [Studio Beauty Portrait with Side Braid](https://x.com/woleswoosh/status/2097293876340179261) — Feyber · 来源 `atlascloud`
+- [Portrait of Woman in Car with Hijab](https://x.com/woleswoosh/status/2097263679683064133) — Feyber · 来源 `atlascloud`
+- [Woman Taking Selfie in Hijab](https://x.com/woleswoosh/status/2097233478118977605) — Feyber · 来源 `atlascloud`
+- [Portrait of Woman Looking Over Shoulder](https://x.com/woleswoosh/status/2097203280283603088) — Feyber · 来源 `atlascloud`
+- [Portrait of Woman with Glasses](https://x.com/woleswoosh/status/2097173083400630755) — Feyber · 来源 `atlascloud`
+- [Close-Up Portrait with Vivid Lipstick](https://x.com/woleswoosh/status/2097052282793906430) — Feyber · 来源 `atlascloud`
+- [Portrait with Wet Hair and Bare Shoulder](https://x.com/woleswoosh/status/2097022087202324657) — Feyber · 来源 `atlascloud`
+- [Cinematic Portrait of East Asian Woman](https://x.com/woleswoosh/status/2096991893506740607) — Feyber · 来源 `atlascloud`
+- [Photorealistic Portrait with Glasses](https://x.com/woleswoosh/status/2096931500042428691) — Feyber · 来源 `atlascloud`
+- [Cinematic Portrait with Honey Highlights](https://x.com/woleswoosh/status/2096901289011720289) — Feyber · 来源 `atlascloud`
+- [Photorealistic Portrait with Bob Haircut](https://x.com/woleswoosh/status/2096871097765441745) — Feyber · 来源 `atlascloud`
+- [Portrait of Woman in Hijab and Cap](https://x.com/woleswoosh/status/2096840896549413195) — Feyber · 来源 `atlascloud`
+- [Selfie Portrait in Chiffon Hijab](https://x.com/woleswoosh/status/2096629501094776874) — Feyber · 来源 `atlascloud`
+- [Cinematic Portrait of Tearful East Asian Woman](https://x.com/woleswoosh/status/2096538910608482602) — Feyber · 来源 `atlascloud`
+- [Portrait of Woman with Jeweled Lace Eyepatch](https://x.com/woleswoosh/status/2096508702639411581) — Feyber · 来源 `atlascloud`
+- [Intense Cinematic Portrait with Messy Hair](https://x.com/woleswoosh/status/2096478504644645015) — Feyber · 来源 `atlascloud`
+- [Close-Up Portrait with Glossy Dark Hair](https://x.com/woleswoosh/status/2096448310663921861) — Feyber · 来源 `atlascloud`
+- [Smiling Sun-Kissed Portrait with Sweat Sheen](https://x.com/woleswoosh/status/2096387910987624710) — Feyber · 来源 `atlascloud`
+- [Expressive Portrait with Winged Eyeliner](https://x.com/woleswoosh/status/2096327510635991429) — Feyber · 来源 `atlascloud`
+- [Selfie Portrait with Kissing Expression](https://x.com/woleswoosh/status/2096297308283384190) — Feyber · 来源 `atlascloud`
+- [Portrait of Smiling Young Woman](https://x.com/woleswoosh/status/2096206720586375364) — Feyber · 来源 `atlascloud`
+- [Selfie of Woman with Half-Up Hair](https://x.com/woleswoosh/status/2096176520549318738) — Feyber · 来源 `atlascloud`
+- [Earth Swallowed By Black Hole Phases](https://x.com/W3N_LYCO5/status/2096690800725741573) — Phenryx (LY:CO5) × ROCCO / CARI (≈C×Si fam) · 来源 `atlascloud`
+- [Cyberpunk Warrior vs. Mechanical Boss Characters](https://x.com/yourPlugAI/status/2095732682063761804) — Gilbert Odera | Your AI Plug · 来源 `atlascloud`
+- [Celestial Goddess Descending Before Palace](https://x.com/nicebabycat/status/2096876429224906820) — 韦小宝 · 来源 `atlascloud`
+- [Celestial Maiden in Sunlit Three-Quarter View](https://x.com/nicebabycat/status/2096876425064439828) — 韦小宝 · 来源 `atlascloud`
+- [Celestial Maiden Seated by Jade Pool](https://x.com/nicebabycat/status/2096876421620941084) — 韦小宝 · 来源 `atlascloud`
+- [Celestial Goddess on Jade Palace Steps](https://x.com/nicebabycat/status/2096876418319958052) — 韦小宝 · 来源 `atlascloud`
+- [Portrait in Ancient Chinese Ritual Shrine](https://x.com/nicebabycat/status/2096779399899328788) — 韦小宝 · 来源 `atlascloud`
+- [Portrait of Woman in Dark Ritual Shrine](https://x.com/nicebabycat/status/2096632565788762390) — 韦小宝 · 来源 `atlascloud`
+- [Close-Up Portrait at Nighttime Nuo Festival](https://x.com/nicebabycat/status/2096504323312382434) — 韦小宝 · 来源 `atlascloud`
+- [Beer with Dense Foam Crown](https://x.com/ou_zhen599/status/2097658492459135054) — Loriel.AI · 来源 `atlascloud`
+- [Tofu Cube Lifted from Stew](https://x.com/ou_zhen599/status/2097658335675994423) — Loriel.AI · 来源 `atlascloud`
+- [Spoonful of Chili Relish](https://x.com/ou_zhen599/status/2097658175029944470) — Loriel.AI · 来源 `atlascloud`
+- [Close-Up Portrait of Woman in Living Room](https://x.com/AIqoro/status/2097539643944362184) — AI Qoro · 来源 `atlascloud`
+- [Portrait of Woman Reclining in Dim Bedroom](https://x.com/nicolecreats/status/2097493188617650417) — Nicole · 来源 `atlascloud`
+- [Dreamy Portrait of Woman in Summer Grass](https://x.com/nicolecreats/status/2097443863359344993) — Nicole · 来源 `atlascloud`
+- [Portrait of Woman by Bright Blue Harbor](https://x.com/nicolecreats/status/2097351504822935966) — Nicole · 来源 `atlascloud`
+- [Paris Street Portrait of Young Woman](https://x.com/Zoyavelle/status/2097183799348220253) — Zoya · 来源 `atlascloud`
+- [Candid Subway Portrait at Night](https://x.com/boniusex/status/2097124005983535481) — 王大锤 · 来源 `atlascloud`
+- [Watch with Ice and Smoke Shockwave](https://x.com/ou_zhen599/status/2096958600673706318) — Loriel.AI · 来源 `atlascloud`
+- [Layered Bakery Spread with Depth](https://x.com/ou_zhen599/status/2096946455848136979) — Loriel.AI · 来源 `atlascloud`
+- [Softly Lit Bedroom Portrait in Slip Dress](https://x.com/boniusex/status/2096577581835579701) — 王大锤 · 来源 `atlascloud`
+- [Car with Explosive Dust Plume Contrast](https://x.com/ou_zhen599/status/2096563449618981234) — Loriel.AI · 来源 `atlascloud`
+- [Witch Silhouette Backlit by Celestial Fire](https://x.com/ou_zhen599/status/2096560097153671532) — Loriel.AI · 来源 `atlascloud`
+- [Tomato Sauce Heart Rising from Koshari Bowl](https://x.com/ou_zhen599/status/2096532359680299351) — Loriel.AI · 来源 `atlascloud`
+- [Chess Pieces Sculpted from Noodle Strands](https://x.com/ou_zhen599/status/2096506089797984562) — Loriel.AI · 来源 `atlascloud`
+- [Sesame Oil Bottle with Boxer Arms in Ring](https://x.com/ou_zhen599/status/2096505880498040989) — Loriel.AI · 来源 `atlascloud`
+- [Compact Modern Apartment Kitchen Counter Scene](https://x.com/boniusex/status/2096440257462079554) — 王大锤 · 来源 `atlascloud`
+- [Shawarma Wrap Angled Upward Like a Rocket](https://x.com/ou_zhen599/status/2096263714651373842) — Loriel.AI · 来源 `atlascloud`
+- [Banana Mascot Holding Oversized Can](https://x.com/ou_zhen599/status/2096263504454128117) — Loriel.AI · 来源 `atlascloud`
+- [East Asian Woman Candid Night Photo](https://x.com/boniusex/status/2096208708086956425) — 王大锤 · 来源 `atlascloud`
+- [Cookie Cream as Miniature Skating Surface](https://x.com/ou_zhen599/status/2096193544428098025) — Loriel.AI · 来源 `atlascloud`
+- [Roller Coaster Track Made of Stacked Crisps](https://x.com/ou_zhen599/status/2096181870845403269) — Loriel.AI · 来源 `atlascloud`
+- [Red Spotlight Zones Behind Hero Bucket](https://x.com/ou_zhen599/status/2096170726143537371) — Loriel.AI · 来源 `atlascloud`
+- [Glossy Noodle Stream as Vertical Motion Line](https://x.com/ou_zhen599/status/2096169883621044504) — Loriel.AI · 来源 `atlascloud`
+- [Cinematic 2.5D Gouache Animation](https://x.com/itsPixieVerse/status/2096154555826483608) — PixieVerse · 来源 `atlascloud`
+- [Moody Cinematic Portrait in Darkness](https://x.com/AIqoro/status/2096043326659317787) — AI Qoro · 来源 `atlascloud`
+- [Giant Man Beside Statue of Liberty](https://x.com/AIqoro/status/2095917625285247187) — AI Qoro · 来源 `atlascloud`
+- [Golden Hour Portrait on Rustic Porch](https://x.com/AIqoro/status/2095887975976776156) — AI Qoro · 来源 `atlascloud`
+- [Cinematic Portrait in Meadow](https://x.com/AIqoro/status/2095762205509881891) — AI Qoro · 来源 `atlascloud`
+- [Vertical Candid Portrait of Woman](https://x.com/boniusex/status/2095469801179369880) — 王大锤 · 来源 `atlascloud`
+- [Diagonal Bar with Torn Flavor Zone](https://x.com/ou_zhen599/status/2095425021506429294) — Loriel.AI · 来源 `atlascloud`
+- [Female Portrait in Oval Mirror](https://x.com/ou_zhen599/status/2095424840970936382) — Loriel.AI · 来源 `atlascloud`
+- [Pint Glass Vortex in Desert](https://x.com/ou_zhen599/status/2095424645956800687) — Loriel.AI · 来源 `atlascloud`
+- [Beer Bottle in Foreground](https://x.com/ou_zhen599/status/2095424495117037808) — Loriel.AI · 来源 `atlascloud`
+- [Menacing Figure in Sharp Profile](https://x.com/abulu8/status/2097733554990186638) — Syed Abuthahir ∞ · 来源 `atlascloud`
+- [Fictional Dating App Advertisement](https://x.com/Egline_Samoei/status/2097720789009109025) — Egline Samoei · 来源 `atlascloud`
+- [Rooftop Radio Portrait Before Sunrise](https://x.com/morphedai/status/2097867664861384778) — Morphed · 来源 `atlascloud`
+- [Empty Fushimi Inari Tunnel at Dawn](https://x.com/itsBubleAI/status/2097858619639251297) — Buble AI · 来源 `atlascloud`
+- [Inner World Based on AI Art Preferences](https://x.com/FufuJiangshi/status/2097809058384470276) — 符符 Fufu｜阿山 · 来源 `atlascloud`
+- [Macro Shot Of Futuristic City Processor](https://x.com/lifeafterprompt/status/2097744594402500997) — Dominic Reed · 来源 `atlascloud`
+- [Symbolic Self-Portrait Of Language And Code](https://x.com/ryatteau/status/2097842586174038140) — Ron Yatteau · 来源 `atlascloud`
+- [Alien World With Mediterranean Retro-Futurism](https://x.com/wonder_villas/status/2097869977890017784) — Wonder Villas · 来源 `atlascloud`
+- [Portrait of the Cryo Archon Tsaritsa Anastasya](https://x.com/livybabie/status/2096279511134310469) — Olivia Bernardo · 来源 `atlascloud`
+- [Bus Stop In The Morning Mist](https://x.com/IDATSUKA/status/2097522285846679567) — IDATSUKA · 来源 `atlascloud`
+- [Laundromat Night With Jellyfish And Cosmic Forecast](https://x.com/IDATSUKA/status/2097471807184060613) — IDATSUKA · 来源 `atlascloud`
+- [Wuxia Female Warrior Portrait](https://x.com/AIVideoHub_/status/2097316525321654359) — AIVideoHub 🕊️ · 来源 `atlascloud`
+- [Rural Retro Phone Photo of Woman](https://x.com/AIVideoHub_/status/2097284566549692828) — AIVideoHub 🕊️ · 来源 `atlascloud`
+- [Two Women in Qipao in Chinese Garden](https://x.com/AIVideoHub_/status/2096404303959503344) — AIVideoHub 🕊️ · 来源 `atlascloud`
+- [Selfie of a Dancer in Grey Tones](https://x.com/AIVideoHub_/status/2096146368003973632) — AIVideoHub 🕊️ · 来源 `atlascloud`
+- [K-Pop Concert Stage Editorial Photography](https://x.com/AIVideoHub_/status/2095823778794369489) — AIVideoHub 🕊️ · 来源 `atlascloud`
+- [Elegant East Asian Woman At Stone Balcony](https://x.com/AIVideoHub_/status/2095775342602625209) — AIVideoHub 🕊️ · 来源 `atlascloud`
+- [Painterly Landscape with Dramatic Cumulus Clouds](https://x.com/churvikv/status/2095472478340468762) — Viki · 来源 `atlascloud`
+- [Link Chased By Puppet Chickens](https://x.com/mesoelfy/status/2097838564465582546) — Elfy · 来源 `atlascloud`
+- [Bali Rice Terraces At Dawn](https://x.com/itsBubleAI/status/2097494047199818022) — Buble AI · 来源 `atlascloud`
+- [Prince Of Persia Jumping Pixel Art](https://x.com/mesoelfy/status/2097368057140158959) — Elfy · 来源 `atlascloud`
+- [Gentle Shinigami Guiding Souls](https://x.com/FufuJiangshi/status/2097090034424021024) — 符符 Fufu｜阿山 · 来源 `atlascloud`
+- [Gold Talismans In The Dark Night](https://x.com/FufuJiangshi/status/2096968173023383804) — 符符 Fufu｜阿山 · 来源 `atlascloud`
+- [Bride's Dream At The Boundary](https://x.com/FufuJiangshi/status/2096937526527422714) — 符符 Fufu｜阿山 · 来源 `atlascloud`
+- [Yokai Reading In A Rainy Room](https://x.com/FufuJiangshi/status/2096905063075836322) — 符符 Fufu｜阿山 · 来源 `atlascloud`
+- [Photorealistic Candid Portrait of a Sailor](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Period-Accurate 1969 Crowd Scene](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Nostalgic Christmas Card with Teddy Bear](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Vintage Toy Airplane Collectible in Blister Pack](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `atlascloud`
+- [Pixel Art Sprite Sheet of Fox Character](https://x.com/higgsfield_ai/status/2097849478506320056) — Higgsfield AI 🧩 · 来源 `atlascloud`
+- [Apple Foldable Phone Concept Infographic](https://x.com/Naiknelofar788/status/2097877598118531379) — simeon-sanai · 来源 `atlascloud`
+- [Close-Up Beauty Portrait of Young East Asian Woman](https://x.com/BubbleBrain/status/2097880651714441590) — BubbleBrain · 来源 `atlascloud`
+- [Asian Woman at Coastal Road Sunset](https://x.com/nicolecreats/status/2097802476594315569) — Nicole · 来源 `atlascloud`
+- [Water-Level Macro of Lotus Leaf Island](https://x.com/JohnnyWang8802/status/2097778188038643835) — Johnny Wang · 来源 `atlascloud`
+- [Giant Three-Pronged Claw with Katana Edge](https://x.com/AItomato2101/status/2097723918736035884) — TOMATO🍅トマト · 来源 `atlascloud`
+- [Ambassador of a Season in Morning Light](https://x.com/livybabie/status/2097773821830869048) — Olivia Bernardo · 来源 `atlascloud`
+- [Geometric Gold Crown Profile Portrait](https://x.com/abulu8/status/2096385146773721182) — Syed Abuthahir ∞ · 来源 `atlascloud`
+- [Radiant Princess with Diamond Tiara](https://x.com/abulu8/status/2095998252747473042) — Syed Abuthahir ∞ · 来源 `atlascloud`
+- [Close-Up Portrait of an East Asian Woman in Wuxia Style](https://x.com/AIVideoHub_/status/2095524016295666021) — AIVideoHub 🕊️ · 来源 `atlascloud`
+- [Full-Body Portrait of a Woman in Casual Home Setting](https://x.com/AIVideoHub_/status/2095446985310630347) — AIVideoHub 🕊️ · 来源 `atlascloud`
+- [Chibi Character Sprite Sheet with 16 Poses](https://x.com/zibxx/status/2098026042946400703) — Zibá · 来源 `atlascloud`
+- [Photorealistic Smartphone Selfie in Bedroom](https://x.com/listudio/status/2098007812228120782) — leolee · 来源 `atlascloud`
+- [Cinematic Portrait of a Woman in Paris](https://x.com/AIwithSarah_/status/2097988919602389025) — Sarah · 来源 `atlascloud`
+- [Stop Motion Claymation Charmander Hatching](https://x.com/cheerselflin/status/2097903279506125119) — 林悦己Cheer · 来源 `atlascloud`
+- [Magritte's Apple as a Notepad Stack](https://x.com/cellinlab/status/2097901637889393064) — Cell 细胞 · 来源 `atlascloud`
+- [Hyperrealistic Fashion Portrait in Japanese House](https://x.com/johnAGI168/status/2098031845619237206) — John · 来源 `atlascloud`
+- [Ultra-Minimal Roman Empire Wallpaper](https://x.com/shushant_l/status/2097988208357474530) — Shushant Lakhyani · 来源 `atlascloud`
+- [Anime Frame of Rainy Train Platform](https://x.com/morphedai/status/2097912956189048939) — Morphed · 来源 `atlascloud`
+- [Person Befriending a Cat Amid Chaos](https://x.com/tori_kizi/status/2097940196725751815) — トリキジ · 来源 `atlascloud`
+- [Fox Jellyfish in Highland Aquarium](https://x.com/MATCHA_ORANGE_/status/2098025183567351858) — 抹茶オレンジ🧋🍊 · 来源 `atlascloud`
+- [Woman in Kimono Eating Beef Tongue Rice](https://x.com/kabumira862571/status/2098035490192785661) — カーブミラー · 来源 `atlascloud`
+- [Candid Photo of Woman in Cozy Night Living Room](https://x.com/Aimi_kute/status/2097832705711018120) — AIMI · 来源 `atlascloud`
+- [Chuunibyou Woman In Gothic Lolita](https://x.com/Kitaguni8888/status/2097588652595724350) — 北国のタコ · 来源 `atlascloud`
+- [Woman Staying With Dying Ex-Boyfriend](https://x.com/ebina_ebina_ebi/status/2096778018429731247) — 海老名エビ · 来源 `atlascloud`
+- [Portrait Of A Woman In Uniform](https://x.com/HgbrdCeline/status/2096234490049778066) — Hagbard Celine · 来源 `atlascloud`
+- [Indigo Dye Workshop In Jiangnan](https://x.com/biubiubiuzone/status/2096157590178889840) — biuzone · 来源 `atlascloud`
+- [Close-Up Portrait With Braided Hair](https://x.com/KrakenUnbound/status/2097452317817860172) — The Kraken · 来源 `atlascloud`
+- [Cloud Post Office in a Healing Picture Book Style](https://x.com/DeepBlueX0/status/2098058051140067606) — DeepBlue深藍 · 来源 `atlascloud`
+- [Hyper-Realistic Cinematic Portrait on a Motorcycle](https://x.com/Xaroon_x/status/2098052790421713400) — Zar⭕on · 来源 `atlascloud`
+- [High-Fashion Black and White Editorial Portrait](https://x.com/harboriis/status/2098051393538134448) — Harboris · 来源 `atlascloud`
+- [Moonlit Sorceress Portrait](https://x.com/Yeti_Images/status/2130456142400602493) — Yeti Images · 来源 `atlascloud`
+- [1970s Sci-Fi Paperback Cover](https://x.com/superpromptspro/status/2130241321797357752) — Super Prompts · 来源 `atlascloud`
+- [Elven Sorceress With Dragonfly Tattoos](https://x.com/Yeti_Images/status/2129731366577111223) — Yeti Images · 来源 `atlascloud`
+- [Cel-Shaded Hero Vs Stone Golem](https://x.com/superpromptspro/status/2129516454672277631) — Super Prompts · 来源 `atlascloud`
+- [Luxury Tech Fashion Campaign With Sculptural Lens](https://x.com/Ottermind_ai/status/2129245775121060158) — Ottermind · 来源 `atlascloud`
+- [Exploration Vessel In Violet And Gold Nebula](https://x.com/Yeti_Images/status/2129006590531444936) — Yeti Images · 来源 `atlascloud`
+- [Cozy Lace And Lambskin Illustration Aesthetic](https://x.com/churvikv/status/2128937371064492374) — Viki · 来源 `atlascloud`
+- [Minimalist Black And White Movie Poster](https://x.com/iamsoulAI/status/2128854072963002781) — Soul | AI · 来源 `atlascloud`
+- [Chaotic Breakfast Morning Cartoon Storybook Illustration](https://x.com/hey_am_cherry/status/2128356878086512755) — Cherry · 来源 `atlascloud`
+- [Charcoal And Vermilion City Travel Poster](https://x.com/Sheldon056/status/2128331411862254014) — Duet | AI · 来源 `atlascloud`
+- [Solar Auxilia Charge Scene](https://x.com/HairnetNation/status/2130457986887979474) — Mainstream Madness · 来源 `atlascloud`
+- [Catachan Soldier Jungle Scene](https://x.com/HairnetNation/status/2130449133899325892) — Mainstream Madness · 来源 `atlascloud`
+- [Eversor Assassin Bunker Attack](https://x.com/HairnetNation/status/2130444912575590770) — Mainstream Madness · 来源 `atlascloud`
+- [Black Cardinal And Primarch Scene](https://x.com/HairnetNation/status/2130440839491186975) — Mainstream Madness · 来源 `atlascloud`
+- [Inquisitor Vs Bloodthirster Scene](https://x.com/HairnetNation/status/2130436240248123684) — Mainstream Madness · 来源 `atlascloud`
+- [Glacier Ice Wall Natural Photography](https://x.com/Andy4aicreate/status/2130414674298437648) — Andy · 来源 `atlascloud`
+- [Red Terror Attack In Mines](https://x.com/HairnetNation/status/2130413081759268941) — Mainstream Madness · 来源 `atlascloud`
+- [Man Leaving Trail Of Fire And Ash](https://x.com/HairnetNation/status/2130364607961399333) — Mainstream Madness · 来源 `atlascloud`
+- [Premium Photorealistic Beverage Ad Poster](https://x.com/miraa6o/status/2130556820733485105) — @NexoraAI · 来源 `atlascloud`
+- [Epic Summoning Circle Battle Scene](https://x.com/HairnetNation/status/2130543714330423498) — Mainstream Madness · 来源 `atlascloud`
+- [Cutaway Illustration of Timber Cabin](https://x.com/SparkianAI/status/2131433838685425989) — Sparkian · 来源 `atlascloud`
+- [Mysterious Forest Witch Illustration](https://x.com/Yeti_Images/status/2131547079742836948) — Yeti Images · 来源 `atlascloud`
+- [Cutaway Illustration of Timber Cabin](https://x.com/ConnectCK/status/2131358341658226810) — Chandan Kumar · 来源 `atlascloud`
+- [Solitary Rowboat On Tidal Flat At Dawn](https://x.com/Alyssa4aicreate/status/2132631693316288689) — Alyssa · 来源 `atlascloud`
+
+### UX产品（36）
+
+- [Images 2.5 出设计 → Codex 直接搓 LP](https://x.com/revolvtech/status/2100881842513850425) — revolvtech · 来源 `existing`
+- [角色当壁纸：16:9 macOS 桌面构图完整公式](https://x.com/Mayz1169/status/2100854831837782439) — Mayz1169 · 来源 `existing`
+- [Canva×Images 2.5×Codex：约十分钟夏祭落地页](https://x.com/revolvtech/status/2100552230298652694) — revolvtech · 来源 `existing`
+- [先锁UI完成图再写代码：Image2.5→Claude Artifact](https://x.com/hata_AI_master/status/2100536994598465775) — hata_AI_master · 来源 `existing`
+- [Arrow 2 + Images 2.5：可编辑 SVG logo 全家桶](https://x.com/ulrikberntzen/status/2100531608465903644) — ulrikberntzen · 来源 `existing`
+- [Image 2.5 分层资产 → Astra 视差沉浸站](https://x.com/happycapyai/status/2100194873529991441) — happycapyai · 来源 `existing`
+- [一人团队 Agentic YouTube：Image 2.5 管视觉](https://x.com/SimonHoiberg/status/2100193439329452091) — SimonHoiberg · 来源 `existing`
+- [Images 2.5 当选色轮毂：Astra 产品变体站](https://x.com/Sourav1533032/status/2100117185930924248) — Sourav1533032 · 来源 `existing`
+- [Codex×DaVinci MCP：实拍帧局部改不劣化](https://x.com/IntLab0000/status/2099867092568977674) — IntLab0000 · 来源 `existing`
+- [iPad / MacBook 相册截图：角色×城市×系统 UI](https://x.com/DeepBlueX0/status/2099693409950998899) — DeepBlueX0 · 来源 `existing`
+- [Codex Pets 语音小画室：Live 调 Flare 改画](https://x.com/gabrielchua/status/2099493015761129874) — gabrielchua · 来源 `existing`
+- [一句话出 iPhone 相机胶卷界面](https://x.com/Kel_vinleven/status/2099419041672699933) — Kel_vinleven · 来源 `existing`
+- [Sunburst 做 App Store 截图：质感碾压糊 UI 假图](https://x.com/calicastle/status/2098419053899698339) — calicastle · 来源 `existing`
+- [标注圈选改图：annotations × Images 2.5](https://x.com/SaihholdZhao/status/2098347672923251128) — SaihholdZhao · 来源 `existing`
+- [选 Flare/Sunburst 到精准改图：中文操作手册](https://x.com/Smartpigai/status/2098002213193011481) — Smartpigai · 来源 `existing`
+- [小互：2.5 提示词与图像编辑完全指南](https://x.com/xiaohu/status/2097943386145866108) — xiaohu · 来源 `existing`
+- [《玩转 ChatGPT Image 2.5》中文长文](https://x.com/Re7_AI/status/2097888443770782019) — Re7_AI · 来源 `existing`
+- [设计系统 → Astra 上线流水线](https://x.com/shota7180/status/2097882934699278547) — shota7180 · 来源 `existing`
+- [蒙德里安杂物柜](https://x.com/cellinlab/status/2097875217100296362) — cellinlab · 来源 `existing`
+- [蒙娜丽莎眼镜架](https://x.com/cellinlab/status/2097871439072543175) — cellinlab · 来源 `existing`
+- [把收尾提示词命名成自定义指令](https://x.com/sktGT1016/status/2097656459584831885) — sktGT1016 · 来源 `existing`
+- [Flare 等待游戏 UX](https://x.com/EchoraContinuum/status/2097625779509379502) — EchoraContinuum · 来源 `existing`
+- [Image 2.5 出 logo → Astra SVG 到指南/Banner](https://x.com/gaku_oregin/status/2100913069270687991) — gaku_oregin · 来源 `existing`
+- [先 Image 2.5 出站视觉 mock，再让 Codex 写站](https://x.com/shannholmberg/status/2102163474709389562) — shannholmberg · 来源 `existing`
+- [GPT 出横幅 → Canva 动画：五分钟静转动](https://x.com/revolvtech/status/2102231420387086632) — revolvtech · 来源 `existing`
+- [指定 px 直出：免 Canva/PS 再裁](https://x.com/kawai_design/status/2102328384424735036) — kawai_design · 来源 `existing`
+- [直出可读 QR：须写「按规格生成」](https://x.com/hideki_climax/status/2102319962757148910) — hideki_climax · 来源 `existing`
+- [任意图→JSON 提示词：只改要改的部分](https://x.com/wad0427/status/2102382659880296846) — wad0427 · 来源 `existing`
+- [Codex + Image 2.5：角色替换 LoRA 数据集流水线](https://x.com/akatz_ai/status/2102639049366495425) — akatz_ai · 来源 `existing`
+- [恋爱纪念日相册：iOS Liquid Glass 截图配方](https://x.com/Mrpinecone888/status/2102743607258087610) — Mrpinecone888 · 来源 `existing`
+- [对话史→复古 RPG 状态屏一句话玩法](https://x.com/akatsuki_cs/status/2102897045958963549) — akatsuki_cs · 来源 `existing`
+- [自然形态→跨域工程重构：生物仿生槽位公式](https://x.com/DeepBlueX0/status/2103113405532127629) — DeepBlueX0 · 来源 `existing`
+- [物体→时装：核心特征提取×时装设计重构公式](https://x.com/DeepBlueX0/status/2103335668391031035) — DeepBlueX0 · 来源 `existing`
+- [Canva→Images 2.5→Codex：约10分钟万圣节LP草稿](https://x.com/revolvtech/status/2104542332997812546) — revolvtech · 来源 `existing`
+- [gpt-image-bridge：Claude/Cursor→Codex→Image 2.5](https://x.com/jacobbranch_/status/2104773586930319383) — jacobbranch_ · 来源 `existing`
+- [Lovart×2.5：五屏UI一键成 App Store 套图](https://x.com/bluumik/status/2105300899660784030) — bluumik · 来源 `existing`
+
+### ad-creative（17）
+
+- [4-Panel Japanese Digital Ad Banner Grid](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — makaneko_AI · 来源 `youart`
+- [Anime Character Brand Identity & Merch Board](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — chi_vc_ · 来源 `youart`
+- [Chrome Logo Editorial System](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamaiistudio · 来源 `youart`
+- [Doodle Escape Studio Sprint](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — john_my07 · 来源 `youart`
+- [E-commerce Main Image - Luxury Skincare Product Ad](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — abs_uiux · 来源 `youart`
+- [E-commerce Main Image - Premium Grain Powder Ad Board](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — WooGabriel76263 · 来源 `youart`
+- [Glossier Brand World Collage](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamaiistudio · 来源 `youart`
+- [High-Fashion Beverage Campaign Board](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — SPEEDAI07 · 来源 `youart`
+- [Ingredient Callout Ice Cream Ad](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamaiistudio · 来源 `youart`
+- [Lavender Smartphone Hero Ad](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — meng_dagg695 · 来源 `youart`
+- [Luxury Jewelry Contrast Campaign](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — aziz4ai · 来源 `youart`
+- [Polish PRL Era Magazine Spread](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Riccardo_Nero · 来源 `youart`
+- [YouTube Thumbnail - Anime Classroom Losing Heroine Key Visual](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — nAI_station · 来源 `youart`
+- [YouTube Thumbnail - Anime Classroom Losing Heroines Key Visual](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — jun1228909 · 来源 `youart`
+- [YouTube Thumbnail - Anime School Rom-Com Key Visual](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — mirochill · 来源 `youart`
+- [YouTube Thumbnail - Anime Skywork MV Thumbnail](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — xc5_ · 来源 `youart`
+- [YouTube Thumbnail - GPT Image 2 Reference Tutorial Banner](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — jins2001jp · 来源 `youart`
+
+### character-design（16）
+
+- [Animated Character Design Sheet](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — 0kncn · 来源 `youart`
+- [Anime Short Film Dev Board](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — HeyAbhishek · 来源 `youart`
+- [Comic / Storyboard - VALORANT Agent Concept Reference Sheet](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Kashberg_0 · 来源 `youart`
+- [Comic / Storyboard - Watercolor Hobbit Adventurer](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — hiroshika5555 · 来源 `youart`
+- [Cosmic Campfire Concept Art](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamaiistudio · 来源 `youart`
+- [Game Asset - Colorful 3D Girl Character Sheet](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Naonekozamurai · 来源 `youart`
+- [Game Asset - Cosmic Galaxy Dual Portrait Template](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — sha_zdiii · 来源 `youart`
+- [Game Asset - Fantasy Worlds Triptych Wallpaper](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — ChangS46810 · 来源 `youart`
+- [Game Asset - Tokyo Police Flood Rescue Mech](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — kabumira862571 · 来源 `youart`
+- [Gas Giant Descent Storyboard](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — xRahultripathi · 来源 `youart`
+- [Mecha Girl Sea-City Key Visual](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — old_pgmrs_will · 来源 `youart`
+- [Medieval Alchemist Character Sheet](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — itsPixieVerse · 来源 `youart`
+- [Pixar 3D Character Design Sheet](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — TechieBySA · 来源 `youart`
+- [Plush Mascot Companion Portrait](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — doctorwasif · 来源 `youart`
+- [Racer Character Model Sheet](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — itsPixieVerse · 来源 `youart`
+- [Soft Pastel Anime Girl Full Body](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — hoshi122221 · 来源 `youart`
+
+### characters（10）
+
+- [战斗精灵表与透明 GIF](https://x.com/8co28/status/2097423580229521849) — 8co28 · 来源 `wangrunlin`
+- [弹跳贴纸 GIF](https://x.com/AdrianPunk115/status/2098055380857143807) — AdrianPunk115 · 来源 `wangrunlin`
+- [LINE 风格飞吻贴纸 GIF](https://x.com/Gorden_Sun/status/2097508341992083824) — Gorden_Sun · 来源 `wangrunlin`
+- [参考角色待机循环](https://x.com/hahazwei/status/2097591465329488095) — hahazwei · 来源 `wangrunlin`
+- [像素宠物循环动画](https://x.com/Mayz1169/status/2097575677130379754) — Mayz1169 · 来源 `wangrunlin`
+- [角色舞蹈关键帧图集](https://x.com/Mayz1169/status/2098050289819652321) — Mayz1169 · 来源 `wangrunlin`
+- [火山沙滩上的赛璐璐动画对决](https://x.com/ImagineArt_X/status/2097520490013433944) — ImagineArt_X · 来源 `wangrunlin`
+- [黏土滑板猫循环动画](https://x.com/nett0eth/status/2097683441298944340) — nett0eth · 来源 `wangrunlin`
+- [哥布林弓箭手动画](https://x.com/Fomsky_Wei/status/2097559943075533257) — Fomsky_Wei · 来源 `wangrunlin`
+- [通过独立差分帧制作动画](https://x.com/elle_elle_e/status/2097439673308389840) — elle_elle_e · 来源 `wangrunlin`
+
+### design（12）
+
+- [咖啡机维修手册剖面图](https://x.com/ImagineArt_X/status/2097520469150986457) — ImagineArt_X · 来源 `wangrunlin`
+- [严格限定主体数量的秋日市集海报](https://x.com/jackzhang123vip/status/2098414576031481953) — jackzhang123vip · 来源 `wangrunlin`
+- [个性化旅行杂志页](https://x.com/minchoi/status/2097525572591136869) — minchoi · 来源 `wangrunlin`
+- [混合排版的乡村公告板](https://x.com/ImagineArt_X/status/2097520484569276860) — ImagineArt_X · 来源 `wangrunlin`
+- [模块机械塔](https://x.com/listudio/status/2098316254679625917) — listudio · 来源 `wangrunlin`
+- [明确数据与布局的市场规模幻灯片](https://developers.openai.com/api/docs/guides/image-prompting#build-slides-diagrams-and-charts) — OpenAI · 来源 `wangrunlin`
+- [仅保留指定祝福语的节日贺卡](https://developers.openai.com/api/docs/guides/image-prompting#design-a-holiday-card) — OpenAI · 来源 `wangrunlin`
+- [信息图翻译并保留版式](https://developers.openai.com/api/docs/guides/image-prompting#translate-while-preserving-layout) — OpenAI · 来源 `wangrunlin`
+- [保留世界观的海报重设计](https://x.com/ponzponz15/status/2097513870969688188) — ponzponz15 · 来源 `wangrunlin`
+- [烘焙品牌透明背景标志](https://developers.openai.com/api/docs/guides/image-prompting#design-a-reusable-logo) — OpenAI · 来源 `wangrunlin`
+- [六格报纸漫画](https://x.com/ImagineArt_X/status/2097520479246704871) — ImagineArt_X · 来源 `wangrunlin`
+- [细胞呼吸课堂图解](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals) — OpenAI · 来源 `wangrunlin`
+
+### ecommerce-product（17）
+
+- [Architectural Product Catalog Page](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamaiistudio · 来源 `youart`
+- [E-commerce Main Image - 3D Footstool Mesh Comparison](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — shion_takk · 来源 `youart`
+- [E-commerce Main Image - Advanced Wardrobe Consistency Rules](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — MoodLock_JP · 来源 `youart`
+- [E-commerce Main Image - Alabaster Miniature City Sculpture](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — hiapi_ai · 来源 `youart`
+- [E-commerce Main Image - Friendly Reception Portrait](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Otchigura000 · 来源 `youart`
+- [E-commerce Main Image - Industrial Design Presentation Sheet](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — ShamsAmin56 · 来源 `youart`
+- [E-commerce Main Image - Luxury Fur-Lined Loafer Lifestyle Photo](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — dynamicwangs · 来源 `youart`
+- [E-commerce Main Image - Premium Gaming Motherboard Studio Shot](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — rojassartorio · 来源 `youart`
+- [E-commerce Main Image - Six-Panel AI Jewelry Portrait Comparison](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — ai_artworkgen · 来源 `youart`
+- [E-commerce Main Image - Soft Studio Portrait With Pink Device](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — luladogdog · 来源 `youart`
+- [Ethnographic Plate for Tibetan Ceremonial Hat](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — degewa · 来源 `youart`
+- [Premium food photography template](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — PrometheanAIX · 来源 `youart`
+- [Product Marketing - Minimalist Fashion E-Commerce Grid](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — AIGuideNote · 来源 `youart`
+- [Romantic Smartphone Couple Scene Product Shot](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — hmontilla_ · 来源 `youart`
+- [Showroom Still Life Merch Drop](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamaiistudio · 来源 `youart`
+- [Ultra-realistic product photography of a rich strawberry soft-serve ice cream...](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — ZaraIrahh · 来源 `youart`
+- [Wind-Up Miniature World](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Gdgtify · 来源 `youart`
+
+### editing（8）
+
+- [两个词的真实感编辑](https://x.com/higgsfield_ai/status/2097556101155955113) — higgsfield_ai · 来源 `wangrunlin`
+- [保留房间布局并替换椅子](https://developers.openai.com/api/docs/guides/image-prompting#change-furniture-in-a-room) — OpenAI · 来源 `wangrunlin`
+- [机器人九轮连续编辑](https://x.com/ctgptlb/status/2097479691368337900) — ctgptlb · 来源 `wangrunlin`
+- [双参考图合成并匹配光线](https://developers.openai.com/api/docs/guides/image-prompting#combine-references) — OpenAI · 来源 `wangrunlin`
+- [保持构图的庭园照片调色](https://x.com/HoodyLiu/status/2099115784417251690) — HoodyLiu · 来源 `wangrunlin`
+- [移动室内台灯](https://x.com/higgsfield_ai/status/2097515081802379736) — higgsfield_ai · 来源 `wangrunlin`
+- [移除手中物体](https://developers.openai.com/api/docs/guides/image-prompting#remove-an-object) — OpenAI · 来源 `wangrunlin`
+- [低分辨率图片修复](https://x.com/k_matsumaru/status/2097506834659893340) — k_matsumaru · 来源 `wangrunlin`
+
+### illustration（16）
+
+- [Anime Crowd POV Comparison](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — chesny · 来源 `youart`
+- [Artist and Ethereal Muse at Night](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — almimeister · 来源 `youart`
+- [Busan Travel Journal Illustration](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Naiknelofar788 · 来源 `youart`
+- [Comic / Storyboard - Holographic Mountain Bedroom](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — straysheep_54 · 来源 `youart`
+- [Comic / Storyboard - Photo to Storybook Illustration Split](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — itxabdullaa · 来源 `youart`
+- [Comic / Storyboard - Split Photo and Storybook Illustration](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — MahnoorAi12 · 来源 `youart`
+- [Continuous-Run Glitch Storyboard](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — aimikoda · 来源 `youart`
+- [Cozy Japanese Lifestyle Illustration](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — oggii_0 · 来源 `youart`
+- [Cyberpunk 404 Witch Summoning](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Eris_Create_Lab · 来源 `youart`
+- [Mid-Century Editorial Illustration System](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Goodmanprotocol · 来源 `youart`
+- [Miniature City Travel Card](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Goodmanprotocol · 来源 `youart`
+- [Neon AI Thumbnail Comparison](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — MoveHiro1219 · 来源 `youart`
+- [Pet World Cup Storyboard Sheet](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — CamikaApp · 来源 `youart`
+- [Serene City Travel Illustration](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — oggii_0 · 来源 `youart`
+- [Tokyo DisneySea Front-Row Battle UI](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — mikko_20100518 · 来源 `youart`
+- [Vintage Anatomic Book Plate](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — livybabie · 来源 `youart`
+
+### infographic（17）
+
+- [16-Panel Dance Pose Reference Sheet](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — ExquisitMe · 来源 `youart`
+- [16-Pose Dance Combat Reference Sheet](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — ExquisitMe · 来源 `youart`
+- [16-Pose Dance Reference Sheet](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — ExquisitMe · 来源 `youart`
+- [18-Panel Mascot Brand Identity Document](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Colin_Leeee · 来源 `youart`
+- [Air Sign Zodiac Character Poster](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — komorimedia · 来源 `youart`
+- [Alishan One-Day Travel Poster](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — TWnese · 来源 `youart`
+- [Infographic / Edu Visual - Editable PPT Workflow Infographic](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — NFT_Chen · 来源 `youart`
+- [Infographic / Edu Visual - Graphite Portrait Drawing Progression](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — HaniaAi12 · 来源 `youart`
+- [Japanese Sci-Fi Suit-Up Process Board](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — yy7482933910896 · 来源 `youart`
+- [Landscape Architecture Board](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamaiistudio · 来源 `youart`
+- [Male Glow-Up Analysis Poster](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — frametheory058 · 来源 `youart`
+- [Mascot Brand Identity Sheet](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamaiistudio · 来源 `youart`
+- [Parent-Child Miscommunication Infographic](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — sarinaashapi · 来源 `youart`
+- [Scandinavian Cookbook Recipe Spread](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamaiistudio · 来源 `youart`
+- [Vintage Claude Shannon Infographic Poster](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — mob_17 · 来源 `youart`
+- [Vintage PRS Guitar Lineage Poster](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — GlennHasABeard · 来源 `youart`
+- [Water Signs Zodiac Character Poster](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — komorimedia · 来源 `youart`
+
+### photography（7）
+
+- [海滩鸭子坐姿人像](https://x.com/DeepBlueX0/status/2097479273514934642) — DeepBlueX0 · 来源 `wangrunlin`
+- [咖啡馆手机随拍](https://x.com/blueemi99/status/2097602273085931662) — blueemi99 · 来源 `wangrunlin`
+- [黑白机械人像](https://x.com/meng_dagg695/status/2097558679956664521) — meng_dagg695 · 来源 `wangrunlin`
+- [海边修道院旅行人像](https://x.com/saniaspeaks_/status/2097532595814940683) — saniaspeaks_ · 来源 `wangrunlin`
+- [复古厨房烘焙人像组图](https://x.com/Lonely__MH/status/2097659111798390968) — Lonely__MH · 来源 `wangrunlin`
+- [森林细节压力测试](https://x.com/mark_k/status/2097411028510179759) — mark_k · 来源 `wangrunlin`
+- [动漫角色 Cosplay 镜面合影](https://x.com/underwoodxie96/status/2097536477500452937) — underwoodxie96 · 来源 `wangrunlin`
+
+### portrait（15）
+
+- [Cinematography Analysis Frame](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — bmx_ai13 · 来源 `youart`
+- [Collectible Figure Workspace Photo](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Shinning1010 · 来源 `youart`
+- [Futuristic Martial Arts Heroine Portrait](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — vireonixx · 来源 `youart`
+- [Identity-Locked Portrait Edit](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Kashberg_0 · 来源 `youart`
+- [Nostalgic 16-Photo Couple Grid](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — zenkaiAI · 来源 `youart`
+- [Printable Paint by Numbers](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — TheRoaringToady · 来源 `youart`
+- [Profile / Avatar - Editorial Portrait with Retro Headphones](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Maercihh · 来源 `youart`
+- [Profile / Avatar - Garden Balcony Smartphone Candid](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Aqsahere_ · 来源 `youart`
+- [Profile / Avatar - Window Sunlight and Lace Top](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — CyberTotal2026 · 来源 `youart`
+- [Sketch Portrait Breaking Paper](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Fujimoto_hina · 来源 `youart`
+- [Sleep-Deprived Chibi Creator](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — john_my07 · 来源 `youart`
+- [Social Media Post - Five-Panel Cafe Influencer Collage](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — zaizai36077041 · 来源 `youart`
+- [Toy Camera Balcony Candid](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamaiistudio · 来源 `youart`
+- [Travel Selfie Portrait Reference](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — linaa_ai · 来源 `youart`
+- [Ultra-realistic cinematic DSLR photograph of an 18-year-old handsome young ma...](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — harboriis · 来源 `youart`
+
+### poster（17）
+
+- [16-Panel Female Dance Pose Sheet](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — ExquisitMe · 来源 `youart`
+- [Anime Fantasy Travel Movie Poster](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Design4p0 · 来源 `youart`
+- [Anime Music Bootcamp Promo Poster](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — sorane_aimusic · 来源 `youart`
+- [Aspect Ratio: 9:16 Vertical](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — GeekCatX · 来源 `youart`
+- [E-commerce Main Image - Pastel Blue Crocs Fashion Ad](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — SPEEDAI07 · 来源 `youart`
+- [Graffiti Breakthrough Poster](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Sheldon056 · 来源 `youart`
+- [Identity Reference Fashion Portrait](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — mehvishs25 · 来源 `youart`
+- [Japanese Graffiti Portrait](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamaiistudio · 来源 `youart`
+- [Japanese Graffiti Portrait Poster](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — ZaraIrahh · 来源 `youart`
+- [Neon Doodle Gallery Snapshot Template](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — im_shahid7 · 来源 `youart`
+- [Pastel Jellyfish Room Goods Poster](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Ayu_AI_0912 · 来源 `youart`
+- [Product Marketing - Albuquerque GTA-Style Crime Collage](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — resc863 · 来源 `youart`
+- [Product Marketing - Premium ASICS Sportswear Advertisement](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — AiwithBloodline · 来源 `youart`
+- [Urban Fantasy Coexistence Crossing](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Ray_CROWN0 · 来源 `youart`
+- [World Cup Hero Poster](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Goodmanprotocol · 来源 `youart`
+- [YouTube Thumbnail - Cinematic Desert Ring of Fire Album Cover](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — meAsifAi · 来源 `youart`
+- [YouTube Thumbnail - Miami Night Dance Cover](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — ellewayAI · 来源 `youart`
+
+### products（7）
+
+- [参考风格的产品 UGC](https://x.com/Mho_23/status/2097483045221917131) — Mho_23 · 来源 `wangrunlin`
+- [怀旧玩具飞机吸塑包装](https://developers.openai.com/api/docs/guides/image-prompting#design-collectible-merchandise) — OpenAI · 来源 `wangrunlin`
+- [复古电视购物广告画面](https://x.com/ImagineArt_X/status/2097520474226147462) — ImagineArt_X · 来源 `wangrunlin`
+- [锁定几何结构的产品渲染](https://x.com/higgsfield/status/2097514650518831462) — higgsfield · 来源 `wangrunlin`
+- [透明背景产品抠图](https://developers.openai.com/api/docs/guides/image-prompting#create-a-transparent-product-cutout) — OpenAI · 来源 `wangrunlin`
+- [六色时装广告](https://x.com/ImagineArt_X/status/2097520463811608862) — ImagineArt_X · 来源 `wangrunlin`
+- [广告牌跨季节迭代](https://developers.openai.com/api/docs/guides/image-prompting#create-the-starting-image) — OpenAI · 来源 `wangrunlin`
+
+### sketch（3）
+
+- [把草图变为未来建筑](https://x.com/peter6759/status/2097503664789430530) — peter6759 · 来源 `wangrunlin`
+- [山谷线稿转写实图](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-drawing-into-a-realistic-image) — OpenAI · 来源 `wangrunlin`
+- [用草图重排构图](https://x.com/Synthetic_Copy/status/2097461076866560320) — Synthetic_Copy · 来源 `wangrunlin`
+
+### typography-text（17）
+
+- [3D Character Editorial Quartet](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamaiistudio · 来源 `youart`
+- [Artistic Sketch Portrait Young Man](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamsofiaijaz · 来源 `youart`
+- [Brand Identity Oil Painting](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamaiistudio · 来源 `youart`
+- [Coffee Girl By the River](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — MrGafish · 来源 `youart`
+- [Embossed Metal Logo Bas-Relief](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamaiistudio · 来源 `youart`
+- [FIFA World Cup Country Emblem Badge](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Goodmanprotocol · 来源 `youart`
+- [Fluorescent Foam Logo Hero](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamaiistudio · 来源 `youart`
+- [Luxury Golf Editorial Collage](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — AIwithkhan · 来源 `youart`
+- [Monochrome Hermes-Inspired Avatar](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — jiajia232016 · 来源 `youart`
+- [Satellite Terrain Letter Typography Map](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamaiistudio · 来源 `youart`
+- [Scandinavian Branding Mockup](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamaiistudio · 来源 `youart`
+- [Sitcom Intro Storyboard Sheet](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — viperstudios4 · 来源 `youart`
+- [Social Media Post - Oakland Streetwear Editorial](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — harboriis · 来源 `youart`
+- [Social Media Post - Toddler Fast Food Comedy Still](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Adnan_Ai4 · 来源 `youart`
+- [Soft Serve Cozy Aesthetic](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Sairah_0 · 来源 `youart`
+- [Vintage Paper Collage Set](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Sairah_0 · 来源 `youart`
+- [World Cup Bobblehead Figure](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — SaasJunctionHQ · 来源 `youart`
+
+### ui-mockup（17）
+
+- [AR Grocery Overlay POV](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamaiistudio · 来源 `youart`
+- [Cinematic City Explosion Chase](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Gugombly · 来源 `youart`
+- [Cinematic Contact Sheet Generator](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — KingNyalTut · 来源 `youart`
+- [Dark Mode Marketing Case Study UI](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — IndieDevHailey · 来源 `youart`
+- [Doll-ification Concept Portrait](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamaiistudio · 来源 `youart`
+- [Early Internet Portfolio Page](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Kashberg_0 · 来源 `youart`
+- [Era Cube Visualizer Grid](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Gdgtify · 来源 `youart`
+- [Futuristic Hall Fashion Shot Sequence](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — weiinberg · 来源 `youart`
+- [Golden Cocktail in Greenhouse Bar](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — FernandesK47117 · 来源 `youart`
+- [Japanese AI Battle YouTube Thumbnail](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — MoveHiro1219 · 来源 `youart`
+- [Luxury Lifestyle Mustang Shot](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Just_sharon7 · 来源 `youart`
+- [Naturalist-Style Food Specimen Cross-Section](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — GeekCatX · 来源 `youart`
+- [Shattered Stone Style Transfer](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — Samann_ai · 来源 `youart`
+- [Spanish GRWM Morning Beauty Thumbnail](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — S0N_IA_ · 来源 `youart`
+- [Tropical Parrot Pixel Mosaic](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — erikmackinnon · 来源 `youart`
+- [Venice Travel Vlogger Collage](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — ZaraIrahh · 来源 `youart`
+- [Y2K Harajuku Brand Badge](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) — iamaiistudio · 来源 `youart`
+
+### 人像角色（175）
+
+- [真人 × 动漫壁画：室内生活方式完整 prompt](https://x.com/harboriis/status/2100894615985648037) — harboriis · 来源 `existing`
+- [真人与铅笔素描同框：墙上 2D 互动肖像](https://x.com/Shorelyn_/status/2100881011760619670) — Shorelyn_ · 来源 `existing`
+- [自拍身份锁 + 手里捏黏土自己：渔港双版本](https://x.com/MrDasCreates/status/2100858381636624418) — MrDasCreates · 来源 `existing`
+- [Cosplay 衣装按类可换：PROTECTED 哥特整套模板](https://x.com/MoodLock_JP/status/2100857652494692508) — MoodLock_JP · 来源 `existing`
+- [身份锁定时尚棚拍：STYLE / WARDROBE / POSE / LIGHTING](https://x.com/shushant_l/status/2100827183468237189) — shushant_l · 来源 `existing`
+- [韩系时尚双变体：同一身份两套 editorial](https://x.com/AIwithWania/status/2100823515230531608) — AIwithWania · 来源 `existing`
+- [玻璃肤双机位：低角度特写 + 平视侧脸](https://x.com/MahnoorAi12/status/2100817314837057912) — MahnoorAi12 · 来源 `existing`
+- [中文两套可抄：棚拍人像 / 户外自然光](https://x.com/gaoren7716/status/2100792989979447646) — gaoren7716 · 来源 `existing`
+- [金发角色 7 场景身份锁：参考表出片](https://x.com/alosemhq/status/2100785778431611137) — alosemhq · 来源 `existing`
+- [头像→吉祥物连体衣：身份锁换装 prompt](https://x.com/NachtNovaAI/status/2100781932413952315) — NachtNovaAI · 来源 `existing`
+- [Grok bot 手绘形象：贴帖链接 + 接 Codex 用 Image 2.5](https://x.com/KinGao476942/status/2100776158329733480) — KinGao476942 · 来源 `existing`
+- [数字人素材链：Image 2.5 出图 + Seedance/MiniMax 出视频](https://x.com/yhslgg/status/2100753294025261329) — yhslgg · 来源 `existing`
+- [女游戏 influencer 2×2：可复用 influencer_frame 模板](https://x.com/Gdgtify/status/2100581539008626771) — Gdgtify · 来源 `existing`
+- [自拍→GTA6 开放世界角色：人脸身份锁前后对照](https://x.com/gptzone_net/status/2100544372714741960) — gptzone_net · 来源 `existing`
+- [TARGET主图+REFERENCE身份锁：拼贴全格换脸](https://x.com/warraich_Ai2/status/2100532000042140040) — warraich_Ai2 · 来源 `existing`
+- [日间高光CCD滨水通勤：结构化中文生活照](https://x.com/liyue_ai/status/2100528879521980501) — liyue_ai · 来源 `existing`
+- [云端女友短标签：梦核 CCD 中文堆风格](https://x.com/chenlinspark/status/2100526173700653477) — chenlinspark · 来源 `existing`
+- [参照图→iPhone 实写真片感：写实跃迁短指令](https://x.com/sakisuta_/status/2100523713619992970) — sakisuta_ · 来源 `existing`
+- [韩系超市货架UGC：跟拍博主完整英文prompt](https://x.com/BubbleBrain/status/2100522993277657438) — BubbleBrain · 来源 `existing`
+- [婚礼棚拍+奢品金冠徽章：上传照锁姿势配方](https://x.com/abs_uiux/status/2100497484472836181) — abs_uiux · 来源 `existing`
+- [山茶花高定全身像：坐标构图中英结构化配方](https://x.com/listudio/status/2100494084700094611) — listudio · 来源 `existing`
+- [浮窗云中肖像：身份锁超现实 editorial](https://x.com/meAsifAi/status/2100479875836706871) — meAsifAi · 来源 `existing`
+- [清冷古风美妆特写：幽兰花影中文结构化配方](https://x.com/AndyLau42/status/2100478461395538422) — AndyLau42 · 来源 `existing`
+- [复古胶片时尚：麦田奔跑侧影完整 prompt](https://x.com/mehvishs25/status/2100474309764640921) — mehvishs25 · 来源 `existing`
+- [9:16 街拍时尚：涂鸦墙+粉发猫伴完整 prompt](https://x.com/harboriis/status/2100457864431022513) — harboriis · 来源 `existing`
+- [穿搭解析 Skill → 8 组 prompt：字肤未翻车](https://x.com/alanblogsooooo/status/2100390529712193695) — alanblogsooooo · 来源 `existing`
+- [Flare 超写实相册：空乘 / 夜城角色连拍](https://x.com/minicut_ai/status/2100383868138229962) — minicut_ai · 来源 `existing`
+- [Flare 出人 + PS 生成笔刷贴装饰](https://x.com/wataco_ai/status/2100367756906660269) — wataco_ai · 来源 `existing`
+- [真人照只把人变成黑白贴纸：局部编辑配方](https://x.com/icreatelife/status/2100316768795283577) — icreatelife · 来源 `existing`
+- [唐风宫廊读信：9:16 半身近景配方](https://x.com/Mrpinecone888/status/2100205250825380199) — Mrpinecone888 · 来源 `existing`
+- [失败写真通用模版：任意场景×2×2](https://x.com/DeepBlueX0/status/2100184573376381181) — DeepBlueX0 · 来源 `existing`
+- [南方菜园失败写真 3×3：田园竖版短配方](https://x.com/DeepBlueX0/status/2100172521664573551) — DeepBlueX0 · 来源 `existing`
+- [一图四 pose 水彩拼贴：人脸锁完整 prompt](https://x.com/abs_uiux/status/2100164037896225226) — abs_uiux · 来源 `existing`
+- [雷电将军乱入经典电影：短公式可复用](https://x.com/DeepBlueX0/status/2100156601600782528) — DeepBlueX0 · 来源 `existing`
+- [超写实手机自拍：餐厅镜面 3:4 配方](https://x.com/Aqsahere_/status/2100150776488460476) — Aqsahere_ · 来源 `existing`
+- [严重过曝 iPhone JK 自拍：短公式可抄](https://x.com/DeepBlueX0/status/2100148633966719009) — DeepBlueX0 · 来源 `existing`
+- [素人翻车写真 3×3：一句失败美学](https://x.com/MingTian685474/status/2100138165164245153) — MingTian685474 · 来源 `existing`
+- [高光 CCD：镜面雕塑广场都市生活照](https://x.com/liyue_ai/status/2100123514745536819) — liyue_ai · 来源 `existing`
+- [首尔咖啡馆身份锁 UGC：Image 2.5→视频](https://x.com/MahnoorAi12/status/2100109930921419055) — MahnoorAi12 · 来源 `existing`
+- [当代肖像身份锁：杂志感四联保脸](https://x.com/shushant_l/status/2100102907639247145) — shushant_l · 来源 `existing`
+- [上传人脸锁身份：九宫格贴纸叙事](https://x.com/aniyaintel/status/2100091272895791296) — aniyaintel · 来源 `existing`
+- [乘务员 3×3 UGC：九格同人手机抓拍](https://x.com/saniaspeaks_/status/2100071548145070438) — saniaspeaks_ · 来源 `existing`
+- [烈日人像四发色：同一阳光感配方](https://x.com/MrLarus/status/2099904698073616580) — MrLarus · 来源 `existing`
+- [中文海边 UGC 自拍：黄金时段写实配方](https://x.com/shitunote/status/2099846900031852562) — shitunote · 来源 `existing`
+- [汉风夜亭人像：宫灯暖金×月光冷蓝](https://x.com/Mrpinecone888/status/2099845483594404165) — Mrpinecone888 · 来源 `existing`
+- [个人图解/角色设定表：Images 2.5 复刻实测](https://x.com/2ndHitsuji/status/2099843668572049873) — 2ndHitsuji · 来源 `existing`
+- [表情参考锁：人脸表情一键搬到猫/角色](https://x.com/ZHO_ZHO_ZHO/status/2099832996216135874) — ZHO_ZHO_ZHO · 来源 `existing`
+- [盛夏记忆感生活照：湿发×CCD×高亮逆光](https://x.com/chenlinspark/status/2099826059982295326) — chenlinspark · 来源 `existing`
+- [WoW 元帅铠甲角色表：Astra×Sunburst×Seedance](https://x.com/maxescu/status/2099809695972110560) — maxescu · 来源 `existing`
+- [Flare 9:16 4K Max：东亚瓷肤近景人像](https://x.com/woleswoosh/status/2099743767951737090) — woleswoosh · 来源 `existing`
+- [奶凶女友槽位：粉芭蕾裙×机车靴×叉腰](https://x.com/DeepBlueX0/status/2099721592582656282) — DeepBlueX0 · 来源 `existing`
+- [时尚角色设定表：16:9 锁风格参考成片](https://x.com/itsPixieVerse/status/2099712708908319052) — itsPixieVerse · 来源 `existing`
+- [3×3 失败写真×KPOP 日常：短 prompt 出网格](https://x.com/listudio/status/2099687551724626013) — listudio · 来源 `existing`
+- [玛奇玛×广州游：iPhone 相册截图迭代版](https://x.com/DeepBlueX0/status/2099684732950958440) — DeepBlueX0 · 来源 `existing`
+- [巨型玻璃球球面折射人像（短配方）](https://x.com/DeepBlueX0/status/2099672233572745336) — DeepBlueX0 · 来源 `existing`
+- [行星级汉服巨人：超尺度槽位通用模版](https://x.com/DeepBlueX0/status/2099508984541769771) — DeepBlueX0 · 来源 `existing`
+- [写实 AI UGC：一 prompt 拉满素人感](https://x.com/simonecanciello/status/2099503950714065269) — simonecanciello · 来源 `existing`
+- [高光 CCD 未来都市生活照：分段中文 prompt](https://x.com/liyue_ai/status/2099498799786074400) — liyue_ai · 来源 `existing`
+- [素人照 → 超现实漫画街拍：身份锁长 prompt](https://x.com/meAsifAi/status/2099498417084940418) — meAsifAi · 来源 `existing`
+- [任意参考图 → 一整天 iPhone 相机卷](https://x.com/Mayz1169/status/2099479395283214473) — Mayz1169 · 来源 `existing`
+- [Chef & Cat 双人角色圣经表（严格 ref 锁脸）](https://x.com/TechieBySA/status/2099460145449185433) — TechieBySA · 来源 `existing`
+- [嫦娥×前置误触：假失败中秋写真](https://x.com/DeepBlueX0/status/2099451908381692387) — DeepBlueX0 · 来源 `existing`
+- [素人翻车日常：Sunburst 3×3 / 9:16](https://x.com/darkgaldoggo/status/2099447111414845520) — darkgaldoggo · 来源 `existing`
+- [角色 ref 破格一句话：逼 2.5 输出「平时绝对不出」的图](https://x.com/sentakusound/status/2099435461861327229) — sentakusound · 来源 `existing`
+- [北欧奢侈 editorial：冰灰大衣+visor 眼镜完整 prompt](https://x.com/harboriis/status/2099425863200920002) — harboriis · 来源 `existing`
+- [写实生活照配方：伸手拉你起床的 9:16](https://x.com/liyue_ai/status/2099408990228914449) — liyue_ai · 来源 `existing`
+- [攻壳草薙素子：一年后再测 Images 2.5](https://x.com/ZHO_ZHO_ZHO/status/2099365177938575853) — ZHO_ZHO_ZHO · 来源 `existing`
+- [钴蓝棚拍街潮男装：奢华 campaign 完整 prompt](https://x.com/john_my07/status/2099357576484069651) — john_my07 · 来源 `existing`
+- [参考图一发四张定妆照：同人四造型一致性](https://x.com/johnAGI168/status/2099331412444713025) — johnAGI168 · 来源 `existing`
+- [女儿国国王：千禧年非主流公式一键出片](https://x.com/DeepBlueX0/status/2099303054797606998) — DeepBlueX0 · 来源 `existing`
+- [角色连续夜间手机快照：身份锁 + 直闪抓拍](https://x.com/frametheory058/status/2098413109258207670) — frametheory058 · 来源 `existing`
+- [角色设定表身份锁：turnaround + 表情全套 prompt](https://x.com/meAsifAi/status/2098373493662392732) — meAsifAi · 来源 `existing`
+- [军训季 Editorial：iPhone 自拍公式一键出片](https://x.com/DeepBlueX0/status/2098360855939469443) — DeepBlueX0 · 来源 `existing`
+- [毕业季影棚写真：2026 灯牌 + 金纸屑](https://x.com/abs_uiux/status/2098357739814560247) — abs_uiux · 来源 `existing`
+- [UGC 起步图 30 秒修好：Pinterest 构图 → 反推 prompt](https://x.com/ViralOps_/status/2098329951967510937) — ViralOps_ · 来源 `existing`
+- [80s 复古肖像拼贴：文化区锁脸六到八姿](https://x.com/meAsifAi/status/2098323157610582344) — meAsifAi · 来源 `existing`
+- [90s 日杂 CCD 试衣间：高光溢散配方](https://x.com/BubbleBrain/status/2098315158997307550) — BubbleBrain · 来源 `existing`
+- [秦淮八艳群像：CCD 直闪 + 八人各具情态](https://x.com/DeepBlueX0/status/2098314775344394279) — DeepBlueX0 · 来源 `existing`
+- [一个角色，25+ 世界观：宇宙级一致性复用](https://x.com/MonetizationDon/status/2098297370291134547) — MonetizationDon · 来源 `existing`
+- [Sunburst 黑白编辑肖像：脸锁 + 杂志光](https://x.com/shushant_l/status/2098290962556727377) — shushant_l · 来源 `existing`
+- [中文 iPhone 随手拍：网球日常 prompt](https://x.com/DeepBlueX0/status/2098277846250922232) — DeepBlueX0 · 来源 `existing`
+- [旧人设表用 Sunburst 一刷新：同物种两角色](https://x.com/Jenny_MommaLion/status/2098276640451420223) — Jenny_MommaLion · 来源 `existing`
+- [80s 宝莱坞时尚参考图：锁构图出片](https://x.com/harboriis/status/2098267933659300039) — harboriis · 来源 `existing`
+- [纽约地铁 UGC：折叠屏手写金句生活照](https://x.com/Naiknelofar788/status/2098252670385676491) — Naiknelofar788 · 来源 `existing`
+- [漫画气泡表情：心声盖住对方台词](https://x.com/kabumira862571/status/2098251497385721990) — kabumira862571 · 来源 `existing`
+- [表情集实测：还是熟悉的「GPT 脸」](https://x.com/munou_ac/status/2098224166977806575) — munou_ac · 来源 `existing`
+- [传参考图说「出衣装资料图」几乎零 prompt](https://x.com/1banana2546/status/2098222494175879235) — 1banana2546 · 来源 `existing`
+- [角色四视图 + 衣柜锁定](https://x.com/abxxai/status/2098061897702805800) — abxxai · 来源 `existing`
+- [偷参考美学做真感写真](https://x.com/sixugc/status/2098047399264469048) — sixugc · 来源 `existing`
+- [一张静图当舞蹈参考，直接出片](https://x.com/Mayz1169/status/2098014577414033912) — Mayz1169 · 来源 `existing`
+- [课堂抓拍·反差穿搭老师](https://x.com/DeepBlueX0/status/2097999860696072542) — DeepBlueX0 · 来源 `existing`
+- [80s 复古写真锁脸](https://x.com/Goodmanprotocol/status/2097954772586557873) — Goodmanprotocol · 来源 `existing`
+- [巴黎街拍写真 prompt](https://x.com/AIwithSarah_/status/2097952240707530923) — AIwithSarah_ · 来源 `existing`
+- [哥特 Lolita 完整中文 prompt](https://x.com/AIVideoHub_/status/2097951132031320484) — AIVideoHub_ · 来源 `existing`
+- [叠穿コーデ 全套可替换 prompt](https://x.com/MoodLock_JP/status/2097937963523145829) — MoodLock_JP · 来源 `existing`
+- [Flare/Sunburst × Seedance：UGC 广告流水线](https://x.com/tanabe_fragm/status/2097935536224866583) — tanabe_fragm · 来源 `existing`
+- [同 prompt 炼狱角色一致性演示](https://x.com/Mayz1169/status/2097900600105308347) — Mayz1169 · 来源 `existing`
+- [古代美人 8 步互动捏人 prompt](https://x.com/DeepBlueX0/status/2097897602356306361) — DeepBlueX0 · 来源 `existing`
+- [candid 写真分层 prompt（Higgsfield）](https://x.com/GrowWithDani/status/2097882770899091928) — GrowWithDani · 来源 `existing`
+- [网球写真完整中文 prompt](https://x.com/AIVideoHub_/status/2097878838063903217) — AIVideoHub_ · 来源 `existing`
+- [写真 UGC：先偷真照片颗粒/色调，再锁脸](https://x.com/0x_harness/status/2097864879843746285) — 0x_harness · 来源 `existing`
+- [璃月衣帽间极低机位自拍](https://x.com/Mrpinecone888/status/2097860248640053693) — Mrpinecone888 · 来源 `existing`
+- [美人背唐风CG](https://x.com/Mrpinecone888/status/2097859617359565266) — Mrpinecone888 · 来源 `existing`
+- [噪点×透明金属反光的多风格混剪](https://x.com/ZHO_ZHO_ZHO/status/2097698044733276309) — ZHO_ZHO_ZHO · 来源 `existing`
+- [高腰破洞烟管牛仔裤衣装 prompt](https://x.com/sumeshino_moto/status/2097656994937319531) — sumeshino_moto · 来源 `existing`
+- [可互换长文衣装 Prompt 包](https://x.com/MoodLock_JP/status/2097653761569423653) — MoodLock_JP · 来源 `existing`
+- [同一角色 8 looks × 8 environments](https://x.com/trendyvers/status/2097648721874096507) — trendyvers · 来源 `existing`
+- [四风格身份锁定](https://x.com/MonetizationDon/status/2097609235395711007) — MonetizationDon · 来源 `existing`
+- [自定义 Emoji 风格迁移](https://x.com/ZHO_ZHO_ZHO/status/2097592152113242550) — ZHO_ZHO_ZHO · 来源 `existing`
+- [晶莹剔透美人像完整 prompt](https://x.com/johnAGI168/status/2097548765389258913) — johnAGI168 · 来源 `existing`
+- [从 0 到 1 虚拟 IP 资产全流程](https://mp.weixin.qq.com/s/UFjbirNe-R4tKwEFXllUuQ) — 段老湿 · 来源 `existing`
+- [身份锁 iPhone 露台 UGC：浴袍晨光完整 prompt](https://x.com/mehvishs25/status/2100929941147664748) — mehvishs25 · 来源 `existing`
+- [盛唐古典美人：国风超写实中文竖版提示词](https://x.com/Mrpinecone888/status/2100928200243363943) — Mrpinecone888 · 来源 `existing`
+- [Image 2.5 角色表 → Seedance 办公室潜行片](https://x.com/VeoStudioEg/status/2100930165165478351) — VeoStudioEg · 来源 `existing`
+- [写真→水彩墨线涂鸦：构图死锁风格重绘](https://x.com/MahnoorAi12/status/2100943841427914827) — MahnoorAi12 · 来源 `existing`
+- [一张自拍→AAA角色设定表：可填槽母版](https://x.com/meAsifAi/status/2101762733679296944) — meAsifAi · 来源 `existing`
+- [古风贵女美妆：翠影流金结构化中文提示词](https://x.com/liyue_ai/status/2101694894813372638) — liyue_ai · 来源 `existing`
+- [身份锁潜行喜剧：Image2.5+Seedance on Higgsfield](https://x.com/oggii_0/status/2101592948148502928) — oggii_0 · 来源 `existing`
+- [GTA VI 双人角色圣经表→Seedance 短片](https://x.com/TechieBySA/status/2101678764358762621) — TechieBySA · 来源 `existing`
+- [三视图换人→Minimax：四国换装竖视频管线](https://x.com/HoodyLiu/status/2101904919540429295) — HoodyLiu · 来源 `existing`
+- [高定角色设定表：style bible 可填槽母版](https://x.com/itsPixieVerse/status/2101905822888677714) — itsPixieVerse · 来源 `existing`
+- [Sunburst Y2K 街拍：身份锁 + 全新中步姿势](https://x.com/saniaspeaks_/status/2101878359282036998) — saniaspeaks_ · 来源 `existing`
+- [AI UGC 镜像自拍：JSON 参考重建配方](https://x.com/neverfilmed/status/2101873764002595167) — neverfilmed · 来源 `existing`
+- [几乎遮脸仍锁身份：帽+墨镜+有线耳机时尚特写](https://x.com/weiinberg/status/2101884475106021421) — weiinberg · 来源 `existing`
+- [若隐若现短公式：逆光剪影×前景透映×主体槽](https://x.com/DeepBlueX0/status/2101856621471396270) — DeepBlueX0 · 来源 `existing`
+- [极简圆镜立绘：侧身回眸一键返图](https://x.com/liyue_ai/status/2101973626853728520) — liyue_ai · 来源 `existing`
+- [3D 旋转轴微倾头：Roll/Pitch/Yaw 控姿态](https://x.com/magu_ai_h/status/2101968864762630377) — magu_ai_h · 来源 `existing`
+- [AI UGC JSON 超写实自拍复刻母版](https://x.com/jasonugc/status/2101933444376781043) — jasonugc · 来源 `existing`
+- [晴空公路人像：完整中文写实提示词](https://x.com/alanblogsooooo/status/2101953434736087476) — alanblogsooooo · 来源 `existing`
+- [海滩 AI UGC JSON：9:16 超写实自拍母版](https://x.com/georgesttock/status/2101974959807406501) — georgesttock · 来源 `existing`
+- [便利店 1:13 AM：GINZA×Y2K 直闪 CCD 人像](https://x.com/exabell_/status/2101988836830244985) — exabell_ · 来源 `existing`
+- [偷拍模糊感：夜间人行道运动模糊公式](https://x.com/sereinworld/status/2101902908178776196) — sereinworld · 来源 `existing`
+- [蜜杏照春颜：古风富养美妆人像可返图](https://x.com/liyue_ai/status/2102018446624227531) — liyue_ai · 来源 `existing`
+- [自拍变约鲁巴高定：脸锁时装战役完整 prompt](https://x.com/abs_uiux/status/2102201212049203309) — abs_uiux · 来源 `existing`
+- [TikTok 真帧锁颗粒：参考只管光色，prompt 管叙事](https://x.com/spect3ral/status/2102096417388937684) — spect3ral · 来源 `existing`
+- [里斯本蛋挞店 Sunburst：相机卷随手拍 UGC](https://x.com/BorderleSint/status/2102132613095833773) — BorderleSint · 来源 `existing`
+- [古典美人 9:16：唐风 CG 半身特写可抄](https://x.com/Mrpinecone888/status/2102221542465880158) — Mrpinecone888 · 来源 `existing`
+- [探头头像 Flare：圆头海豹钉死构图比例](https://x.com/achuanmemo/status/2102224315340968148) — achuanmemo · 来源 `existing`
+- [极端仰拍时尚 Hero：填 [subject] 轮播出片](https://x.com/Alyssa4aicreate/status/2102231985301463502) — Alyssa4aicreate · 来源 `existing`
+- [UGC 脸锁健身房自拍：JSON 重构换装换耳机](https://x.com/jasonugc/status/2102329429875724480) — jasonugc · 来源 `existing`
+- [Y2K 日杂时尚 9:16：完整美妆发型 prompt](https://x.com/BubbleBrain/status/2102322774090133548) — BubbleBrain · 来源 `existing`
+- [极简东方人物插画：纸伞清微结构化提示](https://x.com/liyue_ai/status/2102313613881159693) — liyue_ai · 来源 `existing`
+- [参考图脸锁：水下梦境写真可抄](https://x.com/Techbyhani/status/2102313364026454076) — Techbyhani · 来源 `existing`
+- [2×2 身份锁四宫格：同一人同一车只换姿势](https://x.com/Shorelyn_/status/2102283043696165107) — Shorelyn_ · 来源 `existing`
+- [酒红单色穿搭：tone-on-tone 完整 prompt](https://x.com/mehvishs25/status/2102226465475658179) — mehvishs25 · 来源 `existing`
+- [Sunburst 狗仔远距机位：码头香槟整活](https://x.com/techhalla/status/2102357636725321734) — techhalla · 来源 `existing`
+- [UGC 锁构图姿态衣装：身份微变 JSON](https://x.com/noneugc/status/2102372927123407043) — noneugc · 来源 `existing`
+- [参考图→服装装备清单 sheet（可复制）](https://x.com/kabumira862571/status/2102576374473220577) — kabumira862571 · 来源 `existing`
+- [竖屏自拍角色 JSON：锁脸可复用 UGC 双](https://x.com/demonugc/status/2102527540879376433) — demonugc · 来源 `existing`
+- [Sunburst 加州街潮广告：棕榈人行道全身片](https://x.com/PrometheanAIX/status/2102550317405536266) — PrometheanAIX · 来源 `existing`
+- [古风月照群青：美妆特写结构化提示词](https://x.com/liyue_ai/status/2102413682563244332) — liyue_ai · 来源 `existing`
+- [人物×衣装×发型三表换装：参考 sheet 流水线](https://x.com/1banana2546/status/2102560525087568283) — 1banana2546 · 来源 `existing`
+- [9:16 列车窗边电影感：COMPOSITION 分层配方](https://x.com/harboriis/status/2102635863893307394) — harboriis · 来源 `existing`
+- [Sunburst 脸锁皮衣特写：叶影窗光 editorial](https://x.com/iamsofiaijaz/status/2102590414570348924) — iamsofiaijaz · 来源 `existing`
+- [脸锁时尚 lookbook：金光亚麻墙边全身](https://x.com/weiinberg/status/2102623939323400467) — weiinberg · 来源 `existing`
+- [Flare角色表多角度→Higgsfield/Astra MV流水线](https://x.com/mikelauofficial/status/2102867687332630998) — mikelauofficial · 来源 `existing`
+- [日间高光CCD生活照：都市咖啡区完整提示词](https://x.com/liyue_ai/status/2102997708965634220) — liyue_ai · 来源 `existing`
+- [真人照→精细油画：锁身份完整提示词](https://x.com/harboriis/status/2103015777360392379) — harboriis · 来源 `existing`
+- [古风贵女「石榴花影」：结构化美妆人像提示词](https://x.com/liyue_ai/status/2103158696826331632) — liyue_ai · 来源 `existing`
+- [日间高光CCD：风力装置广场都市生活照](https://x.com/liyue_ai/status/2103383385662263799) — liyue_ai · 来源 `existing`
+- [Chat 记忆一键人设信息图：动漫肖像+属性技能板](https://x.com/lukfan/status/2104385560563576925) — lukfan · 来源 `existing`
+- [通用角色卡提示词：上传人像即可过 Seedance 人脸](https://x.com/GeekCatX/status/2104135719140937766) — GeekCatX · 来源 `existing`
+- [国庆出片：GPT Image 2.5 发型美容顾问提示词](https://x.com/gengdaJ/status/2104414578239267314) — gengdaJ · 来源 `existing`
+- [仙侠服装工业设计图：爆炸拆解+面料样本+PBR](https://x.com/Mrpinecone888/status/2104462248072843409) — Mrpinecone888 · 来源 `existing`
+- [复古拼贴练琴手账：脸锁+角贴+五线谱生活页](https://x.com/Mrpinecone888/status/2104463222548099112) — Mrpinecone888 · 来源 `existing`
+- [跟练Khazix「拍立得3D破框」+「排版涂鸦」前后对比](https://x.com/0xkyne/status/2104487991397802220) — 0xkyne · 来源 `existing`
+- [娇嗔×事件×宋式美学×iPhone抓拍通用槽](https://x.com/DeepBlueX0/status/2104555242872545356) — DeepBlueX0 · 来源 `existing`
+- [角色设定四视图+大头 inset 参考表](https://x.com/Promptwhat/status/2104688571974316498) — Promptwhat · 来源 `existing`
+- [脸锁棚拍时尚：黄墨镜×黑西装完整 prompt](https://x.com/TheVirtualMuse/status/2104780966288068988) — TheVirtualMuse · 来源 `existing`
+- [角色参照→双格「笔记本屏幕伸手牵你」完整 prompt](https://x.com/Mayz1169/status/2104882223187218503) — Mayz1169 · 来源 `existing`
+- [棚拍宣材写真：上传本人→3:4 写真馆级（可延伸证明写真）](https://x.com/1banana2546/status/2105055019984662874) — 1banana2546 · 来源 `existing`
+- [拍立得立体贴纸 + Copic 乱涂：上传照片一秒平成风](https://x.com/kabumira862571/status/2105116111515865191) — kabumira862571 · 来源 `existing`
+- [无参考姿势图×16宫格 Editorial：【XXX】主体槽](https://x.com/DeepBlueX0/status/2105558855522676883) — DeepBlueX0 · 来源 `existing`
+- [角色锁定先做「人物设计图」：参考表一键复刻](https://x.com/1banana2546/status/2106866959300092369) — 1banana2546 · 来源 `existing`
+- [氛围修图公式：动作 + 拍法 + 位置 + 灯光 + 滤镜](https://x.com/sereinworld/status/2106769814371057765) — sereinworld · 来源 `existing`
+
+### 像素动效（47）
+
+- [Image 2.5 做 GIF：中文一句就能玩](https://x.com/_AIBOZ_/status/2100893023416811712) — _AIBOZ_ · 来源 `existing`
+- [毡艺静帧→Seedance 短片：Image 2.5 出图链路](https://x.com/akiwithai/status/2100794645639012728) — akiwithai · 来源 `existing`
+- [Image2.5任务精灵表：11格分镜→成片管线](https://x.com/Raul_IA_Prod/status/2100521058331759057) — Raul_IA_Prod · 来源 `existing`
+- [精灵表能打，动效会翻车：Image 2.5 诚实对照](https://x.com/GrilliotTodd/status/2100335015100043300) — GrilliotTodd · 来源 `existing`
+- [16 格舞姿分镜→Wan 3.0 连续动画](https://x.com/SeeGen_Official/status/2100102904011190648) — SeeGen_Official · 来源 `existing`
+- [Sunburst 粘土 skill：24 帧场景不崩脸](https://x.com/bahaa_alghazawy/status/2100073038603780182) — bahaa_alghazawy · 来源 `existing`
+- [单图→4×4 舞蹈参考表→MiniMax 成片](https://x.com/Scenario_gg/status/2099797670516695385) — Scenario_gg · 来源 `existing`
+- [Sunburst 粘土龙：蛋孵化 one-shot 定格](https://x.com/reach_vb/status/2099545621040422979) — reach_vb · 来源 `existing`
+- [定格动画：描述镜头就能出序列](https://x.com/Mayz1169/status/2099466924572983460) — Mayz1169 · 来源 `existing`
+- [黏土狐狸烤鲷鱼烧：16 格停格序列](https://x.com/renoiseai/status/2099459517373391327) — renoiseai · 来源 `existing`
+- [角色自适应 4×4 舞蹈姿态表](https://x.com/Mayz1169/status/2099457417528692871) — Mayz1169 · 来源 `existing`
+- [角色→4×4 偶像舞姿表→GIF](https://x.com/ImaStudio_ai/status/2099445897457446934) — ImaStudio_ai · 来源 `existing`
+- [飞吻 4×4 序列帧：没跑过不出厂](https://x.com/zouyanjian/status/2099422284666884445) — zouyanjian · 来源 `existing`
+- [粘土定格 GIF：胖青蛙 DJ 一次出循环](https://x.com/MrDasOnX/status/2098360111597244532) — MrDasOnX · 来源 `existing`
+- [舞蹈分镜预测法 → Seedance 细指令成片](https://x.com/FantasistaAI/status/2098348945562878436) — FantasistaAI · 来源 `existing`
+- [LINE 动态贴纸全链路：2.5→Seedance→ClaudeCode](https://x.com/emi4900/status/2098346806900146176) — emi4900 · 来源 `existing`
+- [一张角色图 → 16 格 chibi 贴纸 + GIF](https://x.com/renoiseai/status/2098329229490581950) — renoiseai · 来源 `existing`
+- [静帧 + 配音 → Seedance，换人设不重剪](https://x.com/meetshukla_/status/2098280866459861176) — meetshukla_ · 来源 `existing`
+- [2.5 静帧 → Seedance 粤语麻将短片](https://x.com/creator_kachun/status/2098266658205004027) — creator_kachun · 来源 `existing`
+- [舞蹈参考图 → Seedance 动画](https://x.com/renoiseaijp/status/2098255433249288323) — renoiseaijp · 来源 `existing`
+- [纯 Images 2.5 直接出 GIF（没用 Astra）](https://x.com/MNesuka/status/2098165367944458488) — MNesuka · 来源 `existing`
+- [GIF 配方写死：1:1 · 16 帧 · 12fps](https://x.com/Voxyz_ai/status/2098063955096633467) — Voxyz_ai · 来源 `existing`
+- [任意梗图 → 5×5 像素精灵表 prompt](https://x.com/Mayz1169/status/2098049016596729942) — Mayz1169 · 来源 `existing`
+- [开源翻页动画：手绘起始帧 → 连贯序列](https://x.com/hot_town/status/2098038563094806955) — hot_town · 来源 `existing`
+- [16-bit 犯罪短片：Flare + MiniMax 流水线](https://x.com/Danzeronero/status/2098014623803052533) — Danzeronero · 来源 `existing`
+- [手绘草稿直接出 GIF（中文 prompt）](https://x.com/xiaohua_888/status/2098005078422835608) — xiaohua_888 · 来源 `existing`
+- [4×4 像素精灵表（prompt 在评论）](https://x.com/MUsman7808/status/2098002527170277885) — MUsman7808 · 来源 `existing`
+- [单图 → 16 姿势 → Seedance 舞蹈片](https://x.com/renoiseai/status/2097958941070430477) — renoiseai · 来源 `existing`
+- [96 帧鹈鹕骑车定格动画](https://x.com/yunxi0623/status/2097926023069519960) — yunxi0623 · 来源 `existing`
+- [角色 → 4×4 战斗精灵表 → GIF](https://x.com/AI_VideoLab/status/2097924471655162025) — AI_VideoLab · 来源 `existing`
+- [4×4 combat sprite → 干净 GIF](https://x.com/AIReelofficial/status/2097902132682715547) — AIReelofficial · 来源 `existing`
+- [4×4像素战斗图→GIF](https://x.com/derek_wall90176/status/2097863751471157498) — derek_wall90176 · 来源 `existing`
+- [任意角色→4×4战斗像素精灵表](https://x.com/andytng28/status/2097701567042609236) — andytng28 · 来源 `existing`
+- [定格动画：一帧 12 姿态](https://x.com/Lucas_IA_/status/2097640115409469657) — Lucas_IA_ · 来源 `existing`
+- [黑猫 vs 老鼠 Sprite 循环](https://x.com/Agonyframe/status/2097639113415631121) — Agonyframe · 来源 `existing`
+- [像素对战 GIF](https://x.com/Re7_AI/status/2097595058757500947) — Re7_AI · 来源 `existing`
+- [4×4 Sprite Sheet](https://x.com/HitPawCreators/status/2097584582367527358) — HitPawCreators · 来源 `existing`
+- [定格 vs Nano Banana](https://x.com/ekcheungAI/status/2097565834931548309) — ekcheungAI · 来源 `existing`
+- [八格分镜 contact sheet→竖屏爆米花车祸](https://x.com/Raul_IA_Prod/status/2101592798180814900) — Raul_IA_Prod · 来源 `existing`
+- [Claude Code→VOX 科普片六步：Image2.5 同源局部+MiniMax H3](https://x.com/AlistairVadkqv/status/2101861488189431919) — AlistairVadkqv · 来源 `existing`
+- [Astra×Sunburst 定格恶搞广告：全流程约 $3.97](https://x.com/pritopian/status/2102175407277801806) — pritopian · 来源 `existing`
+- [角色图→5×5 像素精灵表→循环 reaction GIF](https://x.com/MedioConxx/status/2102247966786375740) — MedioConxx · 来源 `existing`
+- [Perler Bead 可填槽：[COUNTRY] 4:5 编辑图](https://x.com/Goodmanprotocol/status/2102318473997426892) — Goodmanprotocol · 来源 `existing`
+- [一张图→平铺24帧精灵图→位移播放成动画](https://x.com/bavoch1217/status/2103414026667729242) — bavoch1217 · 来源 `existing`
+- [Opus 自训像素引擎：Flare low 约 $0.02/次 + art_director.md 原地改精灵](https://x.com/jefdiesel/status/2103466733134610843) — jefdiesel · 来源 `existing`
+- [针毡柴犬咖啡师：4×4精灵表→GIF完整流水线](https://x.com/skyevale_/status/2104471660216902104) — skyevale_ · 来源 `existing`
+- [32px 真·像素画：GPT 出图 → 格子重建](https://x.com/hanagasa_ai/status/2106776633223049459) — hanagasa_ai · 来源 `existing`
+
+### 场景视觉（105）
+
+- [车内 POV 事故首帧：玉米车×沥青车→爆米花海](https://x.com/DDJCXX/status/2100876933236220383) — DDJCXX · 来源 `existing`
+- [Pinterest 日常照→文字反推→超写实静帧](https://x.com/adithatipalli/status/2100777678580461782) — adithatipalli · 来源 `existing`
+- [宋徽宗工笔 × 离谱主体：古画换主角通用公式](https://x.com/DeepBlueX0/status/2100761021413802212) — DeepBlueX0 · 来源 `existing`
+- [行车记录仪首帧锁死：Image 2.5→Seedance 公路短片](https://x.com/techhalla/status/2100526482212712584) — techhalla · 来源 `existing`
+- [1930s怪兽片制片管线：后投/定格木偶/手绘景片](https://x.com/xwyAdam/status/2100497825717174695) — xwyAdam · 来源 `existing`
+- [六零年代巨人之地：Image2.5+Seedance 风格锁短片](https://x.com/oggii_0/status/2100474286599500015) — oggii_0 · 来源 `existing`
+- [Seedance × Image 2.5：拳击短片对打广告](https://x.com/TechieBySA/status/2100177103991787826) — TechieBySA · 来源 `existing`
+- [旅馆 PR：Image 2.5 九宫分镜→Gemini Omni](https://x.com/husky__create/status/2100162861045817624) — husky__create · 来源 `existing`
+- [奇幻片 BTS：Sunburst×Seedance 幕后戏](https://x.com/maxescu/status/2100153168256499784) — maxescu · 来源 `existing`
+- [任意角色→12 格变身分镜：完整 prompt](https://x.com/Mayz1169/status/2100135954032087346) — Mayz1169 · 来源 `existing`
+- [Image→色板→动效→剪辑：变体先于视频](https://x.com/tylerrwayne/status/2100099092135440769) — tylerrwayne · 来源 `existing`
+- [Acidic 门缝静物：青光长曝光黑空间](https://x.com/listudio/status/2100075950360945150) — listudio · 来源 `existing`
+- [Flare×Seedance：GTA 风开放世界洗车片](https://x.com/yourPlugAI/status/2100074567398043685) — yourPlugAI · 来源 `existing`
+- [午夜 diner：Image 2.5 定角 → Seedance 下厨](https://x.com/atlas_cloud_ai/status/2100066521846612402) — atlas_cloud_ai · 来源 `existing`
+- [DRAM 纳米城：电子显微镜视角结构化中文](https://x.com/DeepBlueX0/status/2100051568154538130) — DeepBlueX0 · 来源 `existing`
+- [粉红海 POV→30 秒无剪辑广告管线](https://x.com/wuzhu_/status/2100048689989288414) — wuzhu_ · 来源 `existing`
+- [Sunburst 尾帧→MiniMax Meta 向延时广告](https://x.com/tanabe_fragm/status/2100020375006654762) — tanabe_fragm · 来源 `existing`
+- [静止画→航拍路径可视化→Seedance 成片](https://x.com/agi_aibusi/status/2100004003237204394) — agi_aibusi · 来源 `existing`
+- [Astra×Image 2.5：粗引导编辑再渲染](https://x.com/ArmanMaesumi/status/2099985353469992962) — ArmanMaesumi · 来源 `existing`
+- [保安大爷动作片：角色表→Seedance 成片](https://x.com/TechieBySA/status/2099914485729231198) — TechieBySA · 来源 `existing`
+- [TWIX 焦糖分镜商业片：故事板锁镜三镜头](https://x.com/NoravaleAI/status/2099850452426961352) — NoravaleAI · 来源 `existing`
+- [人设图+ElevenLabs+Seedance：50 条 FB 广告流水线](https://x.com/codyschneider/status/2099845746354733333) — codyschneider · 来源 `existing`
+- [低头看一眼手机：车站灾变动画](https://x.com/atlas_remake/status/2099807993785397630) — atlas_remake · 来源 `existing`
+- [皮克斯风午夜食堂：角色场景→Seedance](https://x.com/atlas_remake/status/2099804371450216506) — atlas_remake · 来源 `existing`
+- [草莓酱冲出信息流：UI 锁死局部溢出](https://x.com/miacyrnswy/status/2099801749163012364) — miacyrnswy · 来源 `existing`
+- [从零搭 campaign：不抄热门模板](https://x.com/eyishazyer/status/2099796328918417818) — eyishazyer · 来源 `existing`
+- [Image 2.5 静帧 → wan 2.1 说话头像](https://x.com/kaimonstre/status/2099684940090917262) — kaimonstre · 来源 `existing`
+- [Image 2.5 分镜 → Seedance 广告生产线](https://x.com/Adam38363368936/status/2099665985569755159) — Adam38363368936 · 来源 `existing`
+- [产品静帧→Seedance→CapCut：商业片一条龙](https://x.com/JaydenCoach/status/2099632182985625756) — JaydenCoach · 来源 `existing`
+- [Flare 出「真 GoPro 机位」再喂 Seedance](https://x.com/techhalla/status/2099627433754300803) — techhalla · 来源 `existing`
+- [Flare 钢琴静帧 → Seedance 成片](https://x.com/hashimura55/status/2099476928218685914) — hashimura55 · 来源 `existing`
+- [跑步品牌短片：Gemini Omni × Image 2.5](https://x.com/Strength04_X/status/2099470223384740047) — Strength04_X · 来源 `existing`
+- [Fish Thief：角色圣经锁脸→Seedance 成片](https://x.com/TechieBySA/status/2099460129833783779) — TechieBySA · 来源 `existing`
+- [先锁世界观再 Seedance：暗黑 ARPG 一镜成片](https://x.com/atlas_remake/status/2099434423884390583) — atlas_remake · 来源 `existing`
+- [Nokia 旧照手绘叠层：白线日记风改图](https://x.com/DeepBlueX0/status/2099429070723551484) — DeepBlueX0 · 来源 `existing`
+- [日系日常 STYLE 锁：钢笔淡彩+小红点](https://x.com/Goodmanprotocol/status/2099417903858843997) — Goodmanprotocol · 来源 `existing`
+- [赛博编舞表 → MiniMax H3：静帧变整段舞](https://x.com/aaliya_va/status/2099405356300726410) — aaliya_va · 来源 `existing`
+- [GTA 爷爷分镜：Image 2.5×Seedance 生日任务片](https://x.com/feesyiam/status/2099401891654615283) — feesyiam · 来源 `existing`
+- [Astra 写分镜 + Sunburst 出图：同界面一条链](https://x.com/zeng_wt/status/2099392855982723213) — zeng_wt · 来源 `existing`
+- [角色表+场景板钉死：Seedance 最多 50 参考](https://x.com/kayforkind/status/2099391447128518810) — kayforkind · 来源 `existing`
+- [InVideo 拆帧 → Image 2.5 逐帧 rotoscope](https://x.com/ohneisserdemy/status/2099390701582598195) — ohneisserdemy · 来源 `existing`
+- [Sunburst 4K 纸雕奎师那：金线+卷纸浮雕](https://x.com/yourPlugAI/status/2099386679551279392) — yourPlugAI · 来源 `existing`
+- [品牌人格灌进城市：换输入就长成街景广告](https://x.com/kraqvoid/status/2099375310747926862) — kraqvoid · 来源 `existing`
+- [Blueprint Racer：Codex+Godot+Blender+Sunburst 贴图](https://x.com/Parastashvilii/status/2099371368710037793) — Parastashvilii · 来源 `existing`
+- [同角色换装过场：Image 2.5 静帧 → Seedance 2.5](https://x.com/RXwhale/status/2099367352676864223) — RXwhale · 来源 `existing`
+- [16 姿态编舞表 → Seedance 连续舞：先锁关键帧](https://x.com/gptproto/status/2099356107605180871) — gptproto · 来源 `existing`
+- [整集角色表 × Image 2.5：Seedance 2.5 连载短剧](https://x.com/BGriffinCreator/status/2099352480119398736) — BGriffinCreator · 来源 `existing`
+- [TV 商业广告管线：Image 2.5 静帧 + Seedance 分镜 prompt](https://x.com/itsPixieVerse/status/2099348903699362138) — itsPixieVerse · 来源 `existing`
+- [产品页 → 40 张静态广告：Astra 读品牌 + Image 2.5 赶量](https://x.com/spect3ral/status/2099293802813182089) — spect3ral · 来源 `existing`
+- [品牌 30 秒广告管线：双参考 × Image 2.5 × Seedance](https://x.com/itsphotogptai/status/2099232072980484262) — itsphotogptai · 来源 `existing`
+- [UGC 广告全流程：Image 2.5 + Seedance + 六视角角色表](https://x.com/abxxai/status/2098426534025634085) — abxxai · 来源 `existing`
+- [可换角广告模板：角色锁 + 海报锁，城市变身即插即用](https://x.com/Iancu_ai/status/2098420840073236536) — Iancu_ai · 来源 `existing`
+- [2.5 分镜 → Seedance 皮克斯片开源工作流](https://x.com/EHuanglu/status/2098411370815643837) — EHuanglu · 来源 `existing`
+- [爱因斯坦 3D：Images 2.5 → Tripo → Astra 管线](https://x.com/SimonasLTU1/status/2098405779912978525) — SimonasLTU1 · 来源 `existing`
+- [Flare 把天折起来：超写实天空折叠构图](https://x.com/ZephyraLeigh/status/2098381709050097920) — ZephyraLeigh · 来源 `existing`
+- [Flare 故事板 → PixVerse Canvas 三页漫画](https://x.com/lukmanfebrianto/status/2098381056172847326) — lukmanfebrianto · 来源 `existing`
+- [Images 2.5 九宫格 → Gemini 10 秒游戏 CM](https://x.com/uniyume/status/2098379926642831769) — uniyume · 来源 `existing`
+- [2.5 静帧 + Seedance：影院破屏巨鲸几乎真感](https://x.com/renoiseai/status/2098361198173651328) — renoiseai · 来源 `existing`
+- [指定「3D 游戏图」：提质更好出味](https://x.com/aruomoteomote/status/2098346705456656668) — aruomoteomote · 来源 `existing`
+- [2D→Image 2.5→hi3d→Three.js：两小时可逛 3D](https://x.com/Motion_Viz/status/2098324667287359560) — Motion_Viz · 来源 `existing`
+- [Blender 建模 → Sunburst 精修渲染](https://x.com/Banyu_Biroeee/status/2098308242279727175) — Banyu_Biroeee · 来源 `existing`
+- [Flare 车×建筑隐喻海报：路长成了 Camry](https://x.com/Diplomeme/status/2098299916166873371) — Diplomeme · 来源 `existing`
+- [Instant 邪门一句话：诡异不安照片](https://x.com/dtzy_88/status/2098290580581486858) — dtzy_88 · 来源 `existing`
+- [2.5 插画 → Blender 可运镜 3D](https://x.com/adilinthewild/status/2098245333180723513) — adilinthewild · 来源 `existing`
+- [品牌 DNA × Flare/Sunburst：1985 上线脑洞](https://x.com/BrandGen_AI/status/2098034801265824087) — BrandGen_AI · 来源 `existing`
+- [国家地标拼成 3D 微缩地图（可换国家）](https://x.com/Naiknelofar788/status/2097996229582147939) — Naiknelofar788 · 来源 `existing`
+- [奢侈品布料动物 2×2](https://x.com/Gdgtify/status/2097981153760116975) — Gdgtify · 来源 `existing`
+- [30 秒短片流水线：Flare→PixVerse→MiniMax](https://x.com/lukmanfebrianto/status/2097874955488972897) — lukmanfebrianto · 来源 `existing`
+- [手办经典测图](https://x.com/cnyzgkc/status/2097868249392390473) — cnyzgkc · 来源 `existing`
+- [Astra×Image2.5 拼贴流水线](https://x.com/higgsfield_ai/status/2097860770210152638) — higgsfield_ai · 来源 `existing`
+- [超现实写实 one-liner](https://x.com/icreatelife/status/2097860435366048106) — icreatelife · 来源 `existing`
+- [橘子微缩小人](https://x.com/JohnnyWang8802/status/2097800514633429315) — JohnnyWang8802 · 来源 `existing`
+- [枫叶点水 Prompt1](https://x.com/churvikv/status/2097784050660376617) — churvikv · 来源 `existing`
+- [Image 2.5 + Seedance 写实视频工作流](https://x.com/abxxai/status/2097698694296686623) — abxxai · 来源 `existing`
+- [创意设计公司中文官网 9:16 长截图](https://x.com/listudio/status/2097652659788619894) — listudio · 来源 `existing`
+- [Pinterest → /detailed-image-2-text-prompt](https://x.com/sven_ai/status/2097651464093282720) — sven_ai · 来源 `existing`
+- [等距国家微缩模型 diorama（可换国家）](https://x.com/abxxai/status/2097651231569399814) — abxxai · 来源 `existing`
+- [手机实拍 + 七轮改房仍一致](https://x.com/exploraX_/status/2097637713784476152) — exploraX_ · 来源 `existing`
+- [模块化美食病毒图](https://x.com/Gdgtify/status/2097620275940737326) — Gdgtify · 来源 `existing`
+- [10 条 Control / Astra 向 Prompt](https://x.com/vinsonleow/status/2097592608583471184) — vinsonleow · 来源 `existing`
+- [3D RPG 打光模板](https://x.com/underwoodxie96/status/2097587863139537262) — underwoodxie96 · 来源 `existing`
+- [Pinterest → 细颗粒 Prompt 配方](https://x.com/Acemation_/status/2097586179835400667) — Acemation_ · 来源 `existing`
+- [Leaf Dancer 纸艺叶裙 9:16](https://x.com/unrealpixels/status/2097564822984626347) — unrealpixels · 来源 `existing`
+- [雪原红塔构图公式：负空间 / 尺度人 / 长曝光](https://x.com/listudio/status/2100928131880321096) — listudio · 来源 `existing`
+- [行车记录仪首帧锁定：公路 dashcam JPEG 感](https://x.com/YazanHD12/status/2100934751716589688) — YazanHD12 · 来源 `existing`
+- [假旅行vlog：Image 2.5 出30镜分镜板全链路](https://x.com/sahilvermaai/status/2101750259382624549) — sahilvermaai · 来源 `existing`
+- [水袖舞16宫格：莲池晓雾连续分镜](https://x.com/Mrpinecone888/status/2101651915407085704) — Mrpinecone888 · 来源 `existing`
+- [海水物理拼圣诞树：游艇豪华假日 KV](https://x.com/ou_zhen599/status/2101959963384193293) — ou_zhen599 · 来源 `existing`
+- [参考图气质→单间玩偶屋 + 桌上迷你人偶](https://x.com/Kurohachi05/status/2102270895196885495) — Kurohachi05 · 来源 `existing`
+- [儿童绘本彩铅蜡笔：极简留白可抄风](https://x.com/MahiraEhan/status/2102263940549845033) — MahiraEhan · 来源 `existing`
+- [建设业 PR：Image 2.5 分镜 → Gemini Omni 成片](https://x.com/husky__create/status/2102337226311180568) — husky__create · 来源 `existing`
+- [动漫静帧填槽：ERA×TIER 控时代质感](https://x.com/Gdgtify/status/2102302629661647182) — Gdgtify · 来源 `existing`
+- [Image 2.5 木雕熊参照→Tripo HD 3D](https://x.com/cg_ftLab/status/2102363276944568574) — cg_ftLab · 来源 `existing`
+- [Image 2.5 分镜帧→H3 Max 动作迁移](https://x.com/azerkoculu/status/2102358192063656240) — azerkoculu · 来源 `existing`
+- [参考图+说明→町/国/学校世界观説明シート](https://x.com/Kurohachi05/status/2102955744475947318) — Kurohachi05 · 来源 `existing`
+- [巨型瓷片拼接画：【主题】×空间融合×随机摄影视角](https://x.com/DeepBlueX0/status/2103418718936342664) — DeepBlueX0 · 来源 `existing`
+- [农业 PR：Image 2.5 番茄分镜 → Gemini Omni 成片](https://x.com/husky__create/status/2103422112312541342) — husky__create · 来源 `existing`
+- [细胞3D教学片：Image 2.5→Opus 5.5 资产→中学视频](https://x.com/akokoi1/status/2104105016235860050) — akokoi1 · 来源 `existing`
+- [东方禅意极简壁纸「帘卷新晴」：结构化提示词](https://x.com/liyue_ai/status/2104417507801199089) — liyue_ai · 来源 `existing`
+- [丰子恺水墨漫画通用公式：主题×题诗落款×宣纸×深蓝印](https://x.com/DeepBlueX0/status/2104746353473847659) — DeepBlueX0 · 来源 `existing`
+- [照片/水墨上下对开：Split-Frame Ink Wash 完整配方](https://x.com/harboriis/status/2104799948072161492) — harboriis · 来源 `existing`
+- [行车记录仪开场锁帧：可乐×曼妥思 DIRECTIVE](https://x.com/laobaishare/status/2104908088168100180) — laobaishare · 来源 `existing`
+- [Image 2.5→Blender 超跑管线：一句话改图到可玩 3D drop](https://x.com/drcollect/status/2104941866487525859) — drcollect · 来源 `existing`
+- [Tiny Planet 地标通用配方：360°全景焊成小行星](https://x.com/DeepBlueX0/status/2105120341731520891) — DeepBlueX0 · 来源 `existing`
+- [国庆黄金周 Emoji 人海：地点槽位×立体表情脸](https://x.com/DeepBlueX0/status/2105169318598365366) — DeepBlueX0 · 来源 `existing`
+
+### 海报排版（139）
+
+- [多人海报破模板：超大头像 / 不规则裁切 / 视觉权重](https://x.com/MrLarus/status/2100891321581875438) — MrLarus · 来源 `existing`
+- [旅行实拍→明信片：上下分屏杂志插页](https://x.com/kaen_sv/status/2100886866555986145) — kaen_sv · 来源 `existing`
+- [Fortune 500 品牌世界微缩 2×2：物理力重塑城市](https://x.com/Gdgtify/status/2100867925758411176) — Gdgtify · 来源 `existing`
+- [「缺失感」2×2 信息图：负空间讲统计](https://x.com/Gdgtify/status/2100848044518592693) — Gdgtify · 来源 `existing`
+- [印度漆器木玩旅行立体模型：[LOCATION] 模板](https://x.com/Goodmanprotocol/status/2100806204520034392) — Goodmanprotocol · 来源 `existing`
+- [自拍→电影海报四步流](https://x.com/mehwishkiran07/status/2100787007811362831) — mehwishkiran07 · 来源 `existing`
+- [地标变巨型手工织物雕塑：可替换 STRUCTURE 公式](https://x.com/Naiknelofar788/status/2100777758024675557) — Naiknelofar788 · 来源 `existing`
+- [假装 Excel 做的传单：Office 外行感海报公式](https://x.com/sacher10610/status/2100754344132149260) — sacher10610 · 来源 `existing`
+- [四图标四身份高冲击投放：Nike ORANGE MOTION](https://x.com/Diplomeme/status/2100585834357702696) — Diplomeme · 来源 `existing`
+- [2×5 恋爱拍立得 contact-sheet：跨格迁徙连续故事](https://x.com/frametheory058/status/2100583390806442370) — frametheory058 · 来源 `existing`
+- [橡皮章旅行手账海报：[LOCATION] 可替换模板](https://x.com/Goodmanprotocol/status/2100578136010428777) — Goodmanprotocol · 来源 `existing`
+- [3:4 上下对半编辑海报：上半身份锁+下半手绘](https://x.com/saniaspeaks_/status/2100563846054469799) — saniaspeaks_ · 来源 `existing`
+- [零食海报：别写 gooey，写面条拉丝结构](https://x.com/ou_zhen599/status/2100554719274119461) — ou_zhen599 · 来源 `existing`
+- [日式朋克街头时尚：极端低机位战斗靴海报](https://x.com/Shorelyn_/status/2100545305200795816) — Shorelyn_ · 来源 `existing`
+- [饮料口味 2×2 栅格广告：只改 flavor 变量](https://x.com/ou_zhen599/status/2100525164324913662) — ou_zhen599 · 来源 `existing`
+- [永恒编辑风地点海报：[COUNTRY/LOCATION] 可替换模板](https://x.com/Goodmanprotocol/status/2100508937514897577) — Goodmanprotocol · 来源 `existing`
+- [焦外抽离双生：上下分屏 85mm F1.2 光学对照海报](https://x.com/lovimg_com/status/2100498666763030990) — lovimg_com · 来源 `existing`
+- [披萨升空隐喻海报：物理动作扛起品牌故事](https://x.com/ou_zhen599/status/2100487987762962656) — ou_zhen599 · 来源 `existing`
+- [国家 DNA 双螺旋：[COUNTRY] 可替换纪念碑雕塑](https://x.com/Naiknelofar788/status/2100487806481305998) — Naiknelofar788 · 来源 `existing`
+- [东方禅意极简封面：中文结构化海报配方](https://x.com/liyue_ai/status/2100462806281941187) — liyue_ai · 来源 `existing`
+- [和纸胶带旅行拼贴：可替换地点模板](https://x.com/Goodmanprotocol/status/2100452165416374277) — Goodmanprotocol · 来源 `existing`
+- [经典 Logo 膨胀成 3D 雕塑海报](https://x.com/ShamsAmin56/status/2100322168185974959) — ShamsAmin56 · 来源 `existing`
+- [一品两出：先锁战役规则再换版式](https://x.com/NoravaleAI/status/2100225374974026080) — NoravaleAI · 来源 `existing`
+- [地铁斜穿连通性：四区房产海报一气呵成](https://x.com/ou_zhen599/status/2100223219383124188) — ou_zhen599 · 来源 `existing`
+- [楼盘先入镜：三竖屏生活区房地产海报](https://x.com/ou_zhen599/status/2100222341871726598) — ou_zhen599 · 来源 `existing`
+- [《白鹿王庭》黑暗奇幻商业大片海报](https://x.com/Mrpinecone888/status/2100204772578251107) — Mrpinecone888 · 来源 `existing`
+- [中秋「人间团圆夜」竖版海报：完整提示词](https://x.com/Mrpinecone888/status/2100204144149819616) — Mrpinecone888 · 来源 `existing`
+- [上半原图 + 下半手绘：作品集切分海报](https://x.com/tokotoko_aiil/status/2100185428188168203) — tokotoko_aiil · 来源 `existing`
+- [[COUNTRY] 巨型巧克力食物艺术：本地化模板](https://x.com/Naiknelofar788/status/2100164588721651910) — Naiknelofar788 · 来源 `existing`
+- [制度叙事东方海报：科举夜巡水利榫卯](https://x.com/MrLarus/status/2100159212047544806) — MrLarus · 来源 `existing`
+- [日系街头杂志风：东京旅行时尚竖版](https://x.com/harboriis/status/2100099718605135962) — harboriis · 来源 `existing`
+- [东方极简封面：结构化中文海报槽位](https://x.com/liyue_ai/status/2100097638326780122) — liyue_ai · 来源 `existing`
+- [旅行海报模板：[LOCATION] 可替换复古探险](https://x.com/Goodmanprotocol/status/2100089588559802619) — Goodmanprotocol · 来源 `existing`
+- [建筑照片→半调旅行海报：上下分区模板](https://x.com/Naiknelofar788/status/2100067049288634730) — Naiknelofar788 · 来源 `existing`
+- [字体也能锁：缩略图字体参考表](https://x.com/1banana2546/status/2100026883643670876) — 1banana2546 · 来源 `existing`
+- [透视即设计：四种景深系统海报](https://x.com/MrLarus/status/2099880009053917543) — MrLarus · 来源 `existing`
+- [四大饮料品牌四世界：一条 campaign 多世界观](https://x.com/Diplomeme/status/2099851373470945551) — Diplomeme · 来源 `existing`
+- [字体当建筑：四联空间排版海报](https://x.com/MrLarus/status/2099849499170492882) — MrLarus · 来源 `existing`
+- [品牌字标校园：Fortune 500 等距微缩校园](https://x.com/Gdgtify/status/2099807186461634953) — Gdgtify · 来源 `existing`
+- [东方文化海报：大色域+微场景纸本拼贴](https://x.com/MrLarus/status/2099804706801369428) — MrLarus · 来源 `existing`
+- [写真→水彩纸面封面：禁对半拼贴改编](https://x.com/impaulxyz/status/2099770443808821443) — impaulxyz · 来源 `existing`
+- [3D 纸雕地标：[STRUCTURE] 博物馆模型模板](https://x.com/Naiknelofar788/status/2099741955458478351) — Naiknelofar788 · 来源 `existing`
+- [当代新中式文化海报：宣纸网格+印章几何](https://x.com/Mrpinecone888/status/2099677911477551536) — Mrpinecone888 · 来源 `existing`
+- [短 prompt 文字设计：横长 5:2 信息图](https://x.com/MatoToushi/status/2099661962414284975) — MatoToushi · 来源 `existing`
+- [芒果漩涡雪糕海报：双食材表面物理写死](https://x.com/ou_zhen599/status/2099500153598341578) — ou_zhen599 · 来源 `existing`
+- [城市=悬浮微缩雕塑海报（可换 [CITY]）](https://x.com/Naiknelofar788/status/2099465141641470114) — Naiknelofar788 · 来源 `existing`
+- [圆形构图时尚海报四联：穿进/踏出/戴环/靠弧](https://x.com/MrLarus/status/2099463499588018438) — MrLarus · 来源 `existing`
+- [Fashion 海报 Flare：姿势驱动大字排版系列](https://x.com/em_wagdy/status/2099400757560648122) — em_wagdy · 来源 `existing`
+- [东方禅意天灯封面：分段中文极简海报](https://x.com/liyue_ai/status/2099392886207045950) — liyue_ai · 来源 `existing`
+- [十字绣城市地标：[CITY / STRUCTURE] 可换槽](https://x.com/Naiknelofar788/status/2099378987713896800) — Naiknelofar788 · 来源 `existing`
+- [旅行海报 [LOCATION] 系列模板：构图锁死只换城](https://x.com/Goodmanprotocol/status/2099352799893172430) — Goodmanprotocol · 来源 `existing`
+- [最爱的 editorial 插画海报配方](https://x.com/icreatelife/status/2099343607492702258) — icreatelife · 来源 `existing`
+- [照片→奢华旅行双页故事：锁脸拼贴模板](https://x.com/Alina_with_Ai/status/2099320489797947424) — Alina_with_Ai · 来源 `existing`
+- [Sunburst 半调旅行拼贴：上半真照下半印刷崩解](https://x.com/ShamiWeb3/status/2099316312426381491) — ShamiWeb3 · 来源 `existing`
+- [自定义大字背景：TEXT HERE 一键换 editorial 海报](https://x.com/meAsifAi/status/2099302118104444953) — meAsifAi · 来源 `existing`
+- [圆形时尚海报四构图：FULL TURN / WATERLINE / INWARD / ORBIT VEIL](https://x.com/MrLarus/status/2099220110355697893) — MrLarus · 来源 `existing`
+- [鱼眼 editorial：15mm 草皮配方 + 开源提示词库](https://x.com/Milliekio/status/2098428660944695644) — Milliekio · 来源 `existing`
+- [Zara / H&M / Mango / Tommy 四套时尚 campaign 系统](https://x.com/Diplomeme/status/2098411659002012050) — Diplomeme · 来源 `existing`
+- [剪纸海报四联：一层剪开一个小世界](https://x.com/MrLarus/status/2098408977008676918) — MrLarus · 来源 `existing`
+- [日系馆藏风海报：大字+材质+档案一起构图](https://x.com/MrLarus/status/2098403133806293161) — MrLarus · 来源 `existing`
+- [功能极简帝国壁纸：换文明名批量出系列](https://x.com/shushant_l/status/2098397177437659591) — shushant_l · 来源 `existing`
+- [杂志封面局部编辑：Images 2.5 精度实测](https://x.com/AIPixLab/status/2098379263020077366) — AIPixLab · 来源 `existing`
+- [液态狮子海报：先锁眉骨口鼻，再放鬃毛飞溅](https://x.com/ou_zhen599/status/2098344166489293224) — ou_zhen599 · 来源 `existing`
+- [雨后三帖：水滴 / 城市 / 湿花极简海报](https://x.com/Caika_app/status/2098321572360822907) — Caika_app · 来源 `existing`
+- [拼图城市旅行微缩：填槽模板一键换城](https://x.com/Naiknelofar788/status/2098301205365850272) — Naiknelofar788 · 来源 `existing`
+- [同一身份锁：多姿势电影海报战役图](https://x.com/abs_uiux/status/2098282894368084350) — abs_uiux · 来源 `existing`
+- [旅行手账 [LOCATION]：黏土微缩 + 折纸旅人](https://x.com/Goodmanprotocol/status/2098269046022238289) — Goodmanprotocol · 来源 `existing`
+- [旅行日记海报：上半摄影下半丝网印](https://x.com/frametheory058/status/2098253373237875074) — frametheory058 · 来源 `existing`
+- [东方极简封面：分段中文 prompt](https://x.com/liyue_ai/status/2098246112159420546) — liyue_ai · 来源 `existing`
+- [对话诊断 → 轻小说封面长 prompt](https://x.com/nyattta/status/2098243466576994450) — nyattta · 来源 `existing`
+- [圆形框景人物海报：光 / 镜面 / 折光](https://x.com/MrLarus/status/2098049584152863016) — MrLarus · 来源 `existing`
+- [Apple 级手机海报，可复制 prompt](https://x.com/Diplomeme/status/2097978468642480487) — Diplomeme · 来源 `existing`
+- [奢华婚礼请柬 mockup + 完整 prompt](https://x.com/abs_uiux/status/2097977120441925720) — abs_uiux · 来源 `existing`
+- [麦当劳双层芝士堡 × 4 种电影级广告风](https://x.com/Caika_app/status/2097954546152857796) — Caika_app · 来源 `existing`
+- [旅行海报 [CITY, COUNTRY] 丝网印刷模板](https://x.com/Naiknelofar788/status/2097920025617399875) — Naiknelofar788 · 来源 `existing`
+- [香水奢品 10 格分镜 storyboard](https://x.com/Strength04_X/status/2097919290980921451) — Strength04_X · 来源 `existing`
+- [IG 旅游广告 [LOCATION] 可替换模板](https://x.com/Goodmanprotocol/status/2097890291860865291) — Goodmanprotocol · 来源 `existing`
+- [品牌 KV 母版：iPhone Duo / 18 Pro 系列海报](https://x.com/liyue_ai/status/2097884028955394216) — liyue_ai · 来源 `existing`
+- [轨道奢侈品三连](https://x.com/sebatheepan/status/2097778936646091084) — sebatheepan · 来源 `existing`
+- [竖三栏海报构图](https://x.com/MrLarus/status/2097666767174672871) — MrLarus · 来源 `existing`
+- [Flare 赛车黄 Porsche 4:5 海报](https://x.com/Diplomeme/status/2097641872068063436) — Diplomeme · 来源 `existing`
+- [字体海报 + 杂志排版压力测](https://x.com/modelstoreai/status/2097641178191827333) — modelstoreai · 来源 `existing`
+- [奢侈品 SMM 海报组](https://x.com/sebatheepan/status/2097607526753718428) — sebatheepan · 来源 `existing`
+- [Art Deco Base Prompt](https://x.com/MrDasOnX/status/2097550067213504848) — MrDasOnX · 来源 `existing`
+- [东方文化海报四联：钱法 / 岁序 / 律吕 / 田亩](https://x.com/MrLarus/status/2100904687159361574) — MrLarus · 来源 `existing`
+- [东方制度海报续作：火政 / 凌室 / 市舶 / 合符](https://x.com/MrLarus/status/2100912078445830529) — MrLarus · 来源 `existing`
+- [比萨斜塔测绘四联：可换城市 master prompt](https://x.com/sebatheepan/status/2100914552682450985) — sebatheepan · 来源 `existing`
+- [经典超跑复古工程海报：四车规格全表](https://x.com/iamrealsnow/status/2100892897638019274) — iamrealsnow · 来源 `existing`
+- [自然文化海报四联：书法×色块×风景窗×立体物](https://x.com/MrLarus/status/2101607866478031056) — MrLarus · 来源 `existing`
+- [石榴百科全书式信息卡：3:4 标本导览牌](https://x.com/Mrpinecone888/status/2101854051805851807) — Mrpinecone888 · 来源 `existing`
+- [单人像一键四联海报：SIGNAL/MOTION/ECHO/MINT](https://x.com/MrLarus/status/2101971646999363637) — MrLarus · 来源 `existing`
+- [冷门菜可填槽：食材溯源网汇聚到终盘](https://x.com/Gdgtify/status/2101941248022249841) — Gdgtify · 来源 `existing`
+- [手工纸撕口旅行编辑海报：可填国家槽](https://x.com/Goodmanprotocol/status/2101958048827027839) — Goodmanprotocol · 来源 `existing`
+- [巨型字体当遮罩：目的地海报字母即风景](https://x.com/ou_zhen599/status/2101957480620453907) — ou_zhen599 · 来源 `existing`
+- [生活照→手绘社论海报：可填人物/城市槽](https://x.com/Naiknelofar788/status/2101917074323112015) — Naiknelofar788 · 来源 `existing`
+- [Apple Watch「TIME MOVES WITH YOU」：表盘弧线锁动势](https://x.com/Diplomeme/status/2101978790704656819) — Diplomeme · 来源 `existing`
+- [旧写真翻新：上下 1:1 双画面海报](https://x.com/sereinworld/status/2101951659278848179) — sereinworld · 来源 `existing`
+- [东方文化海报四主题：笔毫/青瓷螺旋/金箔/印面留白](https://x.com/MrLarus/status/2102020479758246280) — MrLarus · 来源 `existing`
+- [Nike Blueprint：黑白产品解构广告可复用 prompt](https://x.com/harboriis/status/2102012943433167168) — harboriis · 来源 `existing`
+- [半写实半纸艺：上真图下艺术化编辑海报](https://x.com/Naiknelofar788/status/2102005089431122308) — Naiknelofar788 · 来源 `existing`
+- [红楼群芳夜宴 × 最后的晚餐：13人横向群像槽](https://x.com/DeepBlueX0/status/2102218694873248214) — DeepBlueX0 · 来源 `existing`
+- [雪豹百科信息卡：瑞士国际主义网格模板](https://x.com/Mrpinecone888/status/2102220678976204987) — Mrpinecone888 · 来源 `existing`
+- [Quechua 户外广告：4:5 数字拼贴完整 campaign](https://x.com/Diplomeme/status/2102341408208400884) — Diplomeme · 来源 `existing`
+- [病毒话题→FIT 打分模块拼信息图](https://x.com/Gdgtify/status/2102383160185208960) — Gdgtify · 来源 `existing`
+- [机械键盘 3:4 百科海报：包豪斯模块配方](https://x.com/Mrpinecone888/status/2102417129022898550) — Mrpinecone888 · 来源 `existing`
+- [观星之夜：中文活动海报控字配方](https://x.com/Mrpinecone888/status/2102412386204557689) — Mrpinecone888 · 来源 `existing`
+- [中秋海报「月下清梦」：禅意极简女性向](https://x.com/liyue_ai/status/2102677759038496809) — liyue_ai · 来源 `existing`
+- [字内灌图故障字体四联：BEAT / RUSH / WAVE / VOID](https://x.com/MrLarus/status/2102712596151296379) — MrLarus · 来源 `existing`
+- [东方诗意巨物海报四联：超尺度主视觉+微人](https://x.com/MrLarus/status/2102738823931118067) — MrLarus · 来源 `existing`
+- [城市夜跑运动海报：荧光杂志风+中文锁字](https://x.com/Mrpinecone888/status/2102742993946226914) — Mrpinecone888 · 来源 `existing`
+- [东方人文海报四主题：树纪/雨序/器语/纸间](https://x.com/MrLarus/status/2102782889318330399) — MrLarus · 来源 `existing`
+- [时尚大片字画同框四招：折射/破框/粗体叠图/走进巨型字体](https://x.com/MrLarus/status/2102756484475990402) — MrLarus · 来源 `existing`
+- [上传照→高端编辑海报：3:4 上下 50/50](https://x.com/saniaspeaks_/status/2102972265541304823) — saniaspeaks_ · 来源 `existing`
+- [中秋海报「月满欢喜」：禅意极简可返图](https://x.com/liyue_ai/status/2102970523466797329) — liyue_ai · 来源 `existing`
+- [经典跑车侧剖信息图：letterpress 语义切面公式](https://x.com/Gdgtify/status/2103281580085035495) — Gdgtify · 来源 `existing`
+- [日常 gadget→地标建筑：Massing 分析×自动选建筑类型公式](https://x.com/Gdgtify/status/2103316308414869908) — Gdgtify · 来源 `existing`
+- [FLORA SIGNAL：chrome 人形×CRT 花冠文化海报长提示词](https://x.com/ou_zhen599/status/2103388889675149767) — ou_zhen599 · 来源 `existing`
+- [参考字图→全套原创字体：大写小写再到文字组](https://x.com/jinkomuno/status/2104071903111790795) — jinkomuno · 来源 `existing`
+- [国庆朋友圈承包：GPT-Image 2.5 十二种假期出片玩法](https://x.com/Khazix0918/status/2104401048324743646) — Khazix0918 · 来源 `existing`
+- [电影经典台词日签：片名×台词×视觉记忆×Editorial](https://x.com/DeepBlueX0/status/2104426540310409481) — DeepBlueX0 · 来源 `existing`
+- [照片×极简插画记忆卡：竖版3:4完整配方](https://x.com/harboriis/status/2104455859447501166) — harboriis · 来源 `existing`
+- [夹缝构图海报四槽：石隙/冰隙/林隙/土隙](https://x.com/MrLarus/status/2104555888657027393) — MrLarus · 来源 `existing`
+- [夹缝构图商业四槽：Scent/Form/Motion/Hydration](https://x.com/MrLarus/status/2104571563614069038) — MrLarus · 来源 `existing`
+- [六人集合缩略图：百分比分区构图配方](https://x.com/Kurohachi05/status/2104770441156137177) — Kurohachi05 · 来源 `existing`
+- [复古数码编辑海报：单主物体+单强调色+字体当主角](https://x.com/MrLarus/status/2104913993869779322) — MrLarus · 来源 `existing`
+- [纪念碑字母海报：WIND·TIDE·GROW·LIGHT 字意改物理](https://x.com/MrLarus/status/2104902227559108613) — MrLarus · 来源 `existing`
+- [商业 KV 巨物构图：产品变空间/景观填空模板](https://x.com/MrLarus/status/2104892466206052521) — MrLarus · 来源 `existing`
+- [极简汽车 editorial 海报：3:4 红底巨字侧影](https://x.com/harboriis/status/2104879575096537148) — harboriis · 来源 `existing`
+- [东方禅意秋日封面「接住秋天」：主题到光线全槽位](https://x.com/liyue_ai/status/2105172484677091829) — liyue_ai · 来源 `existing`
+- [Noble-beige 秋日 editorial：国家/地点/主题可替换槽](https://x.com/Goodmanprotocol/status/2105170431577870682) — Goodmanprotocol · 来源 `existing`
+- [东方文博海报：漆器/青铜/砚台/古琴 × 巨字留白×档案](https://x.com/MrLarus/status/2105228005320839496) — MrLarus · 来源 `existing`
+- [CAPYVOYAGE 巴西旅行海报：分区构图 hero/headline/CTA](https://x.com/ou_zhen599/status/2105221406929953154) — ou_zhen599 · 来源 `existing`
+- [日式文字穿插海报：織間/紙上都市/間奏/残響](https://x.com/MrLarus/status/2105261212791386354) — MrLarus · 来源 `existing`
+- [强主体+野字文化海报：灯影/折光/面相/烟迹四槽](https://x.com/MrLarus/status/2105307765732220930) — MrLarus · 来源 `existing`
+- [强主体+野字破框动势：乘风/震势/破风/断墨](https://x.com/MrLarus/status/2105311560063140159) — MrLarus · 来源 `existing`
+- [东方海报同一主题四风格：彩墨巨字/黑底解构/水墨拼贴/现代展陈](https://x.com/MrLarus/status/2105968262404010131) — MrLarus · 来源 `existing`
+- [古代穿衣步骤：【朝代】×穿着层次×结构展开信息图](https://x.com/DeepBlueX0/status/2106765651952140743) — DeepBlueX0 · 来源 `existing`
+- [Flare 品牌可替换数字拼贴：社媒艺术总监 campaign 模板](https://x.com/Diplomeme/status/2107026522842542418) — Diplomeme · 来源 `existing`
+- [等高线视觉系统第二轮：河流脉络/沙丘笔迹/陨坑环线/梯田玉带](https://x.com/MrLarus/status/2107022631115567481) — MrLarus · 来源 `existing`
+
+### 电商改图（41）
+
+- [局部编辑 8 例：构图/人物保留只改痛点](https://x.com/asahi_ai_x/status/2100827157471580462) — asahi_ai_x · 来源 `existing`
+- [电商皂包装小字不糊：Images 2.5 经 Codex 出商品图](https://x.com/kohaku_2100/status/2100777491036246402) — kohaku_2100 · 来源 `existing`
+- [母版图 + Preserve / Change / Delta：小步连改方法论](https://x.com/cheery9998/status/2100768331263311913) — cheery9998 · 来源 `existing`
+- [同包装参考→多套活动产品照：不丢罐面](https://x.com/zahra4sure/status/2100572388031156287) — zahra4sure · 来源 `existing`
+- [球鞋×旅行袋对位海报：产品别干同一种活](https://x.com/ou_zhen599/status/2100485040425832579) — ou_zhen599 · 来源 `existing`
+- [路边实拍车 → Marketplace 级棚拍成片](https://x.com/Rodrigo_Bubble/status/2100183263843393634) — Rodrigo_Bubble · 来源 `existing`
+- [自拍→glossy 设计师玩具头像](https://x.com/meAsifAi/status/2100057090332995927) — meAsifAi · 来源 `existing`
+- [Sunburst 美妆级修图 + 产品原型同框](https://x.com/yanabana/status/2100025172543918578) — yanabana · 来源 `existing`
+- [色卡联动换装广告：产品色号跟着转](https://x.com/AIPandaX/status/2099948996878074268) — AIPandaX · 来源 `existing`
+- [Sunburst 电商色号一键改：只动颜色其余锁死](https://x.com/AIwithGhotai/status/2099766317129867637) — AIwithGhotai · 来源 `existing`
+- [金色香水仪式：锁脸 9:16 产品人像](https://x.com/imGopalTiwari/status/2099715941605195847) — imGopalTiwari · 来源 `existing`
+- [芒果罐物理笑话海报：牛拽不动的产品英雄](https://x.com/ou_zhen599/status/2099500411455721969) — ou_zhen599 · 来源 `existing`
+- [巨桶城市海报：尺度幻觉靠微型街区钉死](https://x.com/ou_zhen599/status/2099489998882177205) — ou_zhen599 · 来源 `existing`
+- [网格单格自然语言抽取：口语坐标也能拆](https://x.com/misakin883/status/2099351178077413642) — misakin883 · 来源 `existing`
+- [一张图接着改、接着用：连续编辑实测文](https://x.com/congcongtang/status/2099330191365415193) — congcongtang · 来源 `existing`
+- [Sunburst object-swap：换物 match-cut，其余几乎钉死](https://x.com/invideoOfficial/status/2098430230079984063) — invideoOfficial · 来源 `existing`
+- [精华液广告流水线：产品表 + 分镜 → 15 秒成片](https://x.com/HeyAbhishek/status/2098420637631127995) — HeyAbhishek · 来源 `existing`
+- [UGC 偷参考美学：Astra 拆 JSON → 2.5 出片](https://x.com/0x_harness/status/2098309152141607051) — 0x_harness · 来源 `existing`
+- [产品罐 → 中文海报：保包装字再加氛围](https://x.com/Soranlan/status/2098270386156970236) — Soranlan · 来源 `existing`
+- [改图系统 prompt：先写清改什么、保什么](https://x.com/everestchris6/status/2098170415613137083) — everestchris6 · 来源 `existing`
+- [传单只改价格：线稿 22 秒出片 + 8 作例](https://x.com/Charlie_no_site/status/2098155424440893702) — Charlie_no_site · 来源 `existing`
+- [「ここだけ直す」局部改图指示集](https://x.com/noel_ai_lab/status/2098031783849648284) — noel_ai_lab · 来源 `existing`
+- [Sunburst API 换光锁脸 / 产品](https://x.com/alepom/status/2097928991407546852) — alepom · 来源 `existing`
+- [密封盒 UGC → Omni 拆箱视频链路](https://x.com/ItsNazar17/status/2097914967295172794) — ItsNazar17 · 来源 `existing`
+- [「把灯挪到右边」——精密局部编辑](https://x.com/prompts_ig/status/2097858572319072601) — prompts_ig · 来源 `existing`
+- [「只改文字」Before→After 实测](https://x.com/dansyu_callenge/status/2097818810493685854) — dansyu_callenge · 来源 `existing`
+- [披萨三选一：哪张没被 AI 改过？](https://x.com/midsusnight/status/2097702225707511823) — midsusnight · 来源 `existing`
+- [定点改图：修图师 briefing 模板](https://x.com/alex_prompter/status/2097660049921659014) — alex_prompter · 来源 `existing`
+- [马克杯局部改色/改价：编辑精度实测](https://x.com/taku41477996/status/2097652949560480117) — taku41477996 · 来源 `existing`
+- [亚马逊主图点选改](https://x.com/Passenger0522/status/2097594649846444370) — Passenger0522 · 来源 `existing`
+- [玻璃切片观察窗：时尚美妆产品战役海报](https://x.com/MrLarus/status/2101644997460213894) — MrLarus · 来源 `existing`
+- [Target/Anchors：只改颜色也不毁全图](https://x.com/pfc27254872693/status/2101962448311857546) — pfc27254872693 · 来源 `existing`
+- [产品先于人：海鲜电商俯拍托盘英雄构图](https://x.com/ou_zhen599/status/2101964323094745493) — ou_zhen599 · 来源 `existing`
+- [写真级产品 UGC：厨房补剂瓶 JSON 母版](https://x.com/Hamzaaadzn/status/2102012174239494461) — Hamzaaadzn · 来源 `existing`
+- [改图十式：先写 keep-list 再点名改什么](https://x.com/NoravaleAI/status/2102033775752560738) — NoravaleAI · 来源 `existing`
+- [可填槽午餐盒收藏品：换名字就能出周边](https://x.com/D_the_Designer/status/2102151791836316129) — D_the_Designer · 来源 `existing`
+- [豪华抓娃娃机爪抓 [PRODUCT]：可填槽电商图](https://x.com/Goodmanprotocol/status/2102257393216463021) — Goodmanprotocol · 来源 `existing`
+- [电商实战：同一只帆布包，小红书一个字都不要](https://x.com/gaoren7716/status/2102943070522319003) — gaoren7716 · 来源 `existing`
+- [蜜桃粉真丝睡裙：9:16电商详情页完整中文提示词](https://x.com/Mrpinecone888/status/2102924564787544273) — Mrpinecone888 · 来源 `existing`
+- [写实食物/产品×手绘故事书：无缝混合 editorial](https://x.com/Shorelyn_/status/2104421880363118667) — Shorelyn_ · 来源 `existing`
+- [Geometry Leak：让产品几何「漏」进环境](https://x.com/aziz4ai/status/2106384235443687889) — aziz4ai · 来源 `existing`
+
+### 选型评测（143）
+
+- [Sunburst 连改 20 次仍一致：编辑压测视频](https://x.com/StratosBase/status/2100896878564934042) — StratosBase · 来源 `existing`
+- [n=4 批量自检：2 枚目以降对照 1 枚目修崩](https://x.com/magu_ai_h/status/2100885947584074213) — magu_ai_h · 来源 `existing`
+- [中文提示词骨架：在哪 / 是谁 / 光怎么走 / 不要什么](https://x.com/gaoren7716/status/2100858084629626948) — gaoren7716 · 来源 `existing`
+- [Grok vs ChatGPT Images 2.5：同 prompt 高定浴室过肩镜头](https://x.com/johnAGI168/status/2100827087326076976) — johnAGI168 · 来源 `existing`
+- [Image2 vs Flare vs Sunburst：同 prompt 速度与成片对打](https://x.com/BLOCKLORDS/status/2100812069385932848) — BLOCKLORDS · 来源 `existing`
+- [同题四厂硬刚：GPT Image 2.5 vs Grok vs MJ vs Krea](https://x.com/ellewayAI/status/2100701388363976942) — ellewayAI · 来源 `existing`
+- [同 selfie prompt：Image 2 vs 2.5 Sunburst 广告人像](https://x.com/marcobatt/status/2100587174739546617) — marcobatt · 来源 `existing`
+- [Grok vs ChatGPT Images 2.5：同题度假夜景人像](https://x.com/johnAGI168/status/2100582150131024072) — johnAGI168 · 来源 `existing`
+- [ChatGPT Images2.5 vs API gpt-image2：同参考色味差](https://x.com/MAyamaYA_69_/status/2100574297488322902) — MAyamaYA_69_ · 来源 `existing`
+- [Images 2.5 vs Nano Banana2：同题东京路牌文字](https://x.com/flarehorizon275/status/2100571656531959836) — flarehorizon275 · 来源 `existing`
+- [Flare 黑板菜单零重试：四行价格文字全对](https://x.com/modelstoreai/status/2100565452774650265) — modelstoreai · 来源 `existing`
+- [Sunburst 多轮精确编辑压测：换衫连环到第几轮崩](https://x.com/alecwilcock/status/2100555617941307601) — alecwilcock · 来源 `existing`
+- [Flare vs Recraft V4.1 Pro Round 2：四场景对照](https://x.com/recraftai/status/2100500895091798168) — recraftai · 来源 `existing`
+- [品牌恐龙四模同题：Image2 / Flare / Sunburst / ChatGPT](https://x.com/Gdgtify/status/2100496729627836540) — Gdgtify · 来源 `existing`
+- [Nano Banana 2 Lite vs Image 2.5：移轴微缩硬对照](https://x.com/Gdgtify/status/2100356053095641424) — Gdgtify · 来源 `existing`
+- [Row-Bot 上 Flare vs Sunburst：放大镜硬对比](https://x.com/sydsachar/status/2100216986538029207) — sydsachar · 来源 `existing`
+- [Sunburst vs Image2：科技品牌捏成昆虫 2×2](https://x.com/Gdgtify/status/2100211349414441426) — Gdgtify · 来源 `existing`
+- [GPT Image 2.5 使用手册：模型·参数·提示词](https://x.com/ai_suxiaole/status/2100131000055390470) — ai_suxiaole · 来源 `existing`
+- [Image2 vs Sunburst：光与发丝并排打脸](https://x.com/eightbeat8b/status/2100110852984823931) — eightbeat8b · 来源 `existing`
+- [Flare / Sunburst API 实务清单：快产 vs 精修](https://x.com/AIlife2024ka/status/2100083815339425917) — AIlife2024ka · 来源 `existing`
+- [Image 2 vs 2.5 Flare：同尺寸成本速度 A/B](https://x.com/111tad1/status/2100070991254921457) — 111tad1 · 来源 `existing`
+- [Flare vs Sunburst：16 宫格只改一格不串改](https://x.com/msjiaozhu/status/2100044254987043250) — msjiaozhu · 来源 `existing`
+- [同 prompt 三题材：Image 2 vs 2.5 并排烤炉](https://x.com/magnific/status/2099984889554825693) — magnific · 来源 `existing`
+- [Flare 4K Max vs Neo Banana Pro：同题硬刚](https://x.com/leploutos/status/2099865822231711948) — leploutos · 来源 `existing`
+- [物体删除烤炉：Sunburst vs Nano Banana 2](https://x.com/danywach/status/2099845477885714780) — danywach · 来源 `existing`
+- [Flare 赶量测稿 / Sunburst 出片：同模两档](https://x.com/AIwithGhotai/status/2099766335710654676) — AIwithGhotai · 来源 `existing`
+- [Codex MCP Sunburst vs 内置 image_gen 同题](https://x.com/hyuki/status/2099750214492131662) — hyuki · 来源 `existing`
+- [黑手党影院人像：2.5 vs 2 同脸硬刚](https://x.com/john_my07/status/2099745210196738366) — john_my07 · 来源 `existing`
+- [Flare Max vs Sunburst Max：同题丝路人像硬对比](https://x.com/shitunote/status/2099714542511292721) — shitunote · 来源 `existing`
+- [同 prompt 四宫格：Image 2.5 vs 2.0](https://x.com/HIX_AI_/status/2099490851919458365) — HIX_AI_ · 来源 `existing`
+- [夜闪人像三连：2 / Sunburst / Flare 同脸硬刚](https://x.com/FlyAIgh/status/2099483146966446369) — FlyAIgh · 来源 `existing`
+- [角色设计表压测：2 / Sunburst / Flare 同题](https://x.com/FlyAIgh/status/2099482513693622358) — FlyAIgh · 来源 `existing`
+- [同题秒表：2.0 九十秒 → Flare 二十秒](https://x.com/rutinelabo/status/2099445588249182479) — rutinelabo · 来源 `existing`
+- [真正值钱的是返工：局部改+多轮一致性](https://x.com/Adam38363368936/status/2099427815829729441) — Adam38363368936 · 来源 `existing`
+- [同 prompt 四格：2.5 更真、更少 AI slop](https://x.com/Diplomeme/status/2099417551411494936) — Diplomeme · 来源 `existing`
+- [「别把喜欢的地方改坏」：Sunburst 精修 vs Flare 赶量](https://x.com/yu_min_days/status/2099392705780756829) — yu_min_days · 来源 `existing`
+- [Image 2.5 案例提示词站：复制就能同款](https://x.com/dashiAIxz/status/2099390242197565492) — dashiAIxz · 来源 `existing`
+- [2.5 vs 2.0：80 年代跑车真实感硬对比](https://x.com/icreat_ai/status/2099374093263106123) — icreat_ai · 来源 `existing`
+- [官方 Prompt 指南中文提炼：用途→主体→限制](https://x.com/king1818888/status/2099336586462695735) — king1818888 · 来源 `existing`
+- [Flare / Sunburst 价格带选型表：别只盯榜一](https://x.com/jojogh_007/status/2099330504034308530) — jojogh_007 · 来源 `existing`
+- [Flare 默认 vs Sunburst：ChatGPT 比裸 API 更懂审美](https://x.com/omochgpt/status/2099302189781176717) — omochgpt · 来源 `existing`
+- [同 prompt 2→2.5：格斗角色高端 editorial 手感差一截](https://x.com/opener_ai/status/2099284978194612471) — opener_ai · 来源 `existing`
+- [同题修车：Flare vs Sunburst 谁更「真」](https://x.com/SandbaseAI/status/2098397131363025030) — SandbaseAI · 来源 `existing`
+- [UGC 自然皮肤翻车：2.5 在这场景偏 mid](https://x.com/ItsNazar17/status/2098396894082843074) — ItsNazar17 · 来源 `existing`
+- [水面完美倒影：2.5 / 2 / Banana / Reve 同题烤炉](https://x.com/Gdgtify/status/2098389596664963278) — Gdgtify · 来源 `existing`
+- [反复改图：2 vs 2.5 谁更扛一致性](https://x.com/eachlabs/status/2098388258715533574) — eachlabs · 来源 `existing`
+- [一句话提分辨率：1152×2048 贴图重渲](https://x.com/oreno_musume/status/2098335755496042610) — oreno_musume · 来源 `existing`
+- [50 条开源 prompt 图谱：短句 + 工程长稿](https://x.com/Callirra/status/2098331457232265323) — Callirra · 来源 `existing`
+- [2.0 vs 2.5：六组高难度同 prompt 硬刚](https://x.com/FinanceYF5/status/2098318028006146332) — FinanceYF5 · 来源 `existing`
+- [124 例档案库：prompt + 参数 + Flare/Sunburst 对照](https://x.com/iamrayyang/status/2098315204509729032) — iamrayyang · 来源 `existing`
+- [Flare 量产下稿 → Sunburst 精修](https://x.com/aichan1224news/status/2098287192628240410) — aichan1224news · 来源 `existing`
+- [同图三连：Image 2 / Sunburst / Grok](https://x.com/zhang_baoqing/status/2098270719994179587) — zhang_baoqing · 来源 `existing`
+- [同 prompt 三连：Flare / Sunburst / NB2](https://x.com/dreamydigiarts/status/2098267794613883368) — dreamydigiarts · 来源 `existing`
+- [同 prompt：2 / Sunburst / Flare 三连](https://x.com/zhang_baoqing/status/2098248858283454911) — zhang_baoqing · 来源 `existing`
+- [官方 Image Prompting 中文拆解](https://x.com/XiaoKooeye/status/2098238512676159764) — XiaoKooeye · 来源 `existing`
+- [同 prompt 抽到 Flare：可能不如 Image 2](https://x.com/DeepBlueX0/status/2098207695371379164) — DeepBlueX0 · 来源 `existing`
+- [同一把水壶，八次链式编辑：2 vs 2.5 Sunburst](https://x.com/SandbaseAI/status/2098199974303445050) — SandbaseAI · 来源 `existing`
+- [同 prompt 同 43 token：Flare 快、Sunburst 稳](https://x.com/misaraeai/status/2098058799001027017) — misaraeai · 来源 `existing`
+- [同 prompt：NanoBanana2 vs 2.5 Sunburst/Flare](https://x.com/ElitzaVasileva/status/2098048981519540723) — ElitzaVasileva · 来源 `existing`
+- [TikTok 哭脸广告片：Image 2 vs 2.5](https://x.com/adriamatz/status/2098048651545260384) — adriamatz · 来源 `existing`
+- [Canvas 速度账：2 → Sunburst → Flare](https://x.com/AndrewPulc/status/2098018760749981786) — AndrewPulc · 来源 `existing`
+- [别按画质选 Flare/Sunburst](https://x.com/MGT_maccha/status/2098018651399975200) — MGT_maccha · 来源 `existing`
+- [23 任务同 prompt：2.5 vs Image 2 对打](https://x.com/DeepMediaLabs/status/2098016564960460826) — DeepMediaLabs · 来源 `existing`
+- [线控压力测：Raster distortion 才是正经 benchmark](https://x.com/MrLarus/status/2098012211482382380) — MrLarus · 来源 `existing`
+- [日文实务：Flare/Sunburst 同价 API 差分](https://x.com/rsensui/status/2097989282116042813) — rsensui · 来源 `existing`
+- [投放静图四件套：Flare / Sunburst / 锁参考 / 局部改](https://x.com/learnbyIsmail/status/2097977460403130371) — learnbyIsmail · 来源 `existing`
+- [OpenAI 官方 8 条 Prompt 清单](https://x.com/WEEXAILabs/status/2097970522961350954) — WEEXAILabs · 来源 `existing`
+- [2.5 vs 2.0 视频硬对比](https://x.com/kr0der/status/2097963498273988784) — kr0der · 来源 `existing`
+- [ZenMux 上 Flare / Sunburst 怎么选](https://x.com/SuperByteSpace/status/2097962843757006979) — SuperByteSpace · 来源 `existing`
+- [Sunburst 四轮保真：越改越稳？](https://x.com/GuliMoreno/status/2097961051476164612) — GuliMoreno · 来源 `existing`
+- [Flare / Sunburst 体感速度其实差不多](https://x.com/makaneko_AI/status/2097958688321634471) — makaneko_AI · 来源 `existing`
+- [同 prompt 三模型拆招：Banana / Image 2 / 2.5](https://x.com/hotmer_alan/status/2097958537284751416) — hotmer_alan · 来源 `existing`
+- [CreativeBench 拉满 60 任务](https://x.com/KristiKumrija/status/2097958307633795351) — KristiKumrija · 来源 `existing`
+- [指令锁死比拼：2.5 赢 Banana Pro](https://x.com/ekcheungAI/status/2097943789704720820) — ekcheungAI · 来源 `existing`
+- [木版画：2 / Flare / Sunburst 三连](https://x.com/morphedai/status/2097943157585424694) — morphedai · 来源 `existing`
+- [多轮编辑崩坏对照：哪一轮开始飘](https://x.com/luoxiaoshan_ai/status/2097930409518768543) — luoxiaoshan_ai · 来源 `existing`
+- [同 prompt 纸雕海报 + 六格广告打脸对照](https://x.com/bozhou_ai/status/2097929167266631771) — bozhou_ai · 来源 `existing`
+- [Image 2 vs Flare vs Sunburst 水彩三连](https://x.com/morphedai/status/2097928056178667694) — morphedai · 来源 `existing`
+- [Sunburst 大图坑：越大越糊](https://x.com/truclam_ai/status/2097906383987605932) — truclam_ai · 来源 `existing`
+- [Flare 翻车预期 + Image 2 贵 3.5 倍](https://x.com/Tino_Xu_/status/2097903246069395707) — Tino_Xu_ · 来源 `existing`
+- [2.5 vs 2.0 专辑封面硬对比](https://x.com/ArtificialStudi/status/2097899683989385317) — ArtificialStudi · 来源 `existing`
+- [Flare vs Krea / Seedream / Ideogram 同光影](https://x.com/morphedai/status/2097897854505271703) — morphedai · 来源 `existing`
+- [2.5 vs Banana Pro vs Midjourney，还做成动画](https://x.com/Deevid_AI/status/2097892821386813662) — Deevid_AI · 来源 `existing`
+- [同 seed 连跑：版本落差比半个号大](https://x.com/sunra_ai/status/2097884945276686720) — sunra_ai · 来源 `existing`
+- [ComfyUI 里 Sunburst 五档成本梯子](https://x.com/DataJuggler007/status/2097882272623988823) — DataJuggler007 · 来源 `existing`
+- [Zenmux 同 prompt：Flare vs Sunburst 硬刚](https://x.com/AI_jacksaku/status/2097878193013199231) — AI_jacksaku · 来源 `existing`
+- [Image 2 左 / 2.5 Sunburst 右零后处理](https://x.com/KeyoAPI/status/2097873150621135282) — KeyoAPI · 来源 `existing`
+- [官方 Prompt 八股文，中文一页抄走](https://x.com/csoooooooo/status/2097864779859976637) — csoooooooo · 来源 `existing`
+- [Flare 打七大模型：商业大片梯队 + 成本](https://x.com/wquguru/status/2097853425669329128) — wquguru · 来源 `existing`
+- [关灯只留蜡烛](https://x.com/SandbaseAI/status/2097806703186055263) — SandbaseAI · 来源 `existing`
+- [加一颗草莓看出 Flare vs Sunburst 精度差](https://x.com/nocodemba/status/2097785065547984984) — nocodemba · 来源 `existing`
+- [Image 2 vs 2.5 对比笔记（API 坑）](https://x.com/Lucas_IA_/status/2097705361830531366) — Lucas_IA_ · 来源 `existing`
+- [Flare vs Sunburst：冻结任务再打分](https://x.com/evankang_ai/status/2097704377142407323) — evankang_ai · 来源 `existing`
+- [付费社媒静态广告：Flare/Sunburst 四块分工](https://x.com/nipuntaneja/status/2097694013469982745) — nipuntaneja · 来源 `existing`
+- [4K +「多写细节」噪点踩坑](https://x.com/TestAI_WORKS/status/2097669038973284576) — TestAI_WORKS · 来源 `existing`
+- [同图四阶梯子：Banana → 2 → Sunburst → Flare](https://x.com/CHAO2U_AI/status/2097668790809165918) — CHAO2U_AI · 来源 `existing`
+- [Sunburst High / Med / Low 同 prompt](https://x.com/WolfRiccardo/status/2097668754863779900) — WolfRiccardo · 来源 `existing`
+- [儿童涂鸦 img2img 三模对比](https://x.com/justhalfbit/status/2097646029042811046) — justhalfbit · 来源 `existing`
+- [Topview 五轮编辑：Flare vs Sunburst](https://x.com/akiyoshisan/status/2097641019806531864) — akiyoshisan · 来源 `existing`
+- [曲网格难题：Higgsfield 硬对比](https://x.com/maarcoofdezz/status/2097622915730604249) — maarcoofdezz · 来源 `existing`
+- [2 分钟 → 30 秒 + 多轮](https://x.com/Voxyz_ai/status/2097621370389581931) — Voxyz_ai · 来源 `existing`
+- [延迟硬测：17s / 35s / 74s](https://x.com/matthieu_ai/status/2097620938183295288) — matthieu_ai · 来源 `existing`
+- [UGC 广告网格：2.0 High vs Sunburst Max](https://x.com/saranshvfx/status/2097604682646528030) — saranshvfx · 来源 `existing`
+- [Pringles 广告：2.0 vs 2.5](https://x.com/spect3ral/status/2097588805155078576) — spect3ral · 来源 `existing`
+- [速度与成本实测](https://x.com/illyism/status/2097584023627239575) — illyism · 来源 `existing`
+- [Image2 → Flare → Sunburst 阶梯](https://x.com/atakoylanai/status/2097568820000850058) — atakoylanai · 来源 `existing`
+- [Flare vs Sunburst 对比站](https://x.com/137yugi/status/2097560368684159241) — 137yugi · 来源 `existing`
+- [手部 vs Grok：Flare / Sunburst 谁更稳](https://x.com/luladogdog/status/2097551019295248486) — luladogdog · 来源 `existing`
+- [官方 Image Prompting 指南要点](https://developers.openai.com/api/docs/guides/image-prompting) — OpenAI · 来源 `existing`
+- [可控性从提示语迁到交互：2.5 综述与对比](https://mp.weixin.qq.com/s/-_pJRujQA4xHC2H8B6XWtA) — 卡尔的AI沃茨 · 来源 `existing`
+- [胶卷 Film Roll：Banana2 打底 + Sunburst 叠回忆](https://x.com/094WPdx9ZrfYJnS/status/2100910986391900578) — 094WPdx9ZrfYJnS · 来源 `existing`
+- [夜窗海报硬刚：2 / Sunburst / Flare 同题十二格](https://x.com/FlyAIgh/status/2100943297103778003) — FlyAIgh · 来源 `existing`
+- [同prompt硬刚：Image 2.5 vs Banana vs Qwen 2.1](https://x.com/alin_zone/status/2101685588252590123) — alin_zone · 来源 `existing`
+- [同图猜谜：Image 2.0 vs Flare Max vs Sunburst Max](https://x.com/l200892013/status/2101655549167468554) — l200892013 · 来源 `existing`
+- [同提示词三方硬刚：Image 2.5 vs Mai 2.6 vs Qwen 2.1](https://x.com/aidavid125/status/2101894576311242772) — aidavid125 · 来源 `existing`
+- [空间角度听话度：Image 2.5 比 Qwen 2.1 更听绝对转角](https://x.com/MinLiBuilds/status/2101883427524153369) — MinLiBuilds · 来源 `existing`
+- [同风格指令：Image 2.0 vs Image 2.5 Sunburst](https://x.com/Project_VLA/status/2101915075267150283) — Project_VLA · 来源 `existing`
+- [Sunburst 参考图逼真法：TikTok 截帧锁摄影感](https://x.com/Mho_23/status/2101982659190653032) — Mho_23 · 来源 `existing`
+- [Image2 发丝锯齿→2.5 手修前后对照](https://x.com/hogezawa/status/2101955771630297443) — hogezawa · 来源 `existing`
+- [同 prompt 旅行站首页：Flare vs Sunburst 对照](https://x.com/alex_bagnuoli89/status/2101996295141347654) — alex_bagnuoli89 · 来源 `existing`
+- [Sunburst 噪点坑：负向提示不能省](https://x.com/Katze_lover/status/2101992459303850194) — Katze_lover · 来源 `existing`
+- [同 prompt 四格漫画：Image 2.5 vs Qwen 2.1 排版对比](https://x.com/FURUYAN123456/status/2102015541921878078) — FURUYAN123456 · 来源 `existing`
+- [Sunburst vs 2.0 三视图握剑：手部解剖硬对照](https://x.com/shiropapa4622/status/2102148692514115902) — shiropapa4622 · 来源 `existing`
+- [Sunburst 参考→chibi 三视图：先认失败再量产](https://x.com/scenepond/status/2102237608025706801) — scenepond · 来源 `existing`
+- [同题对照：Qwen-Image-2.1 vs GPT Image 2.5](https://x.com/lukfan/status/2102240402887897186) — lukfan · 来源 `existing`
+- [同图连改 5 次压测：色/表情/小物稳，姿态崩](https://x.com/kozuchi_ai/status/2102324472334479536) — kozuchi_ai · 来源 `existing`
+- [同提示词硬刚：Qwen-Image-2.1 vs Image 2.5](https://x.com/akokoi1/status/2102319136307363873) — akokoi1 · 来源 `existing`
+- [画材+笔触细指定：拓宽风格带宽](https://x.com/_3912657840/status/2102308750367576121) — _3912657840 · 来源 `existing`
+- [100 画风 STYLE ATLAS：全 Image 2.5 可复制](https://x.com/SSSS_CRYPTOMAN/status/2102346384531972197) — SSSS_CRYPTOMAN · 来源 `existing`
+- [Flare 写实实测：肤质毛孔与光影不崩](https://x.com/rewind02/status/2102341125235224691) — rewind02 · 来源 `existing`
+- [参考图当硬 harness：别啥都塞进参照](https://x.com/ramdls/status/2102341813340352832) — ramdls · 来源 `existing`
+- [懒提示词 vs 魂提示词：同题差一个档位](https://x.com/nezukichii/status/2102374351370952809) — nezukichii · 来源 `existing`
+- [Sunburst vs Qwen-Image-2.1：七类日文商用图硬对照](https://x.com/daigomiyoshi_ai/status/2102554528579232004) — daigomiyoshi_ai · 来源 `existing`
+- [Adobe Firefly 可指定 GPT Image 2.5 Sunburst](https://x.com/gibkun1/status/2102984812713918522) — gibkun1 · 来源 `existing`
+- [人物四方向朝向实验：右前最难控](https://x.com/X_nanamaru/status/2102957947001159903) — X_nanamaru · 来源 `existing`
+- [黑白少年JUMP武士：硬提示词压力测试 vs Grok Imagine 2.0](https://x.com/Oxebube/status/2103350277298430135) — Oxebube · 来源 `existing`
+- [TASTE BENCH：Sunburst 广告质量 7.38，首稿可投放仅 54.2%](https://x.com/omneky/status/2103352139838071038) — omneky · 来源 `existing`
+- [只改机型名：iPhone / Pixel / Galaxy / Xiaomi 写真画风对照](https://x.com/X_nanamaru/status/2103320334845816898) — X_nanamaru · 来源 `existing`
+- [多图叠加才是 Image 2.5 真正打开方式](https://x.com/nanyuan0412/status/2103385779368288760) — nanyuan0412 · 来源 `existing`
+- [API 关透明底：background="opaque" 一行收工](https://x.com/xiaoxiaodong/status/2104388925712420968) — xiaoxiaodong · 来源 `existing`
+- [VRoid自作3DCG→Image 2.5：高品质3DCG风前后对比](https://x.com/gyutei_4koma/status/2104398304432054583) — gyutei_4koma · 来源 `existing`
+- [一行提示词风格阶梯：90年代动画→现代/3DCG/写实](https://x.com/SuzukaBike/status/2104487587021041696) — SuzukaBike · 来源 `existing`
+- [Images 2.5 去 AI 味 5 步：LP/缩略图/商品图通用](https://x.com/wad0427/status/2105131771226415239) — wad0427 · 来源 `existing`
+
+## 来源统计
+
+| 来源 | 许可 | 完整提示词 |
+|---|---|---:|
+| [atlascloud](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts) | MIT | 425 |
+| [existing](https://github.com/xianyu110/awesome-gpt-image2.5) |  | 376 |
+| [magiccreator](https://github.com/magiccreator-ai/awesome-gpt-image-2-5-prompts) | MIT | 14 |
+| [renoise](https://github.com/renoise-ai/awesome-gpt-image-2-5-prompts) | MIT | 121 |
+| [wangrunlin](https://github.com/wangrunlin/awesome-gpt-image-2-5-prompts) | MIT | 47 |
+| [youart](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) | MIT | 149 |

@@ -1,0 +1,43 @@
+# Source registry for awesome-gpt-image2.5
+# Public GitHub repos of GPT Image 2.5 prompts/cases, merged daily by GitHub Actions.
+# Licenses and attribution are preserved per case. Prompts remain with original authors.
+
+- id: atlascloud
+  repo: AtlasCloudAI/awesome-gpt-image-2.5-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: atlascloud
+  note: 445 structured prompts in data/prompts.json with author and source link.
+
+- id: youart
+  repo: youart-open-source/awesome-gpt-image-2-5-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: youart
+  note: Structured data/prompts.json, multi-language, with attribution.
+
+- id: wangrunlin
+  repo: wangrunlin/awesome-gpt-image-2-5-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: wangrunlin
+  note: One JSON per prompt under data/prompts/, with author and source link.
+
+- id: renoise
+  repo: renoise-ai/awesome-gpt-image-2-5-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: renoise
+  note: One JSON per prompt under data/prompts/, Chinese prompts, with thumbnail.
+
+- id: magiccreator
+  repo: magiccreator-ai/awesome-gpt-image-2-5-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: magiccreator
+  note: ~70 curated prompts in README with code blocks and X source links.
