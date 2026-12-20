@@ -1,5 +1,6 @@
 (() => {
-  const CATEGORIES = ["全部", "选型评测", "Sketch", "海报排版", "人像角色", "电商改图", "场景视觉", "像素动效", "UX产品"];
+  const KNOWN_CATEGORIES = ["选型评测", "Sketch", "海报排版", "人像角色", "电商改图", "场景视觉", "像素动效", "UX产品"];
+  let CATEGORIES = ["全部"].concat(KNOWN_CATEGORIES);
   const grid = document.getElementById("grid");
   const chipsEl = document.getElementById("chips");
   const searchEl = document.getElementById("search");
@@ -31,6 +32,20 @@
       });
       chipsEl.appendChild(btn);
     });
+  }
+
+  function normalizeCase(item) {
+    const known = KNOWN_CATEGORIES.includes(item.category);
+    return {
+      id: String(item.id != null ? item.id : (item.url || "")),
+      title: item.title || item.title_zh || "",
+      blurb: item.blurb || item.description || "",
+      author: item.author || "",
+      url: item.url || item.original_url || "",
+      category: known ? item.category : "其他玩法",
+      prompt: item.prompt || "",
+      image: item.image || item.thumbnail || "",
+    };
   }
 
   function filtered() {
@@ -86,7 +101,7 @@
       <span>${placeholderIcon(item.category)}</span>
       <small>GPT Image 2.5</small>
     </div>
-    <img alt="" loading="lazy" decoding="async" data-status="${item.id}" />
+    <img alt="" loading="lazy" decoding="async" ${item.image ? `src="${escapeAttr(item.image)}"` : `data-status="${escapeAttr(item.id)}"`} />
   </div>
   <div class="card-body">
     <h3 class="card-title">${escapeHtml(item.title)}</h3>
@@ -228,15 +243,24 @@
   });
 
   async function init() {
-    renderChips();
     try {
       const res = await fetch("./data/cases.json", { cache: "no-cache" });
       if (!res.ok) throw new Error("cases.json " + res.status);
-      cases = await res.json();
+      const raw = await res.json();
+      // data/cases.json is the sync database ({count, cases:[...]}); older
+      // versions were a plain array. Accept both shapes for robustness.
+      const list = Array.isArray(raw) ? raw : (raw && Array.isArray(raw.cases) ? raw.cases : []);
+      if (!Array.isArray(list)) throw new Error("cases.json 格式异常");
+      cases = list.map(normalizeCase).filter((c) => c.title);
+      if (cases.some((c) => c.category === "其他玩法")) {
+        CATEGORIES = ["全部"].concat(KNOWN_CATEGORIES, ["其他玩法"]);
+      }
+      renderChips();
       const n = document.getElementById("stat-cases");
       if (n) n.textContent = String(cases.length);
       renderGrid();
     } catch (err) {
+      renderChips();
       grid.innerHTML = `<div class="empty">无法加载案例数据（${escapeHtml(String(err.message || err))}）。请确认 ./data/cases.json 可访问。</div>`;
       matchEl.textContent = "0 条匹配";
     }
