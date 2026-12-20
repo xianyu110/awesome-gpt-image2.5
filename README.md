@@ -16,11 +16,99 @@
 
 
 <!-- SYNC:START -->
-## 自动同步案例库（多上游 GitHub 仓库）
+## 自动同步案例库（Awesome GPT Image 2.5 — merged upstream cases）
 
-> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。
 
-**当前合计 1491 条案例**（2026-12-20 13:13 (UTC+8) 更新）
+**当前合计 1491 条案例**（2026-12-20 13:13 (UTC+8) 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+
+### 📚 案例速览（打开即看）
+
+### Curated（14）
+
+- [Reduce Hair Artifacts by Requiring Opaque Strands](https://x.com/magu_ai_h/status/2098574625609601076) — 来源 `magiccreator`
+- [Create Consistent UGC Starting Frames for an App](https://x.com/eptwts/status/2097477534057128376) — 来源 `magiccreator`
+- [Build a 360° Video Workshop Around a Generated Panorama](https://x.com/KanaWorks_AI/status/2097518459596972066) — 来源 `magiccreator`
+- [Stage a Dragon and Samurai in a Gritty Xerox Print](https://x.com/higgsfield/status/2097520952242524190) — 来源 `magiccreator`
+- [Write Structured Prompts for Documentary-Style Frames](https://x.com/techhalla/status/2098119664781894091) — 来源 `magiccreator`
+- [Design a Cast and Storyboard Before Generating a Film Scene](https://x.com/EHuanglu/status/2097519538632024103) — 来源 `magiccreator`
+- [Turn a Character Reference Into a Pixel-Art Idle Animation](https://x.com/Mayz1169/status/2097533706022056339) — 来源 `magiccreator`
+- [Compare a Pixel Heroine's Motion Across GPT Image Versions](https://x.com/higgsfield_ai/status/2097486391613792518) — 来源 `magiccreator`
+
+### General（121）
+
+- [迷你 3D 建筑](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/050-imported-3d.md) — LaplaceYoung · 来源 `renoise`
+- [幼儿快餐喜剧剧照](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/106-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [烹饪速写插画叙事](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/110-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [Q版求婚场景](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/085-imported-q.md) — LaplaceYoung · 来源 `renoise`
+- [Launch wordmark, mixed materials](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `renoise`
+- [可爱珐琅别针](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/093-imported-.md) — LaplaceYoung · 来源 `renoise`
+- [X Open Source AI Index UI](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/140-x-open-source-ai-index.md) — LaplaceYoung · 来源 `renoise`
+- [特色城市天气预报](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md) — LaplaceYoung · 来源 `renoise`
+
+### Layout & Typography（66）
+
+- [Retro Minimalist Motivational Poster Grid](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Vintage US National Parks Postage Stamps Set](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Elegant Lake Como Wedding Invitation](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [ChatGPT Cat Sticker Poster](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Google Slides Solar Flare Presentation Screenshot](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Hyper-Realistic Enamel Pin Collection](https://x.com/miratechtool/status/2097710852413497646) — Mira · 来源 `atlascloud`
+- [Dark SaaS Analytics Dashboard UI](https://x.com/PoyoAPI/status/2097666167238259048) — PoYo AI · 来源 `atlascloud`
+- [Ancient Chinese Fashion Photography Grid](https://x.com/DeepBlueX0/status/2097630845435572490) — DeepBlue深藍 · 来源 `atlascloud`
+
+### Precision Editing（17）
+
+- [Bed Tidying](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Transform Photos Into Individual Premium Posters](https://x.com/SaasJunctionHQ/status/2097404939089989818) — SaaS Junction ✦ Daily AI News & Prompts · 来源 `atlascloud`
+- [Night Office with Flowchart Screen](https://x.com/ai_kairos_jp/status/2097679848475099159) — KAIROS｜Claude Code / CODEXで業務を全自動化 · 来源 `atlascloud`
+- [Two-Page Story Manga Redraw](https://x.com/npaka123/status/2097563825499460056) — 布留川英一 / Hidekazu Furukawa · 来源 `atlascloud`
+- [Edit Environment to Painterly Style](https://x.com/abxxai/status/2096272390947012935) — Abdul Shakoor · 来源 `atlascloud`
+- [Restore Damaged Vintage Portrait](https://x.com/abs_uiux/status/2097316540257309161) — Abkr Sadiq · 来源 `atlascloud`
+- [Recolor Car to Neon Black](https://x.com/abs_uiux/status/2096178379296747937) — Abkr Sadiq · 来源 `atlascloud`
+- [Vertical Two-Panel Original and Edited Image](https://x.com/MahnoorAi12/status/2095699083512164544) — Mahnoor Fatima · 来源 `atlascloud`
+
+### Reference Fidelity（72）
+
+- [Retro Eighties Mall Portrait](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Clothing Style Edit](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Two Women in Stone Archway](https://x.com/abxxai/status/2097698730564796683) — Abdul Shakoor · 来源 `atlascloud`
+- [Multi-Panel Character Sheet Portrait](https://x.com/abxxai/status/2097698712978087966) — Abdul Shakoor · 来源 `atlascloud`
+- [Nine Emoji Stickers with Text](https://x.com/DeepBlueX0/status/2097611216139235779) — DeepBlue深藍 · 来源 `atlascloud`
+- [Sprite Sheet of Four Dot-Art Character Motions](https://x.com/npaka123/status/2097574111518375970) — 布留川英一 / Hidekazu Furukawa · 来源 `atlascloud`
+- [Artwork Inspired by Sketch](https://x.com/DeepBlueX0/status/2097507374634520577) — DeepBlue深藍 · 来源 `atlascloud`
+- [Morning Lifestyle Photo of Woman](https://x.com/Ankit_patel211/status/2097479641053463004) — ANKIT PATEL 🇮🇳 | AI · 来源 `atlascloud`
+
+### Sketch（49）
+
+- [时尚线稿→超写实：错配鞋四连（loafer/croc/…）](https://x.com/zayyadatullah/status/2100871323719209165) — zayyadatullah · 来源 `existing`
+- [Sketch 认真线稿→写实成片：控形对照](https://x.com/AIPixLab/status/2100796248068702688) — AIPixLab · 来源 `existing`
+- [漫画流程砍一刀：跳过下稿、从ネーム大改直出](https://x.com/FantasistaAI/status/2100500467688366331) — FantasistaAI · 来源 `existing`
+- [圆珠笔草图硬刚成片：Image2 vs Flare/Sunburst](https://x.com/FlyAIgh/status/2100205158911361300) — FlyAIgh · 来源 `existing`
+- [草图一笔→右侧成图：Sketch 控形对照](https://x.com/krienknight/status/2100164110914932747) — krienknight · 来源 `existing`
+- [手指框+箭头：Sketch 秒出 X 信息图](https://x.com/orino009/status/2099800404045271203) — orino009 · 来源 `existing`
+- [别卷画质：锁区编辑+Sketch 心法卡](https://x.com/AImusicPlan/status/2099800403231539214) — AImusicPlan · 来源 `existing`
+- [随手涂鸦→一段剧情：Sketch 成片长文](https://x.com/congcongtang/status/2099747691093729719) — congcongtang · 来源 `existing`
+
+### Style & Intelligence（270）
+
+- [Cyberpunk Metropolis At Night](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [San Francisco Palette Knife Painting](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Retro Futuristic Space Colony](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Inverted City Skyfall](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Cosmic Mosaic of Earth and Stars](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
+- [Premium Miniature Diorama of a Landmark](https://x.com/Naiknelofar788/status/2097580884098764800) — simeon-sanai · 来源 `atlascloud`
+- [Photoreal Model Kit of White and Gold Paladin](https://x.com/getkomusen/status/2097554072559870011) — 四季橘/Shikikitsu@AIイラストとTRPG(希望) · 来源 `atlascloud`
+- [Candid Travel Photo at Historic Wall](https://x.com/Aqsahere_/status/2097693634569396706) — Aqsa · 来源 `atlascloud`
+
+### UX产品（36）
+
+- [Images 2.5 出设计 → Codex 直接搓 LP](https://x.com/revolvtech/status/2100881842513850425) — revolvtech · 来源 `existing`
+- [角色当壁纸：16:9 macOS 桌面构图完整公式](https://x.com/Mayz1169/status/2100854831837782439) — Mayz1169 · 来源 `existing`
+- [Canva×Images 2.5×Codex：约十分钟夏祭落地页](https://x.com/revolvtech/status/2100552230298652694) — revolvtech · 来源 `existing`
+- [先锁UI完成图再写代码：Image2.5→Claude Artifact](https://x.com/hata_AI_master/status/2100536994598465775) — hata_AI_master · 来源 `existing`
+
+> 以上为案例速览（每类最多 8 条）。完整 **1491** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。
 
 同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
 <!-- SYNC:END -->
