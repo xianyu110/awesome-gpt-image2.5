@@ -18,97 +18,721 @@
 <!-- SYNC:START -->
 ## 自动同步案例库（Awesome GPT Image 2.5 — merged upstream cases）
 
-> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。
+> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。图片为原帖/官方外链，提示词点开即可复制。
 
-**当前合计 1491 条案例**（2026-12-20 13:13 (UTC+8) 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+**当前合计 1491 条案例**（2026-12-20 13:13 (UTC+8) 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md) 与 [GALLERY.md](GALLERY.md)，结构化数据见 `data/cases.json`。
 
-### 📚 案例速览（打开即看）
-
-### Curated（14）
-
-- [Reduce Hair Artifacts by Requiring Opaque Strands](https://x.com/magu_ai_h/status/2098574625609601076) — 来源 `magiccreator`
-- [Create Consistent UGC Starting Frames for an App](https://x.com/eptwts/status/2097477534057128376) — 来源 `magiccreator`
-- [Build a 360° Video Workshop Around a Generated Panorama](https://x.com/KanaWorks_AI/status/2097518459596972066) — 来源 `magiccreator`
-- [Stage a Dragon and Samurai in a Gritty Xerox Print](https://x.com/higgsfield/status/2097520952242524190) — 来源 `magiccreator`
-- [Write Structured Prompts for Documentary-Style Frames](https://x.com/techhalla/status/2098119664781894091) — 来源 `magiccreator`
-- [Design a Cast and Storyboard Before Generating a Film Scene](https://x.com/EHuanglu/status/2097519538632024103) — 来源 `magiccreator`
-- [Turn a Character Reference Into a Pixel-Art Idle Animation](https://x.com/Mayz1169/status/2097533706022056339) — 来源 `magiccreator`
-- [Compare a Pixel Heroine's Motion Across GPT Image Versions](https://x.com/higgsfield_ai/status/2097486391613792518) — 来源 `magiccreator`
-
-### General（121）
-
-- [迷你 3D 建筑](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/050-imported-3d.md) — LaplaceYoung · 来源 `renoise`
-- [幼儿快餐喜剧剧照](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/106-imported-.md) — LaplaceYoung · 来源 `renoise`
-- [烹饪速写插画叙事](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/110-imported-.md) — LaplaceYoung · 来源 `renoise`
-- [Q版求婚场景](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/085-imported-q.md) — LaplaceYoung · 来源 `renoise`
-- [Launch wordmark, mixed materials](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `renoise`
-- [可爱珐琅别针](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/093-imported-.md) — LaplaceYoung · 来源 `renoise`
-- [X Open Source AI Index UI](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/140-x-open-source-ai-index.md) — LaplaceYoung · 来源 `renoise`
-- [特色城市天气预报](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md) — LaplaceYoung · 来源 `renoise`
-
-### Layout & Typography（66）
-
-- [Retro Minimalist Motivational Poster Grid](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
-- [Vintage US National Parks Postage Stamps Set](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
-- [Elegant Lake Como Wedding Invitation](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
-- [ChatGPT Cat Sticker Poster](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
-- [Google Slides Solar Flare Presentation Screenshot](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
-- [Hyper-Realistic Enamel Pin Collection](https://x.com/miratechtool/status/2097710852413497646) — Mira · 来源 `atlascloud`
-- [Dark SaaS Analytics Dashboard UI](https://x.com/PoyoAPI/status/2097666167238259048) — PoYo AI · 来源 `atlascloud`
-- [Ancient Chinese Fashion Photography Grid](https://x.com/DeepBlueX0/status/2097630845435572490) — DeepBlue深藍 · 来源 `atlascloud`
-
-### Precision Editing（17）
-
-- [Bed Tidying](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
-- [Transform Photos Into Individual Premium Posters](https://x.com/SaasJunctionHQ/status/2097404939089989818) — SaaS Junction ✦ Daily AI News & Prompts · 来源 `atlascloud`
-- [Night Office with Flowchart Screen](https://x.com/ai_kairos_jp/status/2097679848475099159) — KAIROS｜Claude Code / CODEXで業務を全自動化 · 来源 `atlascloud`
-- [Two-Page Story Manga Redraw](https://x.com/npaka123/status/2097563825499460056) — 布留川英一 / Hidekazu Furukawa · 来源 `atlascloud`
-- [Edit Environment to Painterly Style](https://x.com/abxxai/status/2096272390947012935) — Abdul Shakoor · 来源 `atlascloud`
-- [Restore Damaged Vintage Portrait](https://x.com/abs_uiux/status/2097316540257309161) — Abkr Sadiq · 来源 `atlascloud`
-- [Recolor Car to Neon Black](https://x.com/abs_uiux/status/2096178379296747937) — Abkr Sadiq · 来源 `atlascloud`
-- [Vertical Two-Panel Original and Edited Image](https://x.com/MahnoorAi12/status/2095699083512164544) — Mahnoor Fatima · 来源 `atlascloud`
-
-### Reference Fidelity（72）
-
-- [Retro Eighties Mall Portrait](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
-- [Clothing Style Edit](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
-- [Two Women in Stone Archway](https://x.com/abxxai/status/2097698730564796683) — Abdul Shakoor · 来源 `atlascloud`
-- [Multi-Panel Character Sheet Portrait](https://x.com/abxxai/status/2097698712978087966) — Abdul Shakoor · 来源 `atlascloud`
-- [Nine Emoji Stickers with Text](https://x.com/DeepBlueX0/status/2097611216139235779) — DeepBlue深藍 · 来源 `atlascloud`
-- [Sprite Sheet of Four Dot-Art Character Motions](https://x.com/npaka123/status/2097574111518375970) — 布留川英一 / Hidekazu Furukawa · 来源 `atlascloud`
-- [Artwork Inspired by Sketch](https://x.com/DeepBlueX0/status/2097507374634520577) — DeepBlue深藍 · 来源 `atlascloud`
-- [Morning Lifestyle Photo of Woman](https://x.com/Ankit_patel211/status/2097479641053463004) — ANKIT PATEL 🇮🇳 | AI · 来源 `atlascloud`
-
-### Sketch（49）
-
-- [时尚线稿→超写实：错配鞋四连（loafer/croc/…）](https://x.com/zayyadatullah/status/2100871323719209165) — zayyadatullah · 来源 `existing`
-- [Sketch 认真线稿→写实成片：控形对照](https://x.com/AIPixLab/status/2100796248068702688) — AIPixLab · 来源 `existing`
-- [漫画流程砍一刀：跳过下稿、从ネーム大改直出](https://x.com/FantasistaAI/status/2100500467688366331) — FantasistaAI · 来源 `existing`
-- [圆珠笔草图硬刚成片：Image2 vs Flare/Sunburst](https://x.com/FlyAIgh/status/2100205158911361300) — FlyAIgh · 来源 `existing`
-- [草图一笔→右侧成图：Sketch 控形对照](https://x.com/krienknight/status/2100164110914932747) — krienknight · 来源 `existing`
-- [手指框+箭头：Sketch 秒出 X 信息图](https://x.com/orino009/status/2099800404045271203) — orino009 · 来源 `existing`
-- [别卷画质：锁区编辑+Sketch 心法卡](https://x.com/AImusicPlan/status/2099800403231539214) — AImusicPlan · 来源 `existing`
-- [随手涂鸦→一段剧情：Sketch 成片长文](https://x.com/congcongtang/status/2099747691093729719) — congcongtang · 来源 `existing`
+### 🖼️ 图文案例速览（打开即看）
 
 ### Style & Intelligence（270）
 
-- [Cyberpunk Metropolis At Night](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
-- [San Francisco Palette Knife Painting](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
-- [Retro Futuristic Space Colony](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
-- [Inverted City Skyfall](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
-- [Cosmic Mosaic of Earth and Stars](https://openai.com/index/introducing-chatgpt-images-2-5/) — OpenAI · 来源 `atlascloud`
-- [Premium Miniature Diorama of a Landmark](https://x.com/Naiknelofar788/status/2097580884098764800) — simeon-sanai · 来源 `atlascloud`
-- [Photoreal Model Kit of White and Gold Paladin](https://x.com/getkomusen/status/2097554072559870011) — 四季橘/Shikikitsu@AIイラストとTRPG(希望) · 来源 `atlascloud`
-- [Candid Travel Photo at Historic Wall](https://x.com/Aqsahere_/status/2097693634569396706) — Aqsa · 来源 `atlascloud`
+**[ Cyberpunk Metropolis At Night ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI · 来源 `atlascloud`
 
-### UX产品（36）
+<img src="https://static.atlascloud.ai/prompt/gpt-image-2-5-official/cyberpunk.jpg" width="240" alt="Cyberpunk Metropolis At Night" />
 
-- [Images 2.5 出设计 → Codex 直接搓 LP](https://x.com/revolvtech/status/2100881842513850425) — revolvtech · 来源 `existing`
-- [角色当壁纸：16:9 macOS 桌面构图完整公式](https://x.com/Mayz1169/status/2100854831837782439) — Mayz1169 · 来源 `existing`
-- [Canva×Images 2.5×Codex：约十分钟夏祭落地页](https://x.com/revolvtech/status/2100552230298652694) — revolvtech · 来源 `existing`
-- [先锁UI完成图再写代码：Image2.5→Claude Artifact](https://x.com/hata_AI_master/status/2100536994598465775) — hata_AI_master · 来源 `existing`
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
 
-> 以上为案例速览（每类最多 8 条）。完整 **1491** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。
+```text
+A wide-angle shot of a futuristic cyberpunk metropolis at night. A lone silhouette stands on a wet, reflective balcony looking out at towering skyscrapers. A massive, pixelated blue hologram of a woman's face is projected on a building to the left. Elevated highways stretch across the chasm with flying vehicles drifting between buildings. Moody lighting with cool blue and warm amber tones, atmospheric haze, and wet textures.
+```
+
+</details>
+
+---
+
+**[ San Francisco Palette Knife Painting ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI · 来源 `atlascloud`
+
+<img src="https://static.atlascloud.ai/prompt/gpt-image-2-5-official/impressionist-cityscape.jpg" width="240" alt="San Francisco Palette Knife Painting" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+An impressionistic oil painting of a steep San Francisco street looking down towards the bay, featuring the Golden Gate Bridge in the background and Coit Tower on the right hill. The medium is thick impasto oil with visible palette knife textures. A vibrant color palette is used, featuring a bright blue sky and water, an orange-red bridge, pastel-colored houses in pink, yellow, and orange, and lush green trees with pink bougainvillea. A small white sailboat floats in the bay under bright, clear daylight casting defined shadows on the descending street.
+```
+
+</details>
+
+---
+
+**[ Retro Futuristic Space Colony ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI · 来源 `atlascloud`
+
+<img src="https://static.atlascloud.ai/prompt/gpt-image-2-5-official/retrofuturism.jpg" width="240" alt="Retro Futuristic Space Colony" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Create a retro-futuristic illustration in the style of 1970s NASA space colony concept art. Show a family of three—a man, a woman in a yellow dress, and a young boy—standing on a viewing deck, looking out of large circular windows. Through the left window, depict the dark void of space with a bright sun and a distant planet. Through the main, large window, reveal the interior of a massive O'Neill cylinder, featuring a curving landscape of green hills, a blue lake, scattered trees, and futuristic white architecture. Use a warm, optimistic color palette with soft lighting and the textured, painted quality of a vintage sci-fi matte painting.
+```
+
+</details>
+
+---
+
+**[ Inverted City Skyfall ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI · 来源 `atlascloud`
+
+<img src="https://static.atlascloud.ai/prompt/gpt-image-2-5-official/sci-fi-surrealism.jpg" width="240" alt="Inverted City Skyfall" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Cinematic wide-angle film still of a man in a dark suit floating horizontally, suspended in a deep blue, starry cosmos. Above him, a massive, glowing city skyline is inverted and curved like a canopy, showcasing dense skyscrapers with golden and warm lights, including a red-and-white radio tower. Below the man, the faint curvature of the Earth with wispy clouds is visible. The lighting is dominated by deep indigo space tones, sparkling stars, a prominent glinting star with a lens flare, and the warm, vibrant glow of the cityscape above. Captured on 35mm film, surreal atmosphere, grainy texture, and anamorphic lens distortion.
+```
+
+</details>
+
+---
+
+**[ Cosmic Mosaic of Earth and Stars ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI · 来源 `atlascloud`
+
+<img src="https://static.atlascloud.ai/prompt/gpt-image-2-5-official/mosaic.jpg" width="240" alt="Cosmic Mosaic of Earth and Stars" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+A detailed mosaic tile artwork depicting Earth from space. The lower half features the curved Earth crafted from blue, green, brown, and white tesserae. The upper half shows a deep blue cosmos filled with golden-yellow stars, a ringed planet, the moon, and a swirling spiral galaxy. Handcrafted ceramic or glass tile texture with visible grout. Vibrant, saturated colors with a glossy, reflective glaze finish.
+```
+
+</details>
+
+---
+
+**[ Premium Miniature Diorama of a Landmark ](https://x.com/Naiknelofar788/status/2097580884098764800)** · @simeon-sanai · 来源 `atlascloud`
+
+<img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/2_0.jpg" width="240" alt="Premium Miniature Diorama of a Landmark" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Create a premium cute miniature 3D diorama of [STRUCTURE NAME], [CITY, COUNTRY]. Keep the landmark recognizable, elegant, and charming, with clean composition, soft pastel tones, subtle handcrafted details, gentle natural lighting, and a refined
+```
+
+</details>
+
+---
+
+**[ Photoreal Model Kit of White and Gold Paladin ](https://x.com/getkomusen/status/2097554072559870011)** · @四季橘/Shikikitsu@AIイラストとTRPG(希望) · 来源 `atlascloud`
+
+<img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/10_0.jpg" width="240" alt="Photoreal Model Kit of White and Gold Paladin" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+このロボットを聖騎士にふさわしい白と金の色合いでフォトリアルにプラモデルとして描いてください。電気店の売り場にこの完成品が飾られており、近くにこのプラモデルの箱が大量に並んでいます。箱の大きさはそろえてください。
+```
+
+</details>
+
+---
+
+**[ Candid Travel Photo at Historic Wall ](https://x.com/Aqsahere_/status/2097693634569396706)** · @Aqsa · 来源 `atlascloud`
+
+<img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/17_0.jpg" width="240" alt="Candid Travel Photo at Historic Wall" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+A realistic candid travel photo of a young East Asian woman standing on an old stone walkway beside a historic city wall at night. Behind her is a beautiful traditional Chinese-style building glowing with warm golden lights and deep red accents
+```
+
+</details>
+
+---
+
+**[ Vintage Travel Poster for Location ](https://x.com/Goodmanprotocol/status/2097674044476887399)** · @Saul Goodman · 来源 `atlascloud`
+
+<img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/22_0.jpg" width="240" alt="Vintage Travel Poster for Location" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Create a premium vintage travel poster for [LOCATION], inspired by the 1920s–1930s, with a refined layered paper-relief and embossed illustration style. Use warm parchment, muted terracotta, olive, dusty blue and sepia tones, combined with subtle paper
+```
+
+</details>
+
+---
+
+**[ Macro Photo of Butterfly Eye, Cat Whisker ](https://x.com/akagi401/status/2097671688901230789)** · @赤城（あかぎ） · 来源 `atlascloud`
+
+<img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/23_0.jpg" width="240" alt="Macro Photo of Butterfly Eye, Cat Whisker" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+蝶の複眼、猫のヒゲ、女の子の肌 フォトリアル、写真、猫のヒゲのクローズアップ、マクロレンズ
+```
+
+</details>
+
+---
+
+### General（121）
+
+**[ 迷你 3D 建筑 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/050-imported-3d.md)** · @LaplaceYoung · 来源 `renoise`
+
+<img src="https://assets.renoise.ai/static/seo/showcase/gpt-image-2.5/gpt25-laplace-50.webp" width="240" alt="迷你 3D 建筑" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+3D Q 版迷你风格：一座奇趣的迷你咖啡店「云朵咖啡」，外观是一个巨大的外带咖啡杯造型，带杯盖和吸管，杯身印着小小的云朵 logo。建筑共两层，大大的玻璃窗展示出内部温馨精致的装修：木质家具、温暖的灯光、忙碌的咖啡师。街道上有可爱的小人偶漫步或小坐，四周布置长凳、街灯和植物盆栽，营造迷人的城市一角。城市微缩景观风格，细节丰富逼真，午后柔和光线，等距视角。
+```
+
+</details>
+
+---
+
+**[ 幼儿快餐喜剧剧照 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/106-imported-.md)** · @LaplaceYoung · 来源 `renoise`
+
+<img src="https://assets.renoise.ai/static/seo/showcase/gpt-image-2.5/gpt25-laplace-106.webp" width="240" alt="幼儿快餐喜剧剧照" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+在明亮的快餐汉堡店内，创作一张 9:16 的照片级逼真社交媒体视频截图。画面中木质柜台后方正好有 2 人：左侧是一个可爱的幼儿男孩，面向镜头微侧，头戴带有红色条纹的白色纸质快餐帽，身穿浅蓝色 T 恤和印有红色小字餐厅标识的白色围裙；右侧是一名微笑的成年女性，双手撑在柜台上向前倾身，身穿灰色衬衫外搭蓝色牛仔外套，留着齐肩金色卷发，戴着结婚戒指。女性正以一种愉悦、鼓励的表情温和地看着孩子，而孩子则表现出冷静且略带调皮的神情。在图像中下部居中位置添加醒目的字幕 {argument name="caption text" default="Please"}，使用带有黑色投影的白色大号圆体字。背景：柔焦处理的快餐店内部，天花板上悬挂着 2 盏红色吊灯，左上方有 1 个大型数字菜单项目，身后有 1 个发光的圆形霓虹灯牌，墙面贴砖，配有红色座椅，窗外透进自然光。采用浅景深、逼真的皮肤纹理、自然的室内光线、暖色调，呈现出病毒式喜剧视频的抓拍构图，无额外人物，无水印。
+```
+
+</details>
+
+---
+
+**[ 烹饪速写插画叙事 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/110-imported-.md)** · @LaplaceYoung · 来源 `renoise`
+
+<img src="https://assets.renoise.ai/static/seo/showcase/gpt-image-2.5/gpt25-laplace-110.webp" width="240" alt="烹饪速写插画叙事" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+将主体转化为一个视觉故事，通过 {argument name="frame count" default="4–6 个小型插画帧"} 进行呈现。在保持主体可辨识度的同时，将其重新诠释为迷人的手绘序列，展示其食材、准备过程、质地和最终形态。
+
+使用 {argument name="background style" default="暖色调奶油纸背景"}、精致的墨水轮廓、微妙的手写注释、微小的箭头、食材草图、测量标记以及不完美的印刷纹理。
+
+构图应呈现出 {argument name="illustration style" default="古老烹饪速写本"} 页面的质感——充满艺术感、灵动、怀旧且经过精心策划。
+
+不要仅仅复制照片，而是将主体转化为一段插画视觉叙事。
+```
+
+</details>
+
+---
+
+**[ Q版求婚场景 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/085-imported-q.md)** · @LaplaceYoung · 来源 `renoise`
+
+<img src="https://assets.renoise.ai/static/seo/showcase/gpt-image-2.5/gpt25-laplace-85.webp" width="240" alt="Q版求婚场景" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+将一对年轻情侣转换成 Q 版 3D 人物：男生戴黑框眼镜、穿浅蓝衬衫，女生齐肩黑发、穿米白色连衣裙。场景换成求婚——男生单膝跪地举着打开的戒指盒，女生双手捂嘴、眼里闪着惊喜。背景是淡雅五彩花瓣做的拱门，浪漫的奶油色调，地上散落玫瑰花瓣。除了人物采用 Q 版 3D 风格，其他环境均为写实风格。
+```
+
+</details>
+
+---
+
+**[ Launch wordmark, mixed materials ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI · 来源 `renoise`
+
+<img src="https://assets.renoise.ai/static/seo/showcase/gpt-image-2.5/gpt25-official-launch-wordmark.webp" width="240" alt="Launch wordmark, mixed materials" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Create a minimalist 16:9 launch graphic on a pure warm-white background with enormous amounts of clean negative space.
+Centered composition.
+Top line: the exact word "ChatGPT" in very large, clean, black modern sans-serif typography.
+Directly underneath it: the exact text "Images 2.5".
+Each individual character in "Images 2.5" must be rendered as a completely different physical or artistic medium while still remaining immediately readable as the correct letter.
+Despite the wildly different materials, preserve perfect baseline alignment, spacing and legibility.
+No extra decorative elements, no additional text.
+```
+
+</details>
+
+---
+
+**[ 可爱珐琅别针 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/093-imported-.md)** · @LaplaceYoung · 来源 `renoise`
+
+<img src="https://assets.renoise.ai/static/seo/showcase/gpt-image-2.5/gpt25-laplace-93.webp" width="240" alt="可爱珐琅别针" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+将一位虚构的魔法图书管理员（银发盘发、月牙发饰、深蓝色长袍）转换成可爱的珐琅徽章风格插画：使用光亮金属描边和鲜艳的珐琅填色，她怀抱一本微微发光的古书，徽章边缘饰有星月纹样。方形效果图格式，白色背景，徽章下方画出别针扣细节。不添加任何额外元素。
+```
+
+</details>
+
+---
+
+**[ X Open Source AI Index UI ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/140-x-open-source-ai-index.md)** · @LaplaceYoung · 来源 `renoise`
+
+<img src="https://assets.renoise.ai/static/seo/showcase/gpt-image-2.5/gpt25-laplace-140.webp" width="240" alt="X Open Source AI Index UI" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+@创建图片 Create a highly realistic desktop screenshot of the X / Twitter web app in dark mode.
+
+The goal is to accurately reproduce the component system, layout, spacing, typography hierarchy, information density, and visual structure of the modern X desktop interface.
+
+The actual post content, usernames, trending topics, engagement numbers, recommended accounts, timestamps, and article topics may be randomly generated, as long as they feel realistic, internally consistent, and appropriate for a real social-media feed.
+
+Do NOT focus on reproducing any specific real-world post.
+Prioritize UI fidelity and layout accuracy.
+
+CANVAS
+16:9 landscape desktop screenshot.
+Approximately 1600×900 or similar widescreen desktop viewport.
+No browser chrome.
+No device frame.
+No perspective.
+Flat front-facing screenshot.
+
+OVERALL LAYOUT
+Use the classic three-column X desktop layout:
+
+1. fixed navigation sidebar on the left
+2. main timeline/feed in the center
+3. discovery / trends sidebar on the right
+
+Use thin vertical separator lines between columns.
+
+The overall background is pure black or nearly black.
+
+LEFT SIDEBAR
+Create a vertically stacked navigation system.
+
+At the top:
+X logo.
+
+Below it, large navigation items with simple monochrome icons and text labels.
+
+Include components similar to:
+Home
+Explore
+Notifications
+Follow / Communities
+Chat / Messages
+AI / Grok
+Bookmarks / History
+Premium
+Profile
+More
+
+One item should appear selected using brighter white text and slightly stronger visual weight.
+
+Navigation items should have:
+large icon on the left
+label aligned consistently
+generous vertical spacing
+simple flat interaction design
+
+Add a large pill-shaped primary action button near the bottom.
+
+At the bottom-left, show a compact account profile component:
+circular avatar
+display name
+@username
+three-dot menu
+
+CENTER FEED
+Create a top tab/navigation bar.
+
+Include two feed tabs such as:
+“For you”
+“Following”
+
+The selected tab should use bright white bold text and a short blue underline indicator.
+
+Add a small action icon aligned to the far right.
+
+Below the tab bar, show a realistic timeline post.
+
+POST COMPONENT
+The post should contain:
+
+circular avatar
+display name
+optional verified badge
+@username
+timestamp
+three-dot overflow menu
+
+Below that, include several lines of realistic social-media text.
+
+The text may discuss a random plausible topic such as:
+AI
+technology
+software
+startups
+design
+business
+science
+culture
+productivity
+current internet discussions
+
+Generate natural-looking but fictional content.
+
+Use realistic line wrapping, spacing, paragraph breaks, and truncation.
+
+Optionally add a blue “Show more” link.
+
+EMBEDDED MEDIA
+Below the post text, include a large embedded image card.
+
+The image can be:
+a research infographic
+a chart
+a technology report
+a news graphic
+a product screenshot
+a comparison table
+an editorial card
+a dashboard screenshot
+
+The embedded image should have rounded corners and occupy most of the post width.
+
+Its internal content may be randomly generated, but it should look professionally designed and information-rich.
+
+For example:
+clean white or light-gray report background
+small headings
+data tables
+two-column information layout
+bullet lists
+labels
+subtle separators
+one highlighted row or annotation
+dense but readable editorial typography
+
+The specific words and numbers do not matter.
+Prioritize believable visual structure.
+
+Add realistic interaction metrics beneath or around the post:
+reply icon + number
+repost icon + number
+like icon + number
+views
+bookmark
+share
+
+Generate random realistic values such as:
+48
+213
+1.8K
+42K
+etc.
+
+RIGHT SIDEBAR
+At the top, create a rounded search field with:
+magnifying glass icon
+placeholder text such as “Search”
+
+Below it, create several stacked rounded cards.
+
+CARD 1
+A compact current-topic / article / discussion module.
+
+Include:
+headline
+small avatar cluster or thumbnail
+timestamp / category / post count metadata
+
+Content can be random.
+
+CARD 2
+A “What’s happening” / trending module.
+
+Use a large bold section heading.
+
+Create 4–5 trending rows.
+
+Each trending item should contain:
+small muted category label
+bold topic/title
+optional post count
+three-dot menu aligned right
+
+Generate random but plausible topics.
+Do not repeat exact real-world trends.
+
+Add a blue “Show more” action at the bottom.
+
+CARD 3
+A “Who to follow” module.
+
+Create approximately 3 user recommendation rows.
+
+Each row contains:
+circular avatar
+bold display name
+optional blue verification badge
+muted @handle
+white pill-shaped “Follow” button aligned right
+
+Generate fictional user identities.
+
+VISUAL SYSTEM
+Closely match the visual language of X dark mode:
+
+pure black background
+near-white primary text
+medium gray secondary text
+thin dark-gray borders
+bright blue selected-state and link accents
+white pill buttons
+minimal flat iconography
+
+Use a clean sans-serif font similar to:
+SF Pro
+Helvetica Neue
+Arial
+Inter
+
+Typography should have strong hierarchy:
+large bold section titles
+medium-weight account names
+regular post text
+small muted metadata
+
+Maintain realistic X-like spacing:
+consistent 16–20 px padding
+clean baseline alignment
+accurate line-height
+balanced column proportions
+subtle separators
+
+RIGHT COLUMN CARDS
+Use large rounded rectangles with thin dark-gray borders.
+Avoid shadows or glassmorphism.
+
+UI QUALITY
+The result should feel like an actual production social-media website, not a concept design.
+
+Prioritize:
+pixel-accurate spacing
+consistent component sizing
+clean icon alignment
+realistic content density
+sharp typography
+proper text wrapping
+natural UI imperfections
+authentic screenshot composition
+
+Content can be randomized.
+Component architecture and layout must remain highly consistent.
+
+No artistic reinterpretation.
+No dramatic lighting.
+No gradients except extremely subtle interface variations.
+No 3D.
+No glassmorphism.
+No mockup presentation frame.
+No floating cards outside the UI.
+No decorative background.
+
+The final image should look indistinguishable from a genuine desktop screenshot of a modern X-style social media feed.
+```
+
+</details>
+
+---
+
+**[ 特色城市天气预报 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md)** · @LaplaceYoung · 来源 `renoise`
+
+<img src="https://assets.renoise.ai/static/seo/showcase/gpt-image-2.5/gpt25-laplace-31.webp" width="240" alt="特色城市天气预报" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+以清晰的 45° 俯视角度展示一个等距微缩模型场景：上海东方明珠塔与外滩历史建筑群，多云天气效果巧妙融入场景，云影在楼宇间轻轻移动。使用基于物理的渲染（PBR）与逼真光照，纯色背景，居中构图，凸显三维模型精准细腻的美感。图片上方展示文字「上海 · 多云 20°C」，并附一朵云的天气图标。
+```
+
+</details>
+
+---
+
+**[ Q版角色表情包 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/089-imported-q.md)** · @LaplaceYoung · 来源 `renoise`
+
+<img src="https://assets.renoise.ai/static/seo/showcase/gpt-image-2.5/gpt25-laplace-89.webp" width="240" alt="Q版角色表情包" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+创作一套原创 Q 版表情包，主角是扎丸子头的咖啡店店员「小茉」，共 9 个表情，3x3 网格排列，透明背景，1:1 构图。统一的 Q 版卡通风格，色彩鲜艳。每个表情的动作、神态各不相同，体现「骚、贱、萌、抓狂」等多样情绪：翻白眼、捶地狂笑、灵魂出窍、原地石化、撒咖啡豆当钱、干饭状态、社交恐惧发作、被夸时职业假笑、下班瞬间整个人发光。每个形象完整无残缺，带统一的白色描边贴纸效果，画面中无多余文字。
+```
+
+</details>
+
+---
+
+**[ Feishu Collaboration UI ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/141-feishu-collaboration-ui.md)** · @LaplaceYoung · 来源 `renoise`
+
+<img src="https://assets.renoise.ai/static/seo/showcase/gpt-image-2.5/gpt25-laplace-141.webp" width="240" alt="Feishu Collaboration UI" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+@创建图片 Create a highly realistic desktop screenshot of a Chinese enterprise collaboration and messaging app in dark mode, strongly inspired by the modern Feishu / Lark desktop interface.
+
+Treat this as a UI reconstruction task, not an illustration or concept design. Prioritize component fidelity, information density, spacing, alignment, typography hierarchy, and authentic desktop-app composition.
+
+Use a 16:9 landscape desktop screenshot with the full application window visible, macOS traffic-light controls, a narrow global navigation sidebar, a conversation list column, and a large active chat workspace. Use a dark navy and charcoal palette with muted blue selected states, deep-blue outgoing bubbles, gray incoming bubbles, red unread badges, and cyan or green status indicators.
+
+Include Chinese navigation labels, realistic workplace conversations, a selected message thread, compact action icons, a tab bar for 消息 / 云文档 / 文件, a bottom message composer, and one large browser or internal-product screenshot attachment. Keep the hierarchy, three-column layout, spacing rhythm, message alignment, and information density stable. Render Chinese UI text cleanly and legibly.
+
+No browser chrome, device mockup, perspective, glassmorphism, 3D, decorative illustration, oversized marketing typography, random logos, gibberish, or clutter. The final result must feel like a genuine production enterprise messaging application screenshot.
+```
+
+</details>
+
+---
+
+### Reference Fidelity（72）
+
+**[ Retro Eighties Mall Portrait ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI · 来源 `atlascloud`
+
+<img src="https://static.atlascloud.ai/prompt/gpt-image-2-5-official/80s-headshot.jpg" width="240" alt="Retro Eighties Mall Portrait" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+A 1980s studio portrait of a smiling Black man with an afro and beard. He wears a teal, magenta, and blue retro nylon windbreaker, a white graphic tee, and a gold chain. Medium close-up composition. Background features a classic 80s laser backdrop with neon pink and blue lines, a blurred palm tree, and a retro boombox. Captured with vintage film camera style, soft studio lighting, subtle grain, and a warm, nostalgic color palette.
+```
+
+</details>
+
+---
+
+**[ Clothing Style Edit ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI · 来源 `atlascloud`
+
+<img src="https://static.atlascloud.ai/prompt/gpt-image-2-5-official/baby-portrait-after.jpg" width="240" alt="Clothing Style Edit" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Change the boy's red sweater with a black collar into a formal white tuxedo with black lapels, a white dress shirt, and a black bow tie. The boy's face, hands, sitting pose, the blue studio backdrop, the overall lighting, and the hand with green nail polish holding the printed photograph must remain completely identical. Adjust the shadows and clothing folds naturally around his posture.
+```
+
+</details>
+
+---
+
+**[ Two Women in Stone Archway ](https://x.com/abxxai/status/2097698730564796683)** · @Abdul Shakoor · 来源 `atlascloud`
+
+<img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/14_0.jpg" width="240" alt="Two Women in Stone Archway" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Two women framed by a sun-bleached stone archway — one in the near foreground at frame right, a woman
+```
+
+</details>
+
+---
+
+**[ Multi-Panel Character Sheet Portrait ](https://x.com/abxxai/status/2097698712978087966)** · @Abdul Shakoor · 来源 `atlascloud`
+
+<img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/15_0.jpg" width="240" alt="Multi-Panel Character Sheet Portrait" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Multi-panel studio photographs of the same real woman across four panels: front-facing, three-quarter turn, full profile, and a rear view, all on a seamless neutral studio backdrop with soft even lighting. She has long
+```
+
+</details>
+
+---
+
+**[ Nine Emoji Stickers with Text ](https://x.com/DeepBlueX0/status/2097611216139235779)** · @DeepBlue深藍 · 来源 `atlascloud`
+
+<img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/44_0.jpg" width="240" alt="Nine Emoji Stickers with Text" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+参考图片人物，生成3*3共9种不同表情包，可以出现中文和英文，浅色渐变背景
+```
+
+</details>
+
+---
+
+**[ Sprite Sheet of Four Dot-Art Character Motions ](https://x.com/npaka123/status/2097574111518375970)** · @布留川英一 / Hidekazu Furukawa · 来源 `atlascloud`
+
+<img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/50_0.jpg" width="240" alt="Sprite Sheet of Four Dot-Art Character Motions" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+添付キャラクターの顔・髪型・衣装・配色・体格を統一し、ゲームで映える4種類のドット絵モーションを、各最大4フレームで1枚のスプライトシート画像に生成して。1フレームのサイズは256x256px。
+・走る：体を前傾させ、手足を大きく交互に動かす。
+```
+
+</details>
+
+---
+
+**[ Artwork Inspired by Sketch ](https://x.com/DeepBlueX0/status/2097507374634520577)** · @DeepBlue深藍 · 来源 `atlascloud`
+
+<img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/63_0.jpg" width="240" alt="Artwork Inspired by Sketch" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Create an original artwork inspired by the attached sketch. Preserve its subject, emotion, and gesture—not its exact strokes or shapes. Boldly reimagine its
+```
+
+</details>
+
+---
+
+**[ Morning Lifestyle Photo of Woman ](https://x.com/Ankit_patel211/status/2097479641053463004)** · @ANKIT PATEL 🇮🇳 | AI · 来源 `atlascloud`
+
+<img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/68_0.jpg" width="240" alt="Morning Lifestyle Photo of Woman" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Photorealistic 4:5 morning lifestyle photograph of the same young adult woman, preserving her recognizable facial features and overall appearance. She has long, naturally wavy auburn-red hair, realistic individual hair strands, natural skin
+```
+
+</details>
+
+---
+
+**[ Woman Reclining in Home Office ](https://x.com/Ankit_patel211/status/2097470635949892006)** · @ANKIT PATEL 🇮🇳 | AI · 来源 `atlascloud`
+
+<img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/70_0.jpg" width="240" alt="Woman Reclining in Home Office" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Create an ultra-photorealistic high-definition smartphone photograph of the same young adult woman in the cozy modern home-office setting, reclining naturally on the sofa with her face clearly visible and looking toward the camera. Prioritize an exceptionally
+```
+
+</details>
+
+---
+
+**[ iPhone Portrait of Young Woman ](https://x.com/AI__TSUBAKI/status/2097448516322988041)** · @TSUBAKI · 来源 `atlascloud`
+
+<img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/74_0.jpg" width="240" alt="iPhone Portrait of Young Woman" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Ultra-realistic iPhone creative portrait, identity preserved exactly from reference image.  Young woman standing indoors in front of a glass storefront or reflective wall, photographed from a slightly high front angle.
+```
+
+</details>
+
+---
+
+> 以上为图文速览（每类最多 10 条，共 30 条）。完整 **1491** 条见 [SYNCED_CASES.md](SYNCED_CASES.md) 与 [GALLERY.md](GALLERY.md)。
 
 同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
 <!-- SYNC:END -->
