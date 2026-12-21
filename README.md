@@ -3,6 +3,10 @@
 <p align="center"><a href="https://linux.do" alt="LINUX DO"><img src="https://img.shields.io/badge/LINUX-DO-FFB003.svg?logo=data:image/svg%2bxml;base64,DQo8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiPjxwYXRoIGQ9Ik00Ni44Mi0uMDU1aDYuMjVxMjMuOTY5IDIuMDYyIDM4IDIxLjQyNmM1LjI1OCA3LjY3NiA4LjIxNSAxNi4xNTYgOC44NzUgMjUuNDV2Ni4yNXEtMi4wNjQgMjMuOTY4LTIxLjQzIDM4LTExLjUxMiA3Ljg4NS0yNS40NDUgOC44NzRoLTYuMjVxLTIzLjk3LTIuMDY0LTM4LjAwNC0yMS40M1EuOTcxIDY3LjA1Ni0uMDU0IDUzLjE4di02LjQ3M0MxLjM2MiAzMC43ODEgOC41MDMgMTguMTQ4IDIxLjM3IDguODE3IDI5LjA0NyAzLjU2MiAzNy41MjcuNjA0IDQ2LjgyMS0uMDU2IiBzdHlsZT0ic3Ryb2tlOm5vbmU7ZmlsbC1ydWxlOmV2ZW5vZGQ7ZmlsbDojZWNlY2VjO2ZpbGwtb3BhY2l0eToxIi8+PHBhdGggZD0iTTQ3LjI2NiAyLjk1N3EyMi41My0uNjUgMzcuNzc3IDE1LjczOGE0OS43IDQ5LjcgMCAwIDEgNi44NjcgMTAuMTU3cS00MS45NjQuMjIyLTgzLjkzIDAgOS43NS0xOC42MTYgMzAuMDI0LTI0LjM4N2E2MSA2MSAwIDAgMSA5LjI2Mi0xLjUwOCIgc3R5bGU9InN0cm9rZTpub25lO2ZpbGwtcnVsZTpldmVub2RkO2ZpbGw6IzE5MTkxOTtmaWxsLW9wYWNpdHk6MSIvPjxwYXRoIGQ9Ik03Ljk4IDcwLjkyNmMyNy45NzctLjAzNSA1NS45NTQgMCA4My45My4xMTNRODMuNDI2IDg3LjQ3MyA2Ni4xMyA5NC4wODZxLTE4LjgxIDYuNTQ0LTM2LjgzMi0xLjg5OC0xNC4yMDMtNy4wOS0yMS4zMTctMjEuMjYyIiBzdHlsZT0ic3Ryb2tlOm5vbmU7ZmlsbC1ydWxlOmV2ZW5vZGQ7ZmlsbDojZjlhZjAwO2ZpbGwtb3BhY2l0eToxIi8+PC9zdmc+" alt="LINUX DO Community" height="22" /></a></p>
 
 
+<!-- SEO:NORCANVAS:START -->
+> 👉 **在线浏览 / 试用全部提示词**：[Nor Canvas 提示词库](https://norcanvas.com/prompts) —— 按模型筛选、一键复制、直接生成。
+<!-- SEO:NORCANVAS:END -->
+
 > **[🚀 Try GPT Image 2.5 online — no API key, free trial](https://gptimage2.asia/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image25&utm_content=banner)** · [中文在线版](https://gptimage2.asia/zh?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image25&utm_content=banner-zh) · Flare 默认 / Sunburst 高精度
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
@@ -29,7 +33,7 @@
 
 ### Style & Intelligence（270）
 
-**[ Cyberpunk Metropolis At Night ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI · 来源 `atlascloud`
+**[ Cyberpunk Metropolis At Night ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI
 
 <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5-official/cyberpunk.jpg" width="240" alt="Cyberpunk Metropolis At Night" />
 
@@ -43,7 +47,7 @@ A wide-angle shot of a futuristic cyberpunk metropolis at night. A lone silhouet
 
 ---
 
-**[ San Francisco Palette Knife Painting ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI · 来源 `atlascloud`
+**[ San Francisco Palette Knife Painting ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI
 
 <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5-official/impressionist-cityscape.jpg" width="240" alt="San Francisco Palette Knife Painting" />
 
@@ -57,7 +61,7 @@ An impressionistic oil painting of a steep San Francisco street looking down tow
 
 ---
 
-**[ Retro Futuristic Space Colony ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI · 来源 `atlascloud`
+**[ Retro Futuristic Space Colony ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI
 
 <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5-official/retrofuturism.jpg" width="240" alt="Retro Futuristic Space Colony" />
 
@@ -71,7 +75,7 @@ Create a retro-futuristic illustration in the style of 1970s NASA space colony c
 
 ---
 
-**[ Inverted City Skyfall ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI · 来源 `atlascloud`
+**[ Inverted City Skyfall ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI
 
 <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5-official/sci-fi-surrealism.jpg" width="240" alt="Inverted City Skyfall" />
 
@@ -85,7 +89,7 @@ Cinematic wide-angle film still of a man in a dark suit floating horizontally, s
 
 ---
 
-**[ Cosmic Mosaic of Earth and Stars ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI · 来源 `atlascloud`
+**[ Cosmic Mosaic of Earth and Stars ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI
 
 <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5-official/mosaic.jpg" width="240" alt="Cosmic Mosaic of Earth and Stars" />
 
@@ -99,7 +103,7 @@ A detailed mosaic tile artwork depicting Earth from space. The lower half featur
 
 ---
 
-**[ Premium Miniature Diorama of a Landmark ](https://x.com/Naiknelofar788/status/2097580884098764800)** · @simeon-sanai · 来源 `atlascloud`
+**[ Premium Miniature Diorama of a Landmark ](https://x.com/Naiknelofar788/status/2097580884098764800)** · @simeon-sanai
 
 <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/2_0.jpg" width="240" alt="Premium Miniature Diorama of a Landmark" />
 
@@ -113,7 +117,7 @@ Create a premium cute miniature 3D diorama of [STRUCTURE NAME], [CITY, COUNTRY].
 
 ---
 
-**[ Photoreal Model Kit of White and Gold Paladin ](https://x.com/getkomusen/status/2097554072559870011)** · @四季橘/Shikikitsu@AIイラストとTRPG(希望) · 来源 `atlascloud`
+**[ Photoreal Model Kit of White and Gold Paladin ](https://x.com/getkomusen/status/2097554072559870011)** · @四季橘/Shikikitsu@AIイラストとTRPG(希望)
 
 <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/10_0.jpg" width="240" alt="Photoreal Model Kit of White and Gold Paladin" />
 
@@ -127,7 +131,7 @@ Create a premium cute miniature 3D diorama of [STRUCTURE NAME], [CITY, COUNTRY].
 
 ---
 
-**[ Candid Travel Photo at Historic Wall ](https://x.com/Aqsahere_/status/2097693634569396706)** · @Aqsa · 来源 `atlascloud`
+**[ Candid Travel Photo at Historic Wall ](https://x.com/Aqsahere_/status/2097693634569396706)** · @Aqsa
 
 <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/17_0.jpg" width="240" alt="Candid Travel Photo at Historic Wall" />
 
@@ -141,7 +145,7 @@ A realistic candid travel photo of a young East Asian woman standing on an old s
 
 ---
 
-**[ Vintage Travel Poster for Location ](https://x.com/Goodmanprotocol/status/2097674044476887399)** · @Saul Goodman · 来源 `atlascloud`
+**[ Vintage Travel Poster for Location ](https://x.com/Goodmanprotocol/status/2097674044476887399)** · @Saul Goodman
 
 <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/22_0.jpg" width="240" alt="Vintage Travel Poster for Location" />
 
@@ -155,7 +159,7 @@ Create a premium vintage travel poster for [LOCATION], inspired by the 1920s–1
 
 ---
 
-**[ Macro Photo of Butterfly Eye, Cat Whisker ](https://x.com/akagi401/status/2097671688901230789)** · @赤城（あかぎ） · 来源 `atlascloud`
+**[ Macro Photo of Butterfly Eye, Cat Whisker ](https://x.com/akagi401/status/2097671688901230789)** · @赤城（あかぎ）
 
 <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/23_0.jpg" width="240" alt="Macro Photo of Butterfly Eye, Cat Whisker" />
 
@@ -171,7 +175,7 @@ Create a premium vintage travel poster for [LOCATION], inspired by the 1920s–1
 
 ### General（121）
 
-**[ 迷你 3D 建筑 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/050-imported-3d.md)** · @LaplaceYoung · 来源 `renoise`
+**[ 迷你 3D 建筑 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/050-imported-3d.md)** · @LaplaceYoung
 
 <img src="https://assets.renoise.ai/static/seo/showcase/gpt-image-2.5/gpt25-laplace-50.webp" width="240" alt="迷你 3D 建筑" />
 
@@ -185,7 +189,7 @@ Create a premium vintage travel poster for [LOCATION], inspired by the 1920s–1
 
 ---
 
-**[ 幼儿快餐喜剧剧照 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/106-imported-.md)** · @LaplaceYoung · 来源 `renoise`
+**[ 幼儿快餐喜剧剧照 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/106-imported-.md)** · @LaplaceYoung
 
 <img src="https://assets.renoise.ai/static/seo/showcase/gpt-image-2.5/gpt25-laplace-106.webp" width="240" alt="幼儿快餐喜剧剧照" />
 
@@ -199,7 +203,7 @@ Create a premium vintage travel poster for [LOCATION], inspired by the 1920s–1
 
 ---
 
-**[ 烹饪速写插画叙事 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/110-imported-.md)** · @LaplaceYoung · 来源 `renoise`
+**[ 烹饪速写插画叙事 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/110-imported-.md)** · @LaplaceYoung
 
 <img src="https://assets.renoise.ai/static/seo/showcase/gpt-image-2.5/gpt25-laplace-110.webp" width="240" alt="烹饪速写插画叙事" />
 
@@ -219,7 +223,7 @@ Create a premium vintage travel poster for [LOCATION], inspired by the 1920s–1
 
 ---
 
-**[ Q版求婚场景 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/085-imported-q.md)** · @LaplaceYoung · 来源 `renoise`
+**[ Q版求婚场景 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/085-imported-q.md)** · @LaplaceYoung
 
 <img src="https://assets.renoise.ai/static/seo/showcase/gpt-image-2.5/gpt25-laplace-85.webp" width="240" alt="Q版求婚场景" />
 
@@ -233,7 +237,7 @@ Create a premium vintage travel poster for [LOCATION], inspired by the 1920s–1
 
 ---
 
-**[ Launch wordmark, mixed materials ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI · 来源 `renoise`
+**[ Launch wordmark, mixed materials ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI
 
 <img src="https://assets.renoise.ai/static/seo/showcase/gpt-image-2.5/gpt25-official-launch-wordmark.webp" width="240" alt="Launch wordmark, mixed materials" />
 
@@ -253,7 +257,7 @@ No extra decorative elements, no additional text.
 
 ---
 
-**[ 可爱珐琅别针 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/093-imported-.md)** · @LaplaceYoung · 来源 `renoise`
+**[ 可爱珐琅别针 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/093-imported-.md)** · @LaplaceYoung
 
 <img src="https://assets.renoise.ai/static/seo/showcase/gpt-image-2.5/gpt25-laplace-93.webp" width="240" alt="可爱珐琅别针" />
 
@@ -267,7 +271,7 @@ No extra decorative elements, no additional text.
 
 ---
 
-**[ X Open Source AI Index UI ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/140-x-open-source-ai-index.md)** · @LaplaceYoung · 来源 `renoise`
+**[ X Open Source AI Index UI ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/140-x-open-source-ai-index.md)** · @LaplaceYoung
 
 <img src="https://assets.renoise.ai/static/seo/showcase/gpt-image-2.5/gpt25-laplace-140.webp" width="240" alt="X Open Source AI Index UI" />
 
@@ -542,7 +546,7 @@ The final image should look indistinguishable from a genuine desktop screenshot 
 
 ---
 
-**[ 特色城市天气预报 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md)** · @LaplaceYoung · 来源 `renoise`
+**[ 特色城市天气预报 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md)** · @LaplaceYoung
 
 <img src="https://assets.renoise.ai/static/seo/showcase/gpt-image-2.5/gpt25-laplace-31.webp" width="240" alt="特色城市天气预报" />
 
@@ -556,7 +560,7 @@ The final image should look indistinguishable from a genuine desktop screenshot 
 
 ---
 
-**[ Q版角色表情包 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/089-imported-q.md)** · @LaplaceYoung · 来源 `renoise`
+**[ Q版角色表情包 ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/089-imported-q.md)** · @LaplaceYoung
 
 <img src="https://assets.renoise.ai/static/seo/showcase/gpt-image-2.5/gpt25-laplace-89.webp" width="240" alt="Q版角色表情包" />
 
@@ -570,7 +574,7 @@ The final image should look indistinguishable from a genuine desktop screenshot 
 
 ---
 
-**[ Feishu Collaboration UI ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/141-feishu-collaboration-ui.md)** · @LaplaceYoung · 来源 `renoise`
+**[ Feishu Collaboration UI ](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/141-feishu-collaboration-ui.md)** · @LaplaceYoung
 
 <img src="https://assets.renoise.ai/static/seo/showcase/gpt-image-2.5/gpt25-laplace-141.webp" width="240" alt="Feishu Collaboration UI" />
 
@@ -594,7 +598,7 @@ No browser chrome, device mockup, perspective, glassmorphism, 3D, decorative ill
 
 ### Reference Fidelity（72）
 
-**[ Retro Eighties Mall Portrait ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI · 来源 `atlascloud`
+**[ Retro Eighties Mall Portrait ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI
 
 <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5-official/80s-headshot.jpg" width="240" alt="Retro Eighties Mall Portrait" />
 
@@ -608,7 +612,7 @@ A 1980s studio portrait of a smiling Black man with an afro and beard. He wears 
 
 ---
 
-**[ Clothing Style Edit ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI · 来源 `atlascloud`
+**[ Clothing Style Edit ](https://openai.com/index/introducing-chatgpt-images-2-5/)** · @OpenAI
 
 <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5-official/baby-portrait-after.jpg" width="240" alt="Clothing Style Edit" />
 
@@ -622,7 +626,7 @@ Change the boy's red sweater with a black collar into a formal white tuxedo with
 
 ---
 
-**[ Two Women in Stone Archway ](https://x.com/abxxai/status/2097698730564796683)** · @Abdul Shakoor · 来源 `atlascloud`
+**[ Two Women in Stone Archway ](https://x.com/abxxai/status/2097698730564796683)** · @Abdul Shakoor
 
 <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/14_0.jpg" width="240" alt="Two Women in Stone Archway" />
 
@@ -636,7 +640,7 @@ Two women framed by a sun-bleached stone archway — one in the near foreground 
 
 ---
 
-**[ Multi-Panel Character Sheet Portrait ](https://x.com/abxxai/status/2097698712978087966)** · @Abdul Shakoor · 来源 `atlascloud`
+**[ Multi-Panel Character Sheet Portrait ](https://x.com/abxxai/status/2097698712978087966)** · @Abdul Shakoor
 
 <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/15_0.jpg" width="240" alt="Multi-Panel Character Sheet Portrait" />
 
@@ -650,7 +654,7 @@ Multi-panel studio photographs of the same real woman across four panels: front-
 
 ---
 
-**[ Nine Emoji Stickers with Text ](https://x.com/DeepBlueX0/status/2097611216139235779)** · @DeepBlue深藍 · 来源 `atlascloud`
+**[ Nine Emoji Stickers with Text ](https://x.com/DeepBlueX0/status/2097611216139235779)** · @DeepBlue深藍
 
 <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/44_0.jpg" width="240" alt="Nine Emoji Stickers with Text" />
 
@@ -664,7 +668,7 @@ Multi-panel studio photographs of the same real woman across four panels: front-
 
 ---
 
-**[ Sprite Sheet of Four Dot-Art Character Motions ](https://x.com/npaka123/status/2097574111518375970)** · @布留川英一 / Hidekazu Furukawa · 来源 `atlascloud`
+**[ Sprite Sheet of Four Dot-Art Character Motions ](https://x.com/npaka123/status/2097574111518375970)** · @布留川英一 / Hidekazu Furukawa
 
 <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/50_0.jpg" width="240" alt="Sprite Sheet of Four Dot-Art Character Motions" />
 
@@ -679,7 +683,7 @@ Multi-panel studio photographs of the same real woman across four panels: front-
 
 ---
 
-**[ Artwork Inspired by Sketch ](https://x.com/DeepBlueX0/status/2097507374634520577)** · @DeepBlue深藍 · 来源 `atlascloud`
+**[ Artwork Inspired by Sketch ](https://x.com/DeepBlueX0/status/2097507374634520577)** · @DeepBlue深藍
 
 <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/63_0.jpg" width="240" alt="Artwork Inspired by Sketch" />
 
@@ -693,7 +697,7 @@ Create an original artwork inspired by the attached sketch. Preserve its subject
 
 ---
 
-**[ Morning Lifestyle Photo of Woman ](https://x.com/Ankit_patel211/status/2097479641053463004)** · @ANKIT PATEL 🇮🇳 | AI · 来源 `atlascloud`
+**[ Morning Lifestyle Photo of Woman ](https://x.com/Ankit_patel211/status/2097479641053463004)** · @ANKIT PATEL 🇮🇳 | AI
 
 <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/68_0.jpg" width="240" alt="Morning Lifestyle Photo of Woman" />
 
@@ -707,7 +711,7 @@ Photorealistic 4:5 morning lifestyle photograph of the same young adult woman, p
 
 ---
 
-**[ Woman Reclining in Home Office ](https://x.com/Ankit_patel211/status/2097470635949892006)** · @ANKIT PATEL 🇮🇳 | AI · 来源 `atlascloud`
+**[ Woman Reclining in Home Office ](https://x.com/Ankit_patel211/status/2097470635949892006)** · @ANKIT PATEL 🇮🇳 | AI
 
 <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/70_0.jpg" width="240" alt="Woman Reclining in Home Office" />
 
@@ -721,7 +725,7 @@ Create an ultra-photorealistic high-definition smartphone photograph of the same
 
 ---
 
-**[ iPhone Portrait of Young Woman ](https://x.com/AI__TSUBAKI/status/2097448516322988041)** · @TSUBAKI · 来源 `atlascloud`
+**[ iPhone Portrait of Young Woman ](https://x.com/AI__TSUBAKI/status/2097448516322988041)** · @TSUBAKI
 
 <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/74_0.jpg" width="240" alt="iPhone Portrait of Young Woman" />
 
