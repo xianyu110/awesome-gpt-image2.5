@@ -7,11 +7,20 @@
 > 👉 **在线浏览 / 试用全部提示词**：[Nor Canvas 提示词库](https://norcanvas.com/prompts) —— 按模型筛选、一键复制、直接生成。
 <!-- SEO:NORCANVAS:END -->
 
-> **[🚀 Try GPT Image 2.5 online — no API key, free trial](https://gptimage2.asia/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image25&utm_content=banner)** · [中文在线版](https://gptimage2.asia/zh?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image25&utm_content=banner-zh) · Flare 默认 / Sunburst 高精度
+<!-- SEO:RELATED:START -->
+## 🔗 相关提示词库（xianyu110 系列）
+
+- 🎬 **视频 / 动效**：[Seedance 2.6](https://github.com/xianyu110/awesome-seedance-2.6-prompts) · [Seedance 2.5](https://github.com/xianyu110/awesome-seedance-2.5-prompts) · [Seedance 2.0](https://github.com/xianyu110/awesome-seedance-2.0-prompts) · [Muse Video 2](https://github.com/xianyu110/awesome-muse-video-2-prompts) · [MiniMax H3](https://github.com/xianyu110/awesome-minimax-h3-prompts) · [Claude Opus 5.5](https://github.com/xianyu110/awesome-claude-opus-5.5) · [Fable 5.5](https://github.com/xianyu110/awesome-fable-5.5)
+- 🖼️ **图像生成**：[GPT Image 2.6](https://github.com/xianyu110/awesome-gpt-images-2.6) · [GPT Image 2.5](https://github.com/xianyu110/awesome-gpt-image2.5) · [Nano Banana Pro](https://github.com/xianyu110/awesome-nanobananapro-prompts) · [Nano Banana 3](https://github.com/xianyu110/awesome-nano-banana-3-prompts)
+- 🌐 **在线试用全部提示词**：[Nor Canvas 提示词库](https://norcanvas.com/prompts)
+<!-- SEO:RELATED:END -->
+
+> **[🚀 在线浏览 / 试用 GPT Image 2.5 提示词](https://norcanvas.com/prompts)** —— 按模型筛选、一键复制、直接生成 · Flare 默认 / Sunburst 高精度  
+> 旧入口：[gptimage2.asia](https://gptimage2.asia/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image25&utm_content=banner) · [中文版](https://gptimage2.asia/zh?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image25&utm_content=banner-zh)
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-brightgreen)](https://xianyu110.github.io/awesome-gpt-image2.5/)
-[![Try online](https://img.shields.io/badge/Try%20online-gptimage2.asia-34d399)](https://gptimage2.asia/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image25&utm_content=badge)
+[![Try online](https://img.shields.io/badge/Try%20online-norcanvas.com-34d399)](https://norcanvas.com/prompts)
 
 > ChatGPT Images 2.5 / GPT-Image-2.5（Flare · Sunburst）社区好玩用法精选。每条附原帖；偏一人团队、营销素材、可抄工作流。
 

@@ -1,0 +1,15 @@
+# Awesome GPT Image 2.5 Prompts
+
+> Curated ChatGPT Images 2.5 / GPT-Image-2.5 prompts, cases and gallery. Try prompts online on Nor Canvas: https://norcanvas.com/prompts
+
+## Key facts
+
+- Repository: https://github.com/xianyu110/awesome-gpt-image2.5
+- Online prompt library: https://norcanvas.com/prompts (clean link, no tracking params)
+- This repo is the open-source curation layer; Nor Canvas is the visual try-it layer.
+
+## Data
+
+- README.md: curated cases and links
+- SYNCED_CASES.md: full case index
+- data/: structured case database
